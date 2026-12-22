@@ -4,7 +4,7 @@
 
 - [x] 1. Reverse engineering
 - [x] 2. Script extraction
-- [ ] 3. English font
+- [x] 3. English font
 - [ ] 4. Batch translation — 0 / 1244 lines
 - [ ] 5. Full draft
 - [ ] 6. QA pass 1
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: The script is out: 1,244 lines, including 110 fish, every item and the fishing newspaper.
+Note: The English font is in the game, with proper letter spacing in every text box.
 Updated: 2026-12-22
