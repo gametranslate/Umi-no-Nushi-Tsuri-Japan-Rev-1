@@ -5,7 +5,7 @@
 - [x] 1. Reverse engineering
 - [x] 2. Script extraction
 - [x] 3. English font
-- [x] 4. Batch translation — 1244 / 1244 lines
+- [x] 4. Batch translation — 1178 / 1244 lines
 - [x] 5. Full draft
 - [x] 6. QA pass 1
 - [x] 7. QA pass 2
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: The final 4-step check is done (3 more fixes). The patch now goes to human playtesters.
-Updated: 2026-12-22
+Note: Dialogue now fills the whole text box, rooms and menus load much faster, and the harbor signs are in English.
+Updated: 2026-12-23
