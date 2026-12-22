@@ -5,7 +5,7 @@
 - [x] 1. Reverse engineering
 - [x] 2. Script extraction
 - [x] 3. English font
-- [ ] 4. Batch translation — 0 / 1244 lines
+- [ ] 4. Batch translation — 1244 / 1244 lines
 - [ ] 5. Full draft
 - [ ] 6. QA pass 1
 - [ ] 7. QA pass 2
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: The English font is in the game, with proper letter spacing in every text box.
+Note: Every one of the 1,244 lines is translated; the last uncertain lines get a second look now.
 Updated: 2026-12-22
