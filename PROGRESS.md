@@ -7,7 +7,7 @@
 - [x] 3. English font
 - [x] 4. Batch translation — 1244 / 1244 lines
 - [x] 5. Full draft
-- [ ] 6. QA pass 1
+- [x] 6. QA pass 1
 - [ ] 7. QA pass 2
 - [ ] 8. QA pass 3
 - [ ] 9. QA pass 4
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: The first full English build is done: story, menus and items now show in English. Four review passes come next.
+Note: Review pass 1 of 4 is done: 8 lines were polished for meaning, names and character voice.
 Updated: 2026-12-22
