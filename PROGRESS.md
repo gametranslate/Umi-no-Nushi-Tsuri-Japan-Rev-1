@@ -10,10 +10,10 @@
 - [x] 6. QA pass 1
 - [x] 7. QA pass 2
 - [x] 8. QA pass 3
-- [ ] 9. QA pass 4
+- [x] 9. QA pass 4
 - [ ] 10. Final 4-step audit
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: Review pass 3 of 4 is done: 3 lines were polished for meaning, names and character voice.
+Note: Review pass 4 of 4 is done: 141 lines were polished for meaning, names and character voice.
 Updated: 2026-12-22
