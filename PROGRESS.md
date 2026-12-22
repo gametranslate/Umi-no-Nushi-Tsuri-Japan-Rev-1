@@ -8,12 +8,12 @@
 - [x] 4. Batch translation — 1244 / 1244 lines
 - [x] 5. Full draft
 - [x] 6. QA pass 1
-- [ ] 7. QA pass 2
+- [x] 7. QA pass 2
 - [ ] 8. QA pass 3
 - [ ] 9. QA pass 4
 - [ ] 10. Final 4-step audit
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: Review pass 1 of 4 is done: 8 lines were polished for meaning, names and character voice.
+Note: Review pass 2 of 4 is done: 4 lines were polished for meaning, names and character voice.
 Updated: 2026-12-22
