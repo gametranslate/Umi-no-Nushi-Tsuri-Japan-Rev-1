@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: The name entry, save and shop windows were resized and lined up after the first round of player feedback.
+Note: 8 issues reported by playtesters are fixed; a new test build is ready for another round.
 Updated: 2026-12-23
