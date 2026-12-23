@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: Dialogue now fills the whole text box, rooms and menus load much faster, and the harbor signs are in English.
+Note: The name entry, save and shop windows were resized and lined up after the first round of player feedback.
 Updated: 2026-12-23
