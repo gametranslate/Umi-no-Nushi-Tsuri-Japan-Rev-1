@@ -2,7 +2,7 @@
 
 English translation of *Umi no Nushi Tsuri* (Super Famicom, Japan, Rev 1). This repo holds the patch and the source used to make it. It contains no game ROM: you need your own clean copy of the Japanese game.
 
-[Hướng dẫn tiếng Việt](#hướng-dẫn-tiếng-việt)
+[Instruções em português (Brasil)](#instruções-em-português-brasil)
 
 ## How to patch the game
 
@@ -34,16 +34,18 @@ Use the `.ips` file only if your patcher can't open `.bps`. The [GameTranslate p
 
 Tested in Snes9x and bsnes; Mesen 2.2.1 was only checked up to the name entry screen. Not tested on real hardware. Open problems are listed in [KNOWN_ISSUES.md](Umi-no-Nushi-Tsuri-Japan-Rev-1/KNOWN_ISSUES.md).
 
-## Hướng dẫn tiếng Việt
+## Instruções em português (Brasil)
 
-1. Chuẩn bị ROM Nhật sạch, bản Rev 1, không header: 2.097.152 byte, CRC32 `C985F568`. Sao lưu lại một bản.
-2. Mở [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) hoặc Floating IPS (Flips).
-3. Chọn ROM Nhật ở ô ROM, chọn file `.bps` trong thư mục [`patch/`](patch/) ở ô patch.
-4. Bấm áp patch và lưu file `.sfc` mới.
-5. Kiểm tra file mới: 3.145.728 byte, CRC32 `87B9C47A`. Sai CRC nghĩa là ROM gốc không đúng, hãy vá lại từ ROM sạch.
-6. Mở file mới bằng giả lập và chơi file mới.
+1. Separe uma ROM japonesa limpa, versão Rev 1, sem header: 2.097.152 bytes, CRC32 `C985F568`. Guarde uma cópia de segurança.
+2. Abra o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) ou o Floating IPS (Flips).
+3. Selecione a ROM japonesa como arquivo de ROM e o arquivo `.bps` da pasta [`patch/`](patch/) como patch.
+4. Aplique o patch e salve o novo arquivo `.sfc`.
+5. Confira o novo arquivo: 3.145.728 bytes, CRC32 `87B9C47A`. Se o CRC32 for diferente, aplique o patch novamente em uma ROM limpa.
+6. Abra o novo arquivo no emulador e comece um jogo novo.
 
-Chỉ dùng file `.ips` khi công cụ không mở được `.bps`. Nếu đang chơi v1.0, hãy vá lại từ ROM Nhật gốc, đừng vá chồng lên ROM v1.0.
+Use o arquivo `.ips` somente se o seu programa não abrir `.bps`. Se você já joga a v1.0, aplique o patch na ROM japonesa original, e não na ROM da v1.0.
+
+O patch traduz o jogo para o inglês, não para o português.
 
 ## Source
 
