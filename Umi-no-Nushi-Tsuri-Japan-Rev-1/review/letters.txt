@@ -1,0 +1,10 @@
+T062 | - | Namino Port, Unno Town
+T063 | - | Dear friend,[n]thank you for playing Umi no Nushi Tsuri all the[n]way to the end. Anyone who loves the sea is a[n]friend of mine. I love you all.[n]Yours truly
+T064 | - | Dragon Palace, the Great Ocean
+T065 | - | Princess Otohime
+T066 | - | LETTER OF THANKS[n]Thank you for always being so kind to us. Please[n]stay our friend from now on, too.[n]The Animals' Union
+T067 | - | Ai Beach, Unno Town
+T068 | - | Sea Turtle
+T069 | - | MASTER ANGLER CERTIFICATE[n]You kept good fishing manners, and still tricked us[n]and reeled us in. In recognition of your skill, we[n]hereby certify you as a Master Angler.[n]The Fishes' Union
+T070 | - | Ocean Floor, the Great Ocean
+T071 | - | Striped Knifejaw

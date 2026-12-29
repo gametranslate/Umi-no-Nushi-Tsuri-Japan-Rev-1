@@ -1,0 +1,123 @@
+T567|Monkfish hot pot, to celebrate! I'm a pretty good cook, so it'll be tasty!
+T568|Monkfish hot pot, to celebrate! It's my specialty, so it'll be delicious.
+T569|The family cooked the monkfish in a hot pot and shared it together./ /The End
+T570|I won't be outdone! I'll do my best, too!
+T571|Monkfish really is delicious, isn't it?
+T572|I'm off to catch the Lord of the Sea, too!
+T573|Fishing, fishing, all the time. What am I to do with you?
+T574|I've got a little sister! I'm a big brother!
+T575|She's here, she's here! Thank goodness she takes after her mother!
+T576|Look, look! Isn't she a lovely little girl?
+T577|There, there, everything is fine. The baby was born safely.
+T578|Wah! Wah! Waaaaah!
+T579|Dear Jizo, my mom is going to have a baby soon. Please pray with me for a cute little sister. I'm counting on you!/Yours truly
+T580|Namino Port, Unno Town
+T581|Hiroki
+T582|You did it! At long last, you landed the blue marlin, the Lord of the Sea, a full [DA] cm long! Now hurry home and tell everyone how you landed it!
+T583|You did it! At long last, you met the ocean sunfish, the gentle Lord of the Sea! Now, make your wish! ........ ...... I hope your wish comes true. Now hurry home and tell everyone all about it!
+T584|You did it! At long last, you landed the huge bluefin tuna, the Lord of the Sea! It is [DA] cm long. Now hurry home and treat your family to its roast head!
+T585|You did it! At long last, you landed the huge giant grouper, the Lord of the Sea! It is [DA] cm long. Now you have something to brag about to your family!
+T586|You did it! At long last, you landed the [D8]! It is [DA] cm long. Will you make it in time for the birth? Hurry back to the village!
+T587|If you catch a tiny fish, let it go, okay?
+T588|Don't make a mess! Heave, ho!
+T589|I'm mending the holes in the net so we can catch lots of fish.
+T590|Old Man Canoe, that's what they call me! Say, I'd love to make a fish print of a black sea bream. Won't you catch one and bring it to me?
+T591|Oho, you've done it! You caught a fish that even I never could! Here, take this canoe. I built it with loving care.
+T592|How do you like the canoe? Don't let the fast currents carry you off!
+T593|Meow! Gimme a fish!
+T594|Meow! Come and look at my fish!
+T595|Thank you! Meow, meow!
+T596|That's a shame, meow.
+T597|Even if your float bobs up and down, a fish will never eat the wrong bait. Black sea bream eat watermelon, did you know? Such strange fish!
+T598|Use a magnifying glass to look around the beach and the rocks, and you'll find all the bait you want.
+T599|With a compass you can find the secret direction! On the screen, north is up and south is down. Um, and east is right and west is left. Go the way it points, and I'm sure something good will happen!
+T600|Flounder are biting here. Don't tell anyone!
+T601|I love sabiki fishing. There are so many fish swimming around!
+T602|Look, look, a marbled rockfish! Even an old lady like me can catch them!
+T603|I'm helping out with the tournament. Aren't I a good girl?
+T604|Leave an offering for Jizo, dear. I'm sure something good will come of it.
+T605|Ho! So you want to catch the Lord of the Sea? Bring me a humpback whale's whisker, and I'll give you my treasure.
+T606|Why, that's a humpback whale's whisker! Here, take this treasure map.
+T607|I was a wicked pirate once, long ago. Don't tell the villagers!
+T608|So you finally got the grouper rod! Take good care of it.
+T609|The Pirate's Secret Map/A secret entrance lies at the place on this map./Chant this spell at the entrance:/Abracadabra,/Open Sesame!
+T610|I'm putting clams in today's miso soup.
+T611|Aaah, this feels great!
+T612|I made a sand castle! Isn't it cool?
+T613|Goo, goo! My big brother and sister won't play with me. It's so boring! Goo, goo.
+T614|Woof, woof! There's a sea turtle on the beach ahead. It can't move! Help it! Woof!
+T615|Woof, woof! I'm making a sand castle, too!
+T616|My casting form is perfect, isn't it? This is what surf casting is all about!
+T617|Even I can catch whiting! Look, look, they're biting like crazy!
+T618|I like fishing better than going to school, so here I am again. I looove fishing!
+T619|Sea turtles come back to the beach where they were born to lay their eggs.
+T620|Sit tight and wait for a bite. Now that's the true way to fish!
+T621|If you want to land a sea bass, lure fishing is great fun.
+T622|We're having goby tempura tonight.
+T623|I run the fishing co-op's tournaments.
+T624|Unnh... Plop! I always lay my eggs here. Unnh... Plop! That's all of them. Ow, ow... I'm so tired I can't move. Won't you push me down to the water's edge?
+T625|Ow, ow... I'm so tired from laying my eggs that I can't move. Won't you push me down to the water's edge?
+T626|Aaah, the sea feels wonderful! I'll be fine in the water. Thanks for pushing me!
+T627|May the sea be calm again this year, may we have big catches, a happy family, safe travels, easy births, easy births... Mumble, mumble...
+T628|Yay, yay! Pretty flowers!
+T629|Phew, I'm beat! Weeding kills my back.
+T630|These big rocks make it hard to walk. Don't slip and fall!
+T631|I'm a black sea bream, and I let myself get caught! How humiliating!
+T632|The fish will get away with a rod like that. The tackle shop up ahead has good ones.
+T633|Don't lose your footing and get swept away by the current.
+T634|Puffers are poisonous! Don't eat them!
+T635|Dang it! A black sea bream got away from me, a good 50 cm long!
+T636|You're on a journey to catch the Lord of the Sea? That's so cool! Good luck!
+T637|Isn't it annoying when they just steal bait?
+T638|Won't you teach me sea fishing? I'm pretty good at river fishing, you know.
+T639|The rocky shore is dangerous. No entry without rock boots! Go home! Oink, oink!
+T640|I want some rock boots, too. Oink, oink!
+T641|Let's get this stone lantern nice and clean.
+T642|Ships use this light as a guide, so they can sail safely even at night.
+T643|Abalone, turban shells, spiny lobsters... The sea is full of good things to eat, but you mustn't just help yourself!
+T644|Gathering rock seaweed is hard work, but a great way to sweat. Wanna give it a try?
+T645|Heave, ho! They say there's pirate treasure buried nearby. Don't tell anyone!
+T646|I feed the seals every day.
+T647|I've got a feeling I'll land a big one today! Those kingfish pull like crazy!
+T648|Ohhh, the sea, the sea! It sure is big!
+T649|Looking for grunts? They're all over here.
+T650|You're looking at the Blackmouth master!
+T651|So you're on a journey to catch the Lord of the Sea, too? Mm, good luck to you!
+T652|I swim with the seals, and I go fishing. I love playing on this island!
+T653|I love parrotfish. They're such pretty fish!
+T654|The tournament is on, everybody!
+T655|What a strange rock. Let's try pushing it. Heave, ho! It won't budge.
+T656|This is the secret entrance on the pirate's map. Let's chant the spell: Abracadabra, Open Sesame! ....... Nothing happened.
+T657|Rumble, rumble, rumble! The secret entrance opened. So it was true!
+T658|It's dangerous without rock boots. You can't land on the island.
+T659|The open sea is too dangerous for this boat. Let's go back.
+T660|The boat was swept away by the strong current and lost at sea.
+T661|It's too dangerous to go near the West Far Isle by boat.
+T662|The marlin tournament is on. If you catch a big one, bring it in to be measured!
+T663|It's no use. I'm not strong enough. The fish around this far isle are all so big, it's too much for me.
+T664|Look, a sea turtle is swimming by!
+T665|I love sea urchins! They're delicious. But it hurts if you step on one, so watch out.
+T666|Please, Jizo. We can't live without water. Please drive the octopus away from the West Far Isle. I beg of you!
+T667|Thank you for getting rid of the octopus! And thank you, too, Jizo!
+T668|What a pull! Something unbelievably big took my live bait! Heave, ho! I sure hope it's not a shark or a ray!
+T669|Dang it! ....... Next time I'm gonna land that monster grouper!
+T670|I have a feeling there's a big one lurking around here...
+T671|Hardly anyone could reach this far isle in the old days, so it was a paradise for fish. But the boats are so good now that too many people come.
+T672|I take my time and probe the depths. I'll get a big one!
+T673|When a striped knifejaw grows big, it turns into a Blackmouth. Did you know?
+T674|When a spotted knifejaw grows big, it turns into a Whitemouth. Did you know?
+T675|Ever caught a giant grouper? Bring me one, and I'll call you a master!
+T676|Hey there, grouper master!
+T677|The waves are high around this West Far Isle, so be careful.
+T678|This area is my own backyard. The West Far Isle up ahead is a great fishing spot.
+T679|Thank you so much for your help when I was laying my eggs.
+T680|I'll take you to the West Far Isle up ahead. Climb on my back!
+T681|Climb on! Back to the East Far Isle we go!
+T682|Hold on tight!
+T683|Well then, see you again soon!
+T684|If you want the water, try and get past my attacks! Come in front of me, and I'll squirt you with ink. Bring me an octopus pot, and I'll climb inside. You can push just one pot at a time. Go ahead and try!
+T685|Ptooey! Too bad!
+T686|Thank you! Now I can live safely inside my octopus pot. Take all the water you like.
+T708|At last, you found the Lord of the Sea!
+T709|At last, you found the monkfish!
+T710|It sure works up a good sweat. Wanna give it a try?

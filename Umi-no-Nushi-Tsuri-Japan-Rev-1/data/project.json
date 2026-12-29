@@ -1,0 +1,131 @@
+{
+ "_help": {
+  "clean_rom": "File hoặc thư mục chứa ROM/disc Nhật sạch (không đưa vào zip, chỉ ghi hash).",
+  "build_rom": "File hoặc thư mục chứa ROM đã dịch mới nhất. v2.3.0: build/out/, tên file cố định, mỗi lần build ghi đè (một bản nháp).",
+  "patch": "File hoặc thư mục chứa patch IPS/BPS/xdelta/PPF (được đưa vào zip bàn giao). v2.3.0: build/out/, tên cố định, ghi đè.",
+  "control_token_regex": "Regex nhận mọi mã điều khiển trong cột jp/en của master. Adapter xuất mã điều khiển ra dạng chữ, ví dụ [n] [p] [wait] [name:1] [color:2].",
+  "line_break / page_break": "Đúng chuỗi xuống dòng / sang trang trong master. Hai mã này được phép khác số lượng giữa JP và EN.",
+  "free_token_regex": "Mã được phép thêm/bớt khi dịch (ví dụ [wait..]). Mã khác phải giữ đủ số lượng như JP.",
+  "dedupe": "true: câu trùng JP (cùng speaker nếu dedupe_by_speaker) chỉ dịch 1 lần, các dòng khác tự điền.",
+  "font_widths": "Tuỳ chọn: JSON {ký tự: độ rộng px}. Có file này thì giới hạn tính theo px, không có thì theo số ký tự.",
+  "dynamic_token_regex": "v2.2.9: regex các biến động (tên, item, số). Mỗi biến phải có độ rộng tệ nhất trong token_widths, nếu không textfit BLOCK DYN_UNKNOWN.",
+  "token_widths": "Độ rộng tính cho mã chèn, ví dụ {\"[name:1]\": 8} = tên nhân vật dài nhất.",
+  "limits": "Giới hạn theo cột kind của master (v2.2.9: đo từ code/ROM, xem docs/TEXTBOX_FIT_GUIDE.md; thêm box_w/pad_l/pad_r/reserve_px thay cho max_line, first_line_reserve = tên người nói gộp đầu dòng, keep_page_breaks, source = nơi đã đo). max_line = rộng tối đa 1 dòng, max_lines = số dòng mỗi trang, auto_wrap = cho lean.py wrap tự xuống dòng, pages = được tự sang trang. 0 = tắt.",
+  "graphics_manifest": "Danh sách logo/title art/tile chữ raster. Mặc định giữ 100% đồ họa gốc; không nằm trong master.tsv.",
+  "graphics_inventory_state": "unverified (mặc định: không được handoff); inventoried (đã lập manifest mọi logo/ảnh chữ); no_graphics_confirmed (đã kiểm tra không có raster graphics).",
+  "progress_repo": "Thư mục clone RIÊNG của repo tiến độ trên GitHub (chỉ chứa PROGRESS.md), ví dụ ../El-Dorado-Gate-Volume-7-progress. Không bao giờ là thư mục project.",
+  "progress_repo_url": "Link repo tiến độ riêng tư của game, ví dụ https://github.com/gametranslate/El-Dorado-Gate-Volume-7. lean.py tự clone ra ../<tên-repo>-progress và tự đẩy PROGRESS.md mỗi lần ghi.",
+  "disk_budget_mb": "v2.3.0: ngân sách dung lượng của cả thư mục project (MB). 0 = tự tính: 1 GB + 3 × dung lượng ROM/disc sạch. Vượt thì mọi lệnh lean.py tự dọn bản nháp, còn vượt thì dừng (AGENTS.md mục 0D). Không tăng số này để lách."
+ },
+ "project_id": "umi-no-nushi-tsuri",
+ "game": "Umi no Nushi Tsuri",
+ "platform": "SNES/SFC",
+ "revision": "Japan Rev 1",
+ "clean_rom": "rom/",
+ "clean_rom_crc32": "C985F568",
+ "build_rom": "build/out/",
+ "patch": "build/out/",
+ "adapter_dir": "adapter",
+ "batch_size": 400,
+ "control_token_regex": "\\[[^\\]\\[]*\\]|<[^<>]*>|\\{[^{}]*\\}",
+ "line_break": "[n]",
+ "page_break": "[p]",
+ "free_token_regex": "",
+ "dedupe": false,
+ "dedupe_by_speaker": true,
+ "font_widths": "fonts/FE5/font_widths.json",
+ "default_px": 6,
+ "token_widths": {
+  "CD": 64,
+  "CE": 80,
+  "CF": 102,
+  "D1": 98,
+  "D2": 102,
+  "D3": 110,
+  "D4": 28,
+  "D5": 80,
+  "D6": 107,
+  "D7": 30,
+  "D8": 84,
+  "D9": 89,
+  "DA": 28,
+  "DB": 54,
+  "[CD]": 64,
+  "[CE]": 80,
+  "[CF]": 102,
+  "[D1]": 98,
+  "[D2]": 102,
+  "[D3]": 110,
+  "[D4]": 28,
+  "[D5]": 80,
+  "[D6]": 107,
+  "[D7]": 30,
+  "[D8]": 84,
+  "[D9]": 89,
+  "[DA]": 28,
+  "[DB]": 54
+ },
+ "dynamic_token_regex": "\\[(CD|CE|CF|D\\d|DA|DB)\\]",
+ "limits": {
+  "default": {
+   "max_line": 0,
+   "max_lines": 0,
+   "auto_wrap": false,
+   "pages": false
+  },
+  "dialogue": {
+   "max_line": 184,
+   "first_line_reserve": -8,
+   "max_lines": 0,
+   "auto_wrap": false,
+   "pages": false,
+   "source": "engine.asm: buffer 7F:F000, 24 tile/dong (192 px), 2 dong, cuon tung dong (82:89E0); tu dong 2 chua o cuoi cho mui ten; cau co ten/so: engine tu xuong dong"
+  },
+  "item": {
+   "max_line": 150,
+   "max_lines": 1,
+   "auto_wrap": false,
+   "pages": false,
+   "source": "ten do chen vao hop thoai 192 px"
+  },
+  "fish": {
+   "max_line": 130,
+   "max_lines": 1,
+   "auto_wrap": false,
+   "pages": false,
+   "source": "tieu de trang so tay 128 px, hop thoai"
+  },
+  "news": {
+   "max_line": 240,
+   "max_lines": 3,
+   "auto_wrap": false,
+   "pages": false,
+   "source": "81:BE57 30 tile x 3 dong"
+  },
+  "fish_desc": {
+   "max_line": 0,
+   "max_lines": 0,
+   "auto_wrap": false,
+   "pages": false,
+   "source": "engine WordWrap 240 px, 5 dong; adapter tu kiem"
+  },
+  "cooking": {
+   "max_line": 190,
+   "max_lines": 1,
+   "auto_wrap": false,
+   "pages": false,
+   "source": "81:BCxx mot dong sau nhan"
+  },
+  "letter": {
+   "max_line": 224,
+   "max_lines": 0,
+   "auto_wrap": false,
+   "pages": false,
+   "source": "81:DDB0 1C=4,1E=3C: 30 tile"
+  }
+ },
+ "graphics_inventory_state": "inventoried",
+ "progress_repo": "",
+ "progress_repo_url": "https://github.com/gametranslate/Umi-no-Nushi-Tsuri-Japan-Rev-1",
+ "disk_budget_mb": 0
+}

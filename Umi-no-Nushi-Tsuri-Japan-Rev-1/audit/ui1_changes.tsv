@@ -1,0 +1,9 @@
+id	en_old	en_new	reason
+T008	Start Erase	Start Erase a record	bố cục menu
+T013	Caught Longest Catch rate Habits Dishes	Caught|Record|Rate|Dishes:|Habits:	bố cục menu
+T014	Fishing Notes Contents Breakwater Beach Rocky Shore Coast Mid-sea Isle Open Sea Far Isle	Fishing Notes|Contents|Breakwater Beach Rocky Shore Inshore Near Isle Open Sea Far Isle	bố cục menu
+T018	Coast	Inshore	bố cục menu
+T019	Mid-sea Isle	Near Isle	bố cục menu
+T185	Coast	Inshore	bố cục menu
+T186	Mid-sea Isle	Near Isle	bố cục menu
+T310	This boat can only go as far as the[n]coast. How about some squid fishing?	This boat can only go inshore. How about[n]some squid fishing?	bố cục menu

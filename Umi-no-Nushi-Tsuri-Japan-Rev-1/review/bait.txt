@@ -1,0 +1,62 @@
+I_BAIT_00 | - | Ragworm Piece
+I_BAIT_01 | - | Ragworm
+I_BAIT_02 | - | Ragworm Bunch
+I_BAIT_03 | - | Lugworm Piece
+I_BAIT_04 | - | Lugworm
+I_BAIT_05 | - | Lugworm Bunch
+I_BAIT_06 | - | Rockworm Piece
+I_BAIT_07 | - | Rockworm
+I_BAIT_08 | - | Rockworm Bunch
+I_BAIT_09 | - | Sandworm Piece
+I_BAIT_10 | - | Sandworm
+I_BAIT_11 | - | Sandworm Bunch
+I_BAIT_12 | - | Tubeworm Piece
+I_BAIT_13 | - | Tubeworm
+I_BAIT_14 | - | Tubeworm Bunch
+I_BAIT_15 | - | Fanworm Piece
+I_BAIT_16 | - | Fanworm
+I_BAIT_17 | - | Fanworm Bunch
+I_BAIT_18 | - | Mussel
+I_BAIT_19 | - | Shelled Mussel
+I_BAIT_20 | - | Turban Shell
+I_BAIT_21 | - | Clam
+I_BAIT_22 | - | Black Abalone
+I_BAIT_23 | - | Tokobushi Abalone
+I_BAIT_24 | - | Dough Bait
+I_BAIT_25 | - | Fake Worm Piece
+I_BAIT_26 | - | Fake Worm
+I_BAIT_27 | - | Fake Worm Bunch
+I_BAIT_28 | - | Shrimp
+I_BAIT_29 | - | Crayfish
+I_BAIT_30 | - | Krill
+I_BAIT_31 | - | Krill x2
+I_BAIT_32 | - | Red Shrimp
+I_BAIT_33 | - | Red Shrimp Bunch
+I_BAIT_34 | - | Prawn
+I_BAIT_35 | - | Tail-hooked Prawn
+I_BAIT_36 | - | Spiny Lobster
+I_BAIT_37 | - | Pea Crab
+I_BAIT_38 | - | Tank Crab
+I_BAIT_39 | - | Crab Claw
+I_BAIT_40 | - | Shore Crab
+I_BAIT_41 | - | Mantis Shrimp
+I_BAIT_42 | - | Sea Louse
+I_BAIT_43 | - | Green Seaweed
+I_BAIT_44 | - | Haba Seaweed
+I_BAIT_45 | - | Gulfweed
+I_BAIT_46 | - | Sardine
+I_BAIT_47 | - | Sardine Strip
+I_BAIT_48 | - | Horse Mackerel
+I_BAIT_49 | - | H. Mackerel Strip
+I_BAIT_50 | - | Mackerel Scad
+I_BAIT_51 | - | Scad Strip
+I_BAIT_52 | - | Butterfish
+I_BAIT_53 | - | Butterfish Strip
+I_BAIT_54 | - | Squid
+I_BAIT_55 | - | Squid Strip
+I_BAIT_56 | - | Mackerel
+I_BAIT_57 | - | Mackerel Strip
+I_BAIT_58 | - | Silkworm Pupa
+I_BAIT_59 | - | Sea Urchin
+I_BAIT_60 | - | Hermit Crab
+I_BAIT_61 | - | Watermelon

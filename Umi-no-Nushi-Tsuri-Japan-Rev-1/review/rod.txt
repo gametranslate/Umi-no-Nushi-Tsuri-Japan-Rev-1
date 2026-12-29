@@ -1,0 +1,25 @@
+I_ROD_00 | - | Light Rod 5 m
+I_ROD_01 | - | Shore Rod No. 1 5.3 m
+I_ROD_02 | - | Shore Rod No. 3 5.3 m
+I_ROD_03 | - | Shore Rod No. 5 5.3 m
+I_ROD_04 | - | Knifejaw Rod 5.2 m
+I_ROD_05 | - | Grouper Rod 5 m
+I_ROD_06 | - | Drop Rod 3 m
+I_ROD_07 | - | Wall Rod 5 m
+I_ROD_08 | - | Boat Tip-Action 2.5 m
+I_ROD_09 | - | Boat Light Rod 2.5 m
+I_ROD_10 | - | Boat Medium Reel 2.5 m
+I_ROD_11 | - | Boat Power Reel 2.5 m
+I_ROD_12 | - | Boat Big-Game 2.7 m
+I_ROD_13 | - | Boat Deep-Sea 2.3 m
+I_ROD_14 | - | Boat Live-Bait 2.4 m
+I_ROD_15 | - | Boat Chum Rod 3.6 m
+I_ROD_16 | - | Boat Squid Rod 2.4 m
+I_ROD_17 | - | Casting Rod 4 m
+I_ROD_18 | - | Lure Rod 8 ft
+I_ROD_19 | - | Lure Rod 10 ft
+I_ROD_20 | - | Lure Rod 14 ft
+I_ROD_21 | - | Light Rod 30 lb
+I_ROD_22 | - | Medium Rod 50 lb
+I_ROD_23 | - | Heavy Rod 80 lb
+I_ROD_24 | - | Super-Heavy Rod 130 lb

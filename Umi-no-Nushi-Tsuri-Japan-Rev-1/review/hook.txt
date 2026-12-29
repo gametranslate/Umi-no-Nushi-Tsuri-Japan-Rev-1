@@ -1,0 +1,31 @@
+I_HOOK_00 | - | Black Bream Hook
+I_HOOK_01 | - | Rockfish Hook
+I_HOOK_02 | - | Blackfish Hook
+I_HOOK_03 | - | Striped Knifejaw
+I_HOOK_04 | - | Iseama Hook
+I_HOOK_05 | - | Sode Hook
+I_HOOK_06 | - | Flounder Hook
+I_HOOK_07 | - | Goby Hook
+I_HOOK_08 | - | Whiting Hook
+I_HOOK_09 | - | Streamline Hook
+I_HOOK_10 | - | Sea Bass Hook
+I_HOOK_11 | - | Kaizu Hook
+I_HOOK_12 | - | Gnomefish Hook
+I_HOOK_13 | - | Round Seigo Hook
+I_HOOK_14 | - | Deep-sea Dropper
+I_HOOK_15 | - | Red Bream Hook
+I_HOOK_16 | - | Halfbeak Hook
+I_HOOK_17 | - | Surfperch Hook
+I_HOOK_18 | - | Mackerel Scad
+I_HOOK_19 | - | Large Gnomefish Hook
+I_HOOK_20 | - | Grouper Hook
+I_HOOK_21 | - | Brakuri Rig
+I_HOOK_22 | - | Octopus Hook with Crab
+I_HOOK_23 | - | Double Hook
+I_HOOK_24 | - | Pine-needle Rig
+I_HOOK_25 | - | Dropper Rig
+I_HOOK_26 | - | Squid Rig (Horn)
+I_HOOK_27 | - | Squid Rig (Sutte)
+I_HOOK_28 | - | Dropper Rig
+I_HOOK_29 | - | Sabiki Rig
+I_HOOK_30 | - | Quad Hook

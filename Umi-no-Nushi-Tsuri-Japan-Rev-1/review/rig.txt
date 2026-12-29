@@ -1,0 +1,30 @@
+I_RIG_00 | - | Ball Float
+I_RIG_01 | - | Stick Float
+I_RIG_02 | - | Chili Pepper Float
+I_RIG_03 | - | Standing Float
+I_RIG_04 | - | Ringed Standing Float
+I_RIG_05 | - | Parrotfish Float
+I_RIG_06 | - | Cone Float
+I_RIG_07 | - | Foam Cone Float
+I_RIG_08 | - | Underwater Cone Float
+I_RIG_09 | - | Electric Float
+I_RIG_10 | - | Glow Stick Foam Float
+I_RIG_11 | - | Casting Float
+I_RIG_12 | - | Shimori Float
+I_RIG_13 | - | Split Shot
+I_RIG_14 | - | Small Teardrop Sinker
+I_RIG_15 | - | Spike Tenbin Sinker
+I_RIG_16 | - | Jet Tenbin Sinker
+I_RIG_17 | - | Odawara Sinker
+I_RIG_18 | - | Date Sinker
+I_RIG_19 | - | Large Teardrop Sinker
+I_RIG_20 | - | Tenbin Sinker
+I_RIG_21 | - | Dropper + Tenbin Rig
+I_RIG_22 | - | Chum Net Basket
+I_RIG_23 | - | Flip Basket
+I_RIG_24 | - | Wire Basket
+I_RIG_25 | - | Plastic Basket
+I_RIG_26 | - | Wire Bishi
+I_RIG_27 | - | Plastic Bishi
+I_RIG_28 | - | Stainless Can
+I_RIG_29 | - | Glow Stick

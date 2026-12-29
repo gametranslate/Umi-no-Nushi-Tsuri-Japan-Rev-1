@@ -1,0 +1,11 @@
+bug_id	build_crc32	where	what	text_id	screenshot	savestate	status	fix_note
+UI01	6B6B9DAC	Màn chọn hồ sơ	khung/vị trí theo ảnh đánh dấu				fixed	nới hoặc dời khung, bản 636E7CD3
+UI02	6B6B9DAC	Màn đặt tên	khung/vị trí theo ảnh đánh dấu				fixed	nới hoặc dời khung, bản 636E7CD3
+UI03	6B6B9DAC	Menu lúc gặp thú	khung/vị trí theo ảnh đánh dấu				fixed	nới hoặc dời khung, bản 636E7CD3
+UI04	6B6B9DAC	Khung Yes / No khi nói chuyện	khung/vị trí theo ảnh đánh dấu				fixed	nới hoặc dời khung, bản 636E7CD3
+UI05	6B6B9DAC	Khung Give	khung/vị trí theo ảnh đánh dấu				fixed	nới hoặc dời khung, bản 636E7CD3
+UI06	6B6B9DAC	Yes / No khi tặng đồ	khung/vị trí theo ảnh đánh dấu				fixed	nới hoặc dời khung, bản 636E7CD3
+UI07	6B6B9DAC	Yes / No ở Fish Shop	khung/vị trí theo ảnh đánh dấu				fixed	nới hoặc dời khung, bản 636E7CD3
+UI08	6B6B9DAC	Food và Items trong tiệm	khung/vị trí theo ảnh đánh dấu				fixed	nới hoặc dời khung, bản 636E7CD3
+UI09	636E7CD3	Hộp thoại	xuống dòng sớm, trang lẻ 1-2 chữ				fixed	lấp đầy dòng, viết lại câu lẻ chữ, bản 12A3E6D5
+UI10	636E7CD3	Hộp thoại	từ sau số/tên bị cắt giữa từ				fixed	sửa WordWrap, bản 12A3E6D5

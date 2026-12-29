@@ -1,0 +1,11 @@
+AUDIT 5 - kiểm 4 bước (tag audit4step). Build CRC32 A573C101, từ Japan Rev 1 CRC32 C985F568.
+1. Nhật-Anh: PASS. Dùng kết quả đọc từng cặp câu của lượt 1-2, đọc lại các dòng đổi sau đó và 239 câu thoại/nhãn một dòng; xem hết cảnh báo NUMBER 24, GLOSSARY 45; mã chèn lệch 0.
+2. Cốt truyện: PASS. 5 cảnh kết chạy trong emulator, đúng nhân vật và đúng chúa tể biển.
+3. Kỹ thuật: PASS. Readback 1244 dòng lệch 0; graphics-check 11 asset 0 lỗi; pagefit 0; textfit và check --all 0 BLOCK; checksum header đúng; vá IPS lên ROM sạch ra đúng bản build.
+4. Phá thử: PASS. Tên 8 chữ W ở 4 cảnh kết; mọi dòng thoại <= 184 px với tên dài nhất; không có dấu cách/dấu câu dính nhau; số frame phản hồi menu bằng bản Nhật.
+5. Hồi quy: PASS. playtest.py all: 0 màn còn glyph gốc.
+- Đổi 3 dòng: T513, T531, T541 (chỗ ngắt dòng ở cảnh kết).
+- Cảnh kết vào bằng cờ RAM $1848/$1448; cảnh chung dùng ROM thử vá toạ độ cửa, không phát hành.
+- "Rate 535%" trong ảnh sổ câu do số liệu thử; ROM Nhật với cùng số liệu cũng hiện 535%.
+- Bank C4 chỉ còn 258 byte; thoại dài thêm phải chuyển sang C5.
+- NOT_RUN: phá đảo tự nhiên; máy thật.

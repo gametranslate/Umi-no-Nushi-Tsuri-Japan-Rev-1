@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+import sys
+L=[l.rstrip('\n') for l in open('/home/claude/Umi-no-Nushi-Tsuri-Japan-Rev-1/tmp/dis.txt')]
+for i in range(1,len(sys.argv),2):
+    a,e=sys.argv[i],sys.argv[i+1]; e=a[:6-len(e)]+e; out=''
+    for l in L:
+        if a<=l[:6]<e:
+            s=l[6:].strip(); out+=(l[:6] if not out or out.endswith('\n') else l[4:6])+' '+s+('\n' if s.split()[0] in('rts','rtl','rti','jmp','bra','jml','brl') else ' | ')
+    print(out.replace('$',''))

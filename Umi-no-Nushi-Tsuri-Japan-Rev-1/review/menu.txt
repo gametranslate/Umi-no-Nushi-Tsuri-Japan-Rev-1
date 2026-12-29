@@ -1,0 +1,16 @@
+T000 | - | Who will go fishing?
+T001 | - | Whose record will you erase?
+T002 | - | Erase [CD]'s record?
+T003 | - | Brother Sister Father Mother Age Start from the beginning
+T004 | - | Ichiro
+T005 | - | Mari
+T006 | - | Katsuhiro
+T007 | - | Yoshie
+T008 | - | Start Erase
+T009 | - | Yes No
+T013 | - | Caught Longest Catch rate Habits Dishes
+T014 | - | Fishing Notes Contents Breakwater Beach Rocky Shore Coast Mid-sea Isle Open Sea Far Isle
+T022 | - | Rank Name Record
+T074 | - | Family Message Board
+T078 | - | OK
+T079 | - | Return

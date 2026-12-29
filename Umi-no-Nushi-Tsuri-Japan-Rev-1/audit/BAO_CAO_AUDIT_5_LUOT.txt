@@ -1,0 +1,97 @@
+BÁO CÁO AUDIT 5 LƯỢT - UMI NO NUSHI TSURI (Rev 1) - 23/12/2026
+Build kiểm: CRC32 18EAF46A. Phạm vi: 1.244/1.244 mục trong data/master.tsv (500 thoại và thông báo, 744 mục khác: cá, món ăn, đồ, menu, báo, thư).
+Người đọc: Claude, đọc trực tiếp cặp Nhật - Anh. Chưa có người bản ngữ đọc lại.
+
+LƯỢT 1 - ĐÚNG NGHĨA (đọc từng câu Nhật - Anh): sửa 14 câu
+  T328       You drove off the [D9].
+             -> You defeated the [D9].
+  T456       The bait got away and did [DA] damage.
+             -> Your live bait got away! You took [DA] damage.
+  T472       Yo, Hiroki! Did you come to go fishing?
+             -> Yo, Hiroki! Come to take me fishing?
+  T502       Thank you for your trouble.
+             -> Thanks for the delivery!
+  T590       Old Man Canoe, that's what they call me! Say, I'd love to make a print of a black sea bream. Won't you catch one and bring it to me?
+             -> Old Man Canoe, that's what they call me! Say, I'd love to make a fish print of a black sea bream. Won't you catch one and bring it to me?
+  T639       The rocky shore is dangerous. No entry without rock boots! Go home! Boo, boo!
+             -> The rocky shore is dangerous. No entry without rock boots! Go on home! Oink, oink!
+  T640       I want some rock boots, too. Boo, boo!
+             -> I want some rock boots, too. Oink, oink!
+  I_BAIT_42  Sea Louse
+             -> Wharf Roach
+  I_FOE_00   Sea Louse
+             -> Wharf Roach
+  F000_D     Eats small creatures such as shrimp and lugworms, as well as seaweed. The venomous spines on its fins give a painful sting. It pulls hard for its size.
+             -> Eats small creatures such as shrimp and ragworms, as well as seaweed. The venomous spines on its fins give a painful sting. It pulls hard for its size.
+  F058_D     Lives in the sand and mud of bays. Leaves its burrow at night to catch small crustaceans and fish with its scythe-like legs. Females carry their eggs.
+             -> Lives in the sand and mud of bays. Leaves its burrow at night to catch small crustaceans and fish with its scythe-like legs. Females hold their eggs by the mouth until they hatch.
+  F082_D     Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). A wakashi is about 30 cm. The tiny young are called mojako.
+             -> Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). A wakashi is over 30 cm. The tiny young are called mojako.
+  F087_D     The three lowest rays of its pectoral fins are separate, so it can walk on the sea floor. Goes "boo, boo" with its air bladder at dusk.
+             -> The three lowest rays of its pectoral fins are separate, so it can walk on the sea floor. At dusk it hoots with its air bladder.
+  F058_D     Lives in the sand and mud of bays. Leaves its burrow at night to catch small crustaceans and fish with its scythe-like legs. Females hold their eggs by the mouth until they hatch.
+             -> Lives in the sand and mud of bays. Leaves its burrow at night to catch small crustaceans and fish with its scythe-like legs. Females brood eggs at the mouth.
+
+LƯỢT 2 - CÂU VĂN, LỖI DỊCH MÁY, GIỌNG NHÂN VẬT: sửa 11 câu
+  T257       You've got no money? It can't be helped!
+             -> You've got no money? Oh, all right, then!
+  T280       You've got no money? It can't be helped!
+             -> You've got no money? Oh, all right, then!
+  T308       You've got no money? It can't be helped! Get on, get on! We're leaving port.
+             -> You've got no money? Oh, all right, then! Get on, get on! We're leaving port.
+  T336       Your full stamina went up by one, to [DA]!
+             -> Your maximum stamina rose to [DA]!
+  T337       You gained [DA] points of strength.
+             -> You gained [DA] experience.
+  T345       [D9] took it happily and left. You became [DA] points friendlier.
+             -> [D9] took it happily and left. Your friendship grew by [DA].
+  T346       [D9] happily ate it up. You became [DA] points friendlier.
+             -> [D9] happily ate it up. Your friendship grew by [DA].
+  T362       You've got no money? It can't be helped!
+             -> You've got no money? Oh, all right, then!
+  T390       Bait is now [CE].
+             -> You're now using [CE].
+  T454       You landed the [D8]! You gained [DA] experience. Your full stamina went up by one! It is now [D4].
+             -> You landed the [D8]! You gained [DA] experience. Your maximum stamina rose to [D4]!
+  T602       Look, look, a rockfish! Even an old lady like me can catch them!
+             -> Look, look, a marbled rockfish! Even an old lady like me can catch them!
+
+LƯỢT 3 - MẠCH TRUYỆN, TÊN, THUẬT NGỮ: sửa 2 câu
+  T506       ........ ........I'll catch you!
+             -> ........ ........I'm gonna catch it.
+  T527       I should have asked you to wish for your father to work harder. And what did you wish for out there, [CD]?
+             -> I should have wished for your father to work harder. And what did you wish for out there, [CD]?
+
+LƯỢT 4 - ĐỌC LẠI TOÀN BỘ, NGẮT DÒNG, TRANG LẺ CHỮ: sửa 5 câu
+  T492       If it's cooking, leave it to me! What kind of dish makes you smarter?
+             -> Cooking? Leave it to me! What kind of dish makes you smarter?
+  T510       You fall for letters like that every time. And you haven't even fished lately.
+             -> You fall for letters like that every time. Besides, you haven't gone fishing in ages.
+  T563       Congratulations! It's a lovely little girl. You did so well.
+             -> You did so well. Congratulations! It's a lovely little girl.
+  T510       You fall for letters like that every time. Besides, you haven't gone fishing in ages.
+             -> You fall for letters like that every time. Besides, you haven't even fished lately.
+  T639       The rocky shore is dangerous. No entry without rock boots! Go on home! Oink, oink!
+             -> The rocky shore is dangerous. No entry without rock boots! Go home! Oink, oink!
+
+LƯỢT 5 - AUDIT 4 BƯỚC
+  Sửa 3 câu
+  T513       [CD] told everyone about landing the blue marlin, the Lord of the Sea.
+             -> [CD] told everyone about landing the blue marlin, the Lord of the Sea.
+  T531       [CD] cooked the bluefin tuna, the Lord of the Sea, right away, and the whole family dug in.
+             -> [CD] cooked the bluefin tuna, the Lord of the Sea, right away, and the whole family dug in.
+  T541       The giant grouper, the Lord of the Sea, was huge, and heavy, and ferocious, and...
+             -> The giant grouper, Lord of the Sea, was huge, and heavy, and ferocious, and...
+1. Dịch thuật: PASS. 53 cờ "cần xem lại" cũ đã đọc và gỡ; 0 câu còn cờ.
+2. Truyện và tên: PASS. Tên cá, đồ câu, địa danh khớp glossary.
+   Phát hiện: tên bí mật ふね太郎 không gõ được bằng bàn phím Anh -> build so với "Funetaro". Đã thử trong giả lập: 1000 yên, đủ cần, phao, lưỡi.
+3. Kỹ thuật: PASS
+   readback 1244 dòng 0 lệch | dlgtrace 499 câu 0 lệch | pagefit 0 | boxfit 0 | graphics-check 16 ảnh 0 lỗi
+   check --all: 0 lỗi chặn; còn cảnh báo tham khảo (glossary 44, không đồng nhất 11, số 24) đã xem, đều có lý do.
+   lztest 1986 lượt nạp, 1 khác (phần đuôi con trỏ giải nén, không hiện ra màn hình) | sndtest 26 bài 0 khác
+4. Phản biện: PASS trong giả lập snes9x
+   fuzz bấm ngẫu nhiên menu 0 lỗi | playtest 0 màn còn chữ Nhật | tên dài nhất, số lớn nhất 0 tràn khung
+
+NOT_RUN: chơi tự nhiên từ đầu đến cuối; máy thật; Mesen/bsnes; khung Yes/No trong cảnh truyện.
+
+Tổng số lần sửa câu: 35.

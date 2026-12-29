@@ -1,0 +1,9 @@
+id	en_old	en_new	reason
+T098	[DB]: hot[n][D8]	[DB][n][D8]: hot	F1: đúng nghĩa JP, trật tự tiêu đề báo
+T099	[DB]: great[n][D8]	[DB][n][D8]:[n]great	F1: đúng nghĩa JP, trật tự tiêu đề báo
+T100	[DB]: good[n][D8]	[DB][n][D8]: good	F1: đúng nghĩa JP, trật tự tiêu đề báo
+T142	It lives near the bottom of the reef. Its beak-like[n]teeth crush turban shells, barnacles, top[n]shells and crabs.	It lives near the bottom of the reef. Its[n]beak-like teeth crush turban shells, barnacles,[n]abalone and crabs.	F1: đúng nghĩa JP, trật tự tiêu đề báo
+T360	You are now in place [DA].[n]Congratulations!	You are now ranked number [DA].[n]Congratulations!	F1: đúng nghĩa JP, trật tự tiêu đề báo
+F038_C	In place of red sea bream	A stand-in for red sea bream	F1: đúng nghĩa JP, trật tự tiêu đề báo
+F099_D	Known for the single dark band that runs[n]through its eye. Lives on fairly deep reefs offshore.[n]Eats crustaceans and small bottom creatures.	Named for the single dark band that runs[n]through its eye. Lives on fairly deep reefs offshore.[n]Eats crustaceans and small bottom creatures.	F1: đúng nghĩa JP, trật tự tiêu đề báo
+T099	[DB][n][D8]:[n]great	[DB][n][D8]: great	F1: tiêu đề báo 2 dòng

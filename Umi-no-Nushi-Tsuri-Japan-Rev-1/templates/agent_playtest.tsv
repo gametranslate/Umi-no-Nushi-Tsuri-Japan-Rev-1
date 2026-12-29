@@ -1,0 +1,16 @@
+check_id	area	what	status	screenshot	fix_note
+T01	Title	Không còn chữ Nhật: mọi nút/nhãn/mục con (Press Start, New Game, Continue, Load, Settings/Options, Sound, Link/Extra...) và mọi frame nhấp nháy	todo		
+T02	Title	Nhãn đã dịch đúng STYLE chữ Nhật gốc: màu, gradient, viền, cỡ cao, vị trí, hiệu ứng blink/chọn; so cạnh ảnh title ROM sạch; logo/title art y hệt gốc	todo		
+T03	Title	Dòng https://gametranslate.us căn giữa màn, nằm ngay trên dòng copyright, không đè logo/copyright, còn sau vòng attract/demo	todo		
+T04	Intro	Intro/opening/lời dẫn/màn công ty: không chữ Nhật sót, chữ FE căn giữa, bóng tối không nhòe	todo		
+T05	Name entry	Màn đặt tên: tiêu đề, bàn phím A-Z a-z 0-9, nút OK/xoá, tên đang gõ, con trỏ: tất cả là glyph FE, khoảng cách theo advance	todo		
+T06	Menu font	Menu chính + mọi tab/submenu: chữ là FE (đối chiếu ảnh chụp ×3 với font_tool preview + fontscan), không còn Latin gốc bản Nhật	todo		
+T07	Digits	Mọi con số (HP/MP/LV/EXP/giá/Gold/số lượng/trang/thời gian/ngày giờ save) là chữ số FE, cùng baseline với nhãn, cột căn phải thẳng	todo		
+T08	Status	Màn chỉ số: nhãn + số thẳng hàng ngang/dọc, tên/số dài nhất không tràn	todo		
+T09	Shop	Shop mua/bán: tên, giá, tiền đang có, số lượng, câu xác nhận, không đủ tiền/túi đầy: tất cả font FE, thẳng cột	todo		
+T10	Battle	Battle: lệnh, tên quái, HP/MP, damage/heal number, log, skill/item + mô tả, thắng/thua/EXP/Gold/drop: tất cả font FE, không che sprite	todo		
+T11	Dialogue	Hộp thoại đầu game: tên người nói, word-wrap, sang trang, câu dài nhất, mã chèn tên	todo		
+T12	Save/Load	Save/Load/Continue: slot, tên vùng, thời gian, Yes/No, thông báo lưu/lỗi	todo		
+T13	JP sweep	Quét lại toàn bộ ảnh đã chụp: 0 chữ Nhật, 0 glyph Latin/số gốc (fontscan exit 0 cho mọi màn đã dump)	todo		
+T14	Menu perf	Lên/xuống/đổi tab/đổi nhân vật nhanh: không lag, không chớp rác 1 frame, không bóng ma chữ cũ, con trỏ đúng dòng	todo		
+T15	Text box	Câu dài nhất mỗi loại box, câu nhiều trang nhất, câu có biến dài nhất (tên tối đa ký tự), có portrait, shop/battle: không tràn/cắt chữ, không từ/trang mồ côi, khớp audit/textfit.tsv	todo		

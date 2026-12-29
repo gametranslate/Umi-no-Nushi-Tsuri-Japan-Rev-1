@@ -1,0 +1,74 @@
+あまり食べない|Rarely eaten
+おでん種|Oden stew
+から揚げ|Deep-fried
+しめサバ・カン詰|Cured in vinegar, canned
+たたき・かつお節|Seared, dried flakes
+たたき・刺し身|Minced raw, sashimi
+やや磯臭い|A little weedy in flavor
+カマボコ|Fish cake
+カマボコ・さつま揚げ|Fish cake, fried fish cake
+カマボコ・タラコ|Fish cake, salted roe
+カマボコ・煮物|Fish cake, stew
+カラスミ|Dried roe
+シーチキン|Canned tuna
+スルメ・塩辛|Dried squid, salted squid
+テンプラ|Tempura
+テンプラ・寿司種|Tempura, sushi
+テンプラ・焼き魚|Tempura, grilled
+テンプラ美味|Delicious as tempura
+バター焼き・ムニエル|Fried in butter, meuniere
+フライ・ムニエル|Fried, meuniere
+マダイの代用品|A stand-in for red sea bream
+刺し身|Sashimi
+刺し身・たたき|Sashimi, minced raw
+刺し身・ちり鍋|Sashimi, hot pot
+刺し身・スルメ|Sashimi, dried squid
+刺し身・兜焼き|Sashimi, roasted head
+刺し身・味噌漬け|Sashimi, miso-pickled
+刺し身・塩焼き|Sashimi, salt-grilled
+刺し身・寿司|Sashimi, sushi
+刺し身・寿司種|Sashimi, sushi
+刺し身・椀種|Sashimi, clear soup
+刺し身・洗|Sashimi, chilled sashimi
+刺し身・潮汁|Sashimi, clear soup
+刺し身・焼き物|Sashimi, grilled
+刺し身・照り焼き|Sashimi, teriyaki
+刺し身・煮付け|Sashimi, simmered
+刺し身・酢だこ|Sashimi, vinegared
+刺し身美味|Delicious as sashimi
+味噌汁・塩ゆで|Miso soup, salt-boiled
+味噌汁美味|Delicious in miso soup
+味噌漬け・から揚げ|Miso-pickled, deep-fried
+味噌漬け・粕漬け|Pickled in miso or sake lees
+塩焼き・あわ漬け|Salt-grilled, millet-pickled
+塩焼き・から揚げ|Salt-grilled, deep-fried
+塩焼き・つみれ|Salt-grilled, fish balls
+塩焼き・一夜干し|Salt-grilled, half-dried
+塩焼き・味噌漬け|Salt-grilled, miso-pickled
+塩焼き・照り焼き|Salt-grilled, teriyaki
+塩焼き・煮付け|Salt-grilled, simmered
+塩辛・刺し身|Salted squid, sashimi
+干物・薄造り・鍋物|Dried, thin sashimi, hot pot
+洗・刺し身|Chilled sashimi, sashimi
+焼き魚|Grilled
+照り焼き|Teriyaki
+照り焼き・塩焼き|Teriyaki, salt-grilled
+煮付け・から揚げ|Simmered, deep-fried
+煮付け・南蛮漬け|Simmered, spicy marinade
+煮付け・塩焼き|Simmered, salt-grilled
+煮付け・水炊き|Simmered, hot pot
+甘酢あんかけ|Sweet-and-sour sauce
+糸造り・干物|Thin-sliced sashimi, dried
+肝がうまい|The liver is delicious
+蒲焼き・テンプラ|Broiled in sauce, tempura
+薄造り・煮付け|Thin sashimi, simmered
+造り・塩焼き|Sashimi, salt-grilled
+酢の物|Vinegared
+酢の物・寿司種|Vinegared, sushi
+酢漬け|Pickled in vinegar
+釣りたてを刺し身|Sashimi, freshly caught
+鍋物・あん肝|Hot pot, steamed liver
+鍋物・塩焼き|Hot pot, salt-grilled
+鍋物・粕漬け|Hot pot, sake lees pickle
+食べない|Not eaten
+高級魚・刺し身|A prized fish, sashimi

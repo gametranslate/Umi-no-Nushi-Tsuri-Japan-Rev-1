@@ -1,0 +1,15 @@
+# Never commit game images, save data or build output
+*.sfc
+*.smc
+*.srm
+*.st
+*.state
+__pycache__/
+/_gt_tools/asar/
+/_gt_tools/snes9x/
+/Umi-no-Nushi-Tsuri-Japan-Rev-1/rom/
+/Umi-no-Nushi-Tsuri-Japan-Rev-1/tmp/
+/Umi-no-Nushi-Tsuri-Japan-Rev-1/handoff/
+/Umi-no-Nushi-Tsuri-Japan-Rev-1/playtest/
+/Umi-no-Nushi-Tsuri-Japan-Rev-1/build/out/
+/Umi-no-Nushi-Tsuri-Japan-Rev-1/build/test/

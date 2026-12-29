@@ -1,0 +1,80 @@
+id	severity	code	detail
+T063	WARN	GLOSSARY	海のぬし → Lord of the Sea
+T081	WARN	NUMBER	số trong JP không thấy trong EN: 2
+T114	WARN	GLOSSARY	メバル → Black Rockfish
+T150	WARN	GLOSSARY	マダイ → Red Sea Bream
+T251	WARN	GLOSSARY	磯アミ → keep net
+T270	WARN	NUMBER	số trong JP không thấy trong EN: 1
+T274	WARN	NUMBER	số trong JP không thấy trong EN: 9
+T278	WARN	NUMBER	số trong JP không thấy trong EN: 9
+T340	WARN	NUMBER	số trong JP không thấy trong EN: 1
+T341	WARN	NUMBER	số trong JP không thấy trong EN: 1
+T357	WARN	NUMBER	số trong JP không thấy trong EN: 5
+T475	WARN	NUMBER	số trong JP không thấy trong EN: 4
+T479	WARN	GLOSSARY	海のぬし → Lord of the Sea
+T481	WARN	NUMBER	số trong JP không thấy trong EN: 4
+T486	WARN	GLOSSARY	マンボウ → Ocean Sunfish
+T491	WARN	NUMBER	số trong JP không thấy trong EN: 100
+T496	WARN	GLOSSARY	クロマグロ → Bluefin Tuna
+T499	WARN	GLOSSARY	クロマグロ → Bluefin Tuna
+T507	WARN	GLOSSARY	海のぬし → Lord of the Sea
+T583	WARN	GLOSSARY	マンボウ → Ocean Sunfish
+T605	WARN	GLOSSARY	海のぬし → Lord of the Sea
+T608	WARN	GLOSSARY	モロコ → Giant Grouper
+T649	WARN	GLOSSARY	イサキ → Threeline Grunt
+T676	WARN	GLOSSARY	モロコ → Giant Grouper
+I_BAIT_51	WARN	GLOSSARY	ムロアジ → Mackerel Scad
+I_HOOK_01	WARN	GLOSSARY	メバル → Black Rockfish
+I_HOOK_03	WARN	GLOSSARY	イシダイ → Striped Knifejaw
+I_HOOK_15	WARN	GLOSSARY	マダイ → Red Sea Bream
+I_HOOK_18	WARN	GLOSSARY	ムロアジ → Mackerel Scad
+I_HOOK_23	WARN	NUMBER	số trong JP không thấy trong EN: 2
+I_HOOK_30	WARN	NUMBER	số trong JP không thấy trong EN: 4
+I_LURE_16	WARN	GLOSSARY	カツオ → Skipjack Tuna
+I_LURE_19	WARN	GLOSSARY	サワラ → Spanish Mackerel
+I_ROD_04	WARN	GLOSSARY	イシダイ → Striped Knifejaw
+I_ROD_05	WARN	GLOSSARY	モロコ → Giant Grouper
+I_FOE_31	WARN	GLOSSARY	カツオ → Skipjack Tuna
+F007_A	WARN	GLOSSARY	マダイ → Red Sea Bream
+F008_A	WARN	GLOSSARY	マダイ → Red Sea Bream
+F009_A	WARN	GLOSSARY	マダイ → Red Sea Bream
+F009_D	WARN	GLOSSARY	マダイ → Red Sea Bream
+F009_D	WARN	GLOSSARY	アカアマダイ → Red Tilefish
+F009_D	WARN	GLOSSARY	キアマダイ → Yellow Tilefish
+F011_D	WARN	NUMBER	số trong JP không thấy trong EN: 3
+F013_D	WARN	GLOSSARY	クチジロ → Whitemouth
+F016_D	WARN	GLOSSARY	クチグロ → Blackmouth
+F017_A	WARN	GLOSSARY	イシナギ → Striped Wreckfish
+F018_D	WARN	GLOSSARY	イシモチ → Croaker
+F022_A	WARN	GLOSSARY	イワシ → Sardine
+F035_D	WARN	NUMBER	số trong JP không thấy trong EN: 1,3
+F036_A	WARN	GLOSSARY	ブダイ → Parrotfish
+F037_D	WARN	GLOSSARY	カンパチ → Amberjack
+F038_D	WARN	GLOSSARY	マダイ → Red Sea Bream
+F041_D	WARN	NUMBER	số trong JP không thấy trong EN: 2
+F046_D	WARN	GLOSSARY	クロマグロ → Bluefin Tuna
+F047_D	WARN	NUMBER	số trong JP không thấy trong EN: 2,3
+F047_D	WARN	GLOSSARY	クロマグロ → Bluefin Tuna
+F048_D	WARN	GLOSSARY	コウイカ → Cuttlefish
+F054_D	WARN	GLOSSARY	サワラ → Spanish Mackerel
+F061_D	WARN	GLOSSARY	スズキ → Sea Bass
+F063_A	WARN	GLOSSARY	メバル → Black Rockfish
+F064_D	WARN	NUMBER	số trong JP không thấy trong EN: 1
+F072_D	WARN	NUMBER	số trong JP không thấy trong EN: 1
+F077_D	WARN	NUMBER	số trong JP không thấy trong EN: 4
+F087_D	WARN	NUMBER	số trong JP không thấy trong EN: 3
+F095_D	WARN	NUMBER	số trong JP không thấy trong EN: 3
+F099_D	WARN	NUMBER	số trong JP không thấy trong EN: 1
+F104_D	WARN	NUMBER	số trong JP không thấy trong EN: 2
+F107_D	WARN	NUMBER	số trong JP không thấy trong EN: 1,3
+I_HOOK_03	WARN	INCONSISTENT	cùng JP, bản phổ biến: Striped Knifejaw
+I_HOOK_18	WARN	INCONSISTENT	cùng JP, bản phổ biến: Mackerel Scad
+I_LURE_23	WARN	INCONSISTENT	cùng JP, bản phổ biến: Squid
+F104_N	WARN	INCONSISTENT	cùng JP, bản phổ biến: Rockfish Hook
+F033_N	WARN	INCONSISTENT	cùng JP, bản phổ biến: Flounder Hook
+F072_N	WARN	INCONSISTENT	cùng JP, bản phổ biến: Goby Hook
+F061_N	WARN	INCONSISTENT	cùng JP, bản phổ biến: Sea Bass Hook
+F097_N	WARN	INCONSISTENT	cùng JP, bản phổ biến: Gnomefish Hook
+F091_N	WARN	INCONSISTENT	cùng JP, bản phổ biến: Red Bream Hook
+F053_N	WARN	INCONSISTENT	cùng JP, bản phổ biến: Halfbeak Hook
+F105_A	WARN	INCONSISTENT	cùng JP, bản phổ biến: Grouper Hook

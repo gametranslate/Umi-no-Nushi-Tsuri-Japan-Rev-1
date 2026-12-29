@@ -1,0 +1,244 @@
+T316|[D9] appeared!
+T317|You have no food left.
+T318|What will you do?
+T319|You stomped with all your might!
+T320|You threw a stone with all your might!
+T321|You punched with all your might!
+T322|You thrust the harpoon with all your might!
+T323|You stood your ground with all your might!
+T324|You ran for your life!
+T325|[D9] strikes back!
+T326|[D9] attacks!
+T327|[D9] came crashing in!
+T328|You defeated the [D9].
+T329|The [D9] has calmed down.
+T330|[D9] caught you.
+T331|[D9] did not follow you.
+T332|[D9] finished you off.
+T333|[D9] swallowed you up.
+T334|You took [DA] damage.
+T335|You dealt [DA] damage.
+T336|Your maximum stamina rose to [DA]!
+T337|You gained [DA] experience.
+T338|It dodged you.
+T339|It was carrying some chum.
+T340|It was carrying one hook.
+T341|A fish was stolen: [D8]
+T342|[CD] is completely worn out.
+T343|You gave it the [D5].
+T344|You gave it the [D8].
+T345|[D9] took it happily and left. Your friendship grew by [DA].
+T346|[D9] happily ate it up. Your friendship grew by [DA].
+T347|If you don't eat something, you'll collapse.
+T348|You swam until you collapsed, exhausted.
+T349|You paddled until you collapsed, exhausted.
+T350|[D9] took it happily and left. You became the best of friends.
+T351|[D9] happily ate it up. You became the best of friends.
+T352|[D9] gave you an adorable look.
+T353|[D9] ate the [D8] and keeled over.
+T354|You can't tame the [D9] with food.
+T355|You have no fish left.
+T356|You dodged the [D9]'s attack.
+T357|This is the [D8] tournament! The total length of five fish decides your rank. The entry fee is [DA] yen, and first prize is 2000 yen. Your fish go back to the sea after we measure them. Do your best and bring us five at once!
+T358|You've got a catch, I see. Measure it for the [DA] yen entry fee?
+T359|[DA] fish, [D4] cm in all.
+T360|Congratulations! You are now number [DA].
+T361|Your last record was better, so we won't enter this one. Please try again!
+T362|You've got no money? Oh, all right, then!
+T363|Oh, that's a shame.
+T364|Congratulations! You are awarded a prize of 2000 yen.
+T365|You are now at the top of the rankings!
+T373|Grouper Records
+T374|In this contest we count how many [D8] you can catch. The entry fee is [DA] yen, and first prize is 2000 yen. We keep the fish we count. Do your best and bring us your catch!
+T375|You've got a catch, I see. Count your whiting for the [DA] yen entry fee?
+T376|That makes [D4] fish.
+T377|In this contest we compare the size of marlin. The entry fee is [DA] yen, and first prize is 3000 yen. We keep the fish we measure. Bring us a big one!
+T378|You've got a catch, I see. Measure your marlin for the [DA] yen entry fee?
+T379|Its full length is [D4] cm.
+T380|Added to your earlier catches, that makes [D4] fish in all.
+T381|Congratulations! You are awarded a prize of 3000 yen.
+T382|There is nothing inside.
+T383|You opened the treasure chest. Inside was the [D2].
+T384|You opened the treasure chest. Inside was the [D5].
+T385|You opened the treasure chest. Inside was the [D3].
+T386|Your progress has been recorded.
+T387|What will you offer to the Jizo statue?
+T388|You offered the [D5].
+T389|The treasure chest is locked.
+T390|You're now using [CE].
+T391|[CE]: It's already on the hook.
+T392|You can't put on any bait without a hook.
+T393|You put on the [CF].
+T394|You have no bait.
+T395|You have no lures.
+T396|This bait is too big for your hook.
+T397|This bait is too small for your hook.
+T398|You'll use the [D8] you caught as live bait.
+T399|You have no flies.
+T400|You put on the [D1].
+T401|You put on the [D2].
+T402|You switched to the [D3].
+T403|Choose a hook.
+T404|Choose a float.
+T405|Choose a rod.
+T406|Choose a sinker.
+T407|Choose a lure.
+T408|Choose a fly.
+T409|You have no hooks left.
+T410|You have no floats.
+T411|You have no rods.
+T412|You have no sinkers.
+T413|You have no baskets.
+T414|You have no bishi cages.
+T415|You decided to go float fishing.
+T416|You decided to fish with live bait.
+T417|You decided to go lure fishing.
+T418|You decided to go night fishing.
+T419|You decided to fish by casting out.
+T420|You scattered the chum.
+T421|You just scattered some. There's no need for more yet.
+T422|Scatter the chum at the water's edge.
+T423|You can't choose while swimming.
+T424|You can't use that with this kind of fishing.
+T425|You decided to fish by feel, with no float.
+T426|You decided to go free-line fishing.
+T427|You decided to fish along the wall.
+T428|You decided to fish with a sabiki rig.
+T429|You decided to go basket fishing.
+T430|You decided to go surf casting.
+T431|You decided to fish with a bishi cage.
+T432|You decided to go squid fishing.
+T433|You decided to go octopus fishing.
+T434|You decided to go crab fishing.
+T435|You decided to go trolling.
+T436|You can't put on the [D2].
+T437|The [D2] is already on.
+T438|The [D1] is already on.
+T439|You can't put on the [D1].
+T440|You landed the [D8]! It's [DA] cm.
+T441|It took your hook! [D8] got away. You took [DA] damage.
+T442|[CD] is completely worn out.
+T443|[D8] got away with your bait.
+T444|You landed a young [D8]! It's [DA] cm.
+T445|[D8] swam off in good spirits.
+T446|You landed the [D8]! At [DA] cm, it's your best one ever!
+T447|Your keep net is now full.
+T448|Your cooler is now full.
+T449|It took your lure! [D8] got away. You took [DA] damage.
+T450|It took your fly! [D8] got away. You took [DA] damage.
+T451|It took your rig! [D8] got away. You took [DA] damage.
+T452|[D8] got away.
+T453|You landed the [D8]! You gained [DA] experience.
+T454|You landed the [D8]! You gained [DA] experience./Your maximum stamina rose to [D4]!
+T455|Your live bait died.
+T456|Your live bait got away! You took [DA] damage.
+T457|Your rig broke.
+T458|Your lure broke.
+T459|Your fly broke.
+T460|Your hook is ruined.
+T461|You hurt your hand and took [DA] damage.
+T462|[CE]
+T463|[CF]
+T464|[D1]
+T465|[D2]
+T466|[D3]
+T467|[D5]
+T468|[D8]
+T469|Morning. The sun peeks over the horizon and spreads a carpet of golden light across the sea. The tide has washed the footprints from the sand overnight. Waves hurl themselves ashore and shatter, trying to swallow everything up. Meanwhile, beneath the waves, countless kinds of fish swim merrily about.
+T470|One day, [CD]'s friend Hiroki came by.
+T471|Heeey, [CD]!
+T472|Yo, Hiroki! Come to take me fishing?
+T473|I'm off to catch the Lord of the Sea!
+T474|The Lord of the Sea?
+T475|The Lord of the Sea is a blue marlin, four meters long! Nobody's ever been able to land it. But I'm gonna catch it, no matter what! See ya!
+T476|........
+T477|.....Hm, hm, hmmm.
+T478|All right! I'm gonna be the one who catches the Lord of the Sea!
+T479|After hearing that, [CD] decided to set out and catch the Lord of the Sea, too.
+T480|You're such a sore loser. You just can't stand little Hiroki beating you, can you?
+T481|Boys are always like this... Just how do you plan to land a four-meter blue marlin?
+T482|If you want a blue marlin, go trolling in the open sea. Don't you dare lose to Hiroki!
+T483|One day, [CD] was reading a book called "The Gentle Lord of the Sea."
+T484|...To help a friend whose tail fin had been bitten off by a shark, the ocean sunfish gave away its own tail fin.
+T485|Ever since, the ocean sunfish has been called the gentle Lord of the Sea. Legend says that if you meet one, your wish is sure to come true.
+T486|After reading the story, [CD] decided to set out and meet the ocean sunfish, the Lord of the Sea.
+T487|Ocean sunfish are super rare, you know. No way you'll ever meet one!
+T488|My wish is for you to come home safe, [CD]. Take care out there, dear.
+T489|Dad's wish is for his allowance to go up to 1000 yen. Put in a word with your mother for me, will you?
+T490|One day, a wise old woman came to call...
+T491|I'm a hundred years old, and still so lively and wise because I eat a dish that's good for the brain. [CD], dear, won't you make it for me?
+T492|Cooking? Leave it to me! What kind of dish makes you smarter?
+T493|You take a huge bluefin tuna, the one they call the Lord of the Sea, and roast its head. It's called kabuto-yaki.
+T494|........
+T495|.....I'll make it.
+T496|After hearing that, [CD] decided to roast the head of the huge bluefin tuna known as the Lord of the Sea.
+T497|I wanna try eating a tuna's eyeball! The old lady said it makes you smart.
+T498|If Mom goes away, who'll do the cooking, the cleaning and the laundry? Not me!
+T499|Bring home a real whopper of a bluefin! I'd love a drink with some fatty tuna sashimi.
+T500|One day, a piece of direct mail arrived.
+T501|Hello! You've got mail.
+T502|Thanks for the delivery!
+T503|Southern Far Isle, Open Sea
+T504|Giant Grouper
+T505|"In Search of the Lord of the Sea"/Dear Sir, every angler dreams of the big one. I, the Lord of the Sea, will make your dream come true. I await your challenge./Sincerely yours
+T506|........ ........I'm gonna catch it.
+T507|After reading the letter, [CD] decided to go and catch the Lord of the Sea.
+T508|They say there's a giant grouper as big as a grown-up! It'll be easy for you, Dad!
+T509|I know about those. A giant grouper is also called a longtooth grouper, right?
+T510|You fall for letters like that every time. Besides, you haven't even fished lately.
+T511|I'm home!
+T512|Welcome back!
+T513|[CD] told everyone about landing the blue marlin, the Lord of the Sea.
+T514|Blue marlin are amazing fighters. They're strong, and they're huge, and...
+T515|Everyone cheered with joy at the story.
+T516|Hooray!
+T517|Well done! That's my boy!
+T518|Stop playing around and do your homework. Your Fishing Notes still aren't done.
+T519|Did you really catch it? I'll believe you when your Fishing Notes are complete.
+T520|I'm home!
+T521|Welcome back!
+T522|[CD] told everyone about meeting the legendary Lord of the Sea.
+T523|The ocean sunfish, the Lord of the Sea, was flat and huge. A gentle fish with no tail fin. I made lots and lots of wishes!
+T524|Everyone cheered with joy at the story.
+T525|Hooray!
+T526|My allowance still isn't 1000 yen! Stop playing and get your Fishing Notes done!
+T527|I should have wished for your father to work harder. And what did you wish for out there, [CD]?
+T528|Your wish was about Hiroki, wasn't it, Sis? I know all about it!
+T529|I'm home!
+T530|Welcome back!
+T531|[CD] cooked the bluefin tuna, the Lord of the Sea, right away, and the whole family dug right in together.
+T532|Munch, munch! Chomp, chomp! .....
+T533|It was so good, everyone cheered.
+T534|Hooray!
+T535|Well done. Nobody cooks like you do.
+T536|I can't match your cooking, Mom. I'll help out, so teach me how to make it!
+T537|Yummy, Mom! Make it again on my birthday! And do finish your Fishing Notes soon.
+T538|I'm home!
+T539|Welcome back!
+T540|[CD] told everyone about landing the Lord of the Sea.
+T541|The giant grouper, Lord of the Sea, was huge, and heavy, and ferocious, and...
+T542|Everyone cheered with joy at the story.
+T543|Hooray!
+T544|I see you in a new light. You're wonderful, dear! I'm sure you can complete your Fishing Notes, too. Good luck!
+T545|Dad! You need to do your job, too! And Mom, you're way too soft on him.
+T546|Dad, you're awesome!
+T547|And they all lived happily ever after.
+T548|Monkfish live way down deep in the sea.
+T549|Monkfish are really ugly, you know. But they're really delicious, too!
+T550|Monkfish are meat eaters, so use live bait to catch one.
+T551|Eat monkfish and you'll grow up big and strong, and never get sick.
+T552|They're having a baby at Hiroki's house! I'm gonna catch a monkfish to celebrate!
+T553|I'm going to catch a monkfish to celebrate the baby at Hiroki's house.
+T554|I'm off to catch a monkfish to celebrate the baby at Hiroki's place!
+T555|I'm going to catch a monkfish to celebrate the baby at Hiroki's house.
+T556|What do I do, what do I do? I sure hope it's a little sister.
+T557|It'll be all right, it'll be all right. The baby will be born safely, won't it?
+T558|Hff, hff... ...... Hff! I think it's coming!
+T559|There, there, you're doing fine. The baby will be born safely, don't you worry.
+T560|Yes, I can see the head! Just a little more. You can do it!
+T561|Nnngh..... ........ Pop!
+T562|..... Wah..... Waaah! Waaah!
+T563|You did so well. Congratulations! It's a lovely little girl.
+T564|Hooray! Hooray! Everyone cheered with joy.
+T565|I'm gonna cook something to celebrate!
+T566|I'll cook something to celebrate, and it'll be every bit as good as Mom's!

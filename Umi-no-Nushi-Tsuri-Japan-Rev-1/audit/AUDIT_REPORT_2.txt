@@ -1,0 +1,4 @@
+AUDIT 2 - tên, thuật ngữ, giọng nhân vật
+(Bản .md gốc bị lean.py xoá nhầm; bản này dựng lại từ audit2_changes.tsv.)
+- Đọc lại: 1244/1244 dòng.
+- Sửa 4 dòng: T023 (thiếu "Black" trong tên giải cá tráp đen), T391, F024_D, F088_D (autumn -> fall cho thống nhất tiếng Anh Mỹ).

@@ -1,0 +1,14 @@
+T015 | - | Breakwater
+T016 | - | Beach
+T017 | - | Rocky Shore
+T018 | - | Coast
+T019 | - | Mid-sea Isle
+T020 | - | Open Sea
+T021 | - | Far Isle
+T182 | - | Breakwater
+T183 | - | Beach
+T184 | - | Rocky Shore
+T185 | - | Coast
+T186 | - | Mid-sea Isle
+T187 | - | Open Sea
+T188 | - | Far Isle

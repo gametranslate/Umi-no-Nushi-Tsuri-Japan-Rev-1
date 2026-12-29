@@ -1,0 +1,538 @@
+T676	Hey there, grouper master!	
+T677	The waves are high around this West Far[n]Isle, so be careful.	
+T678	This area is like my own backyard. The[n]West Far Isle up ahead is a perfect[n]fishing spot.	
+T679	Thank you so much for your help when I[n]was laying my eggs.	
+T680	I'll take you to the West Far Isle up[n]ahead. Climb on my back!	
+T681	Let's go back to the East Far Isle. Climb[n]on my back!	
+T682	Hold on tight!	
+T683	Well then, see you again soon!	
+T684	If you want the water, try and get past[n]my attacks! Come in front of me, and I'll[n]squirt you with ink.[n]Bring me an octopus pot, and I'll climb[n]inside. You can push just one pot at a[n]time. Go ahead and try!	
+T685	Ptooey![n]Too bad!	
+T686	Thank you! Now I can live safely inside[n]my octopus pot. Take all the water you[n]like.	
+T708	At last, you found the Lord of the Sea!	
+T709	At last, you found the monkfish!	
+T710	It sure works up a good sweat. Wanna[n]give it a try?	
+I_BAIT_00	Ragworm Piece	
+I_BAIT_01	Ragworm	
+I_BAIT_02	Ragworm Bunch	
+I_BAIT_03	Lugworm Piece	
+I_BAIT_04	Lugworm	
+I_BAIT_05	Lugworm Bunch	
+I_BAIT_06	Rockworm Piece	
+I_BAIT_07	Rockworm	
+I_BAIT_08	Rockworm Bunch	
+I_BAIT_09	Sandworm Piece	
+I_BAIT_10	Sandworm	
+I_BAIT_11	Sandworm Bunch	
+I_BAIT_12	Tubeworm Piece	
+I_BAIT_13	Tubeworm	
+I_BAIT_14	Tubeworm Bunch	
+I_BAIT_15	Fanworm Piece	
+I_BAIT_16	Fanworm	
+I_BAIT_17	Fanworm Bunch	
+I_BAIT_18	Mussel	
+I_BAIT_19	Shelled Mussel	
+I_BAIT_20	Turban Shell	
+I_BAIT_21	Clam	
+I_BAIT_22	Black Abalone	
+I_BAIT_23	Tokobushi Abalone	
+I_BAIT_24	Dough Bait	
+I_BAIT_25	Fake Worm Piece	
+I_BAIT_26	Fake Worm	
+I_BAIT_27	Fake Worm Bunch	
+I_BAIT_28	Shrimp	
+I_BAIT_29	Crayfish	
+I_BAIT_30	Krill	
+I_BAIT_31	Krill x2	
+I_BAIT_32	Red Shrimp	
+I_BAIT_33	Red Shrimp Bunch	
+I_BAIT_34	Prawn	
+I_BAIT_35	Tail-hooked Prawn	
+I_BAIT_36	Spiny Lobster	
+I_BAIT_37	Pea Crab	
+I_BAIT_38	Tank Crab	
+I_BAIT_39	Crab Claw	
+I_BAIT_40	Shore Crab	
+I_BAIT_41	Mantis Shrimp	
+I_BAIT_42	Sea Louse	
+I_BAIT_43	Green Seaweed	
+I_BAIT_44	Haba Seaweed	
+I_BAIT_45	Gulfweed	
+I_BAIT_46	Sardine	
+I_BAIT_47	Sardine Strip	
+I_BAIT_48	Horse Mackerel	
+I_BAIT_49	H. Mackerel Strip	
+I_BAIT_50	Mackerel Scad	
+I_BAIT_51	Scad Strip	
+I_BAIT_52	Butterfish	
+I_BAIT_53	Butterfish Strip	
+I_BAIT_54	Squid	
+I_BAIT_55	Squid Strip	
+I_BAIT_56	Mackerel	
+I_BAIT_57	Mackerel Strip	
+I_BAIT_58	Silkworm Pupa	
+I_BAIT_59	Sea Urchin	
+I_BAIT_60	Hermit Crab	
+I_BAIT_61	Watermelon	
+I_HOOK_00	Black Bream Hook	
+I_HOOK_01	Rockfish Hook	
+I_HOOK_02	Blackfish Hook	
+I_HOOK_04	Iseama Hook	
+I_HOOK_05	Sode Hook	
+I_HOOK_06	Flounder Hook	
+I_HOOK_07	Goby Hook	
+I_HOOK_08	Whiting Hook	
+I_HOOK_09	Streamline Hook	
+I_HOOK_10	Sea Bass Hook	
+I_HOOK_11	Kaizu Hook	
+I_HOOK_12	Gnomefish Hook	
+I_HOOK_13	Round Seigo Hook	
+I_HOOK_14	Deep-sea Dropper	
+I_HOOK_15	Red Bream Hook	
+I_HOOK_16	Halfbeak Hook	
+I_HOOK_17	Surfperch Hook	
+I_HOOK_19	Large Gnomefish Hook	
+I_HOOK_20	Grouper Hook	
+I_HOOK_21	Brakuri Rig	
+I_HOOK_22	Octopus Hook with Crab	
+I_HOOK_23	Double Hook	
+I_HOOK_24	Pine-needle Rig	
+I_HOOK_25	Dropper Rig	
+I_HOOK_26	Squid Rig (Horn)	
+I_HOOK_27	Squid Rig (Sutte)	
+I_HOOK_29	Sabiki Rig	
+I_HOOK_30	Quad Hook	
+I_LURE_00	Floating Minnow	
+I_LURE_01	Sinking Minnow	
+I_LURE_11	Jig	
+I_LURE_13	Worm Lure	
+I_LURE_14	Squid Jig	
+I_LURE_15	Kagura Fly (Inada)	
+I_LURE_16	Kagura Fly (Skipjack)	
+I_LURE_17	Kagura Fly (Tuna)	
+I_LURE_18	Kagura Fly (Mahi-Mahi)	
+I_LURE_19	Kagura Fly (Mackerel)	
+I_LURE_20	Kagura Fly (Marlin)	
+I_LURE_21	Kagura Fly (Blue Marlin)	
+I_LURE_22	Horn Hook	
+I_LURE_24	Flying Fish Lure	
+I_ROD_00	Light Rod 5 m	
+I_ROD_01	Shore Rod No. 1 5.3 m	
+I_ROD_02	Shore Rod No. 3 5.3 m	
+I_ROD_03	Shore Rod No. 5 5.3 m	
+I_ROD_04	Knifejaw Rod 5.2 m	
+I_ROD_05	Grouper Rod 5 m	
+I_ROD_06	Drop Rod 3 m	
+I_ROD_07	Wall Rod 5 m	
+I_ROD_08	Boat Tip-Action 2.5 m	
+I_ROD_09	Boat Light Rod 2.5 m	
+I_ROD_10	Boat Medium Reel 2.5 m	
+I_ROD_11	Boat Power Reel 2.5 m	
+I_ROD_12	Boat Big-Game 2.7 m	
+I_ROD_13	Boat Deep-Sea 2.3 m	
+I_ROD_14	Boat Live-Bait 2.4 m	
+I_ROD_15	Boat Chum Rod 3.6 m	
+I_ROD_16	Boat Squid Rod 2.4 m	
+I_ROD_17	Casting Rod 4 m	
+I_ROD_18	Lure Rod 8 ft	
+I_ROD_19	Lure Rod 10 ft	
+I_ROD_20	Lure Rod 14 ft	
+I_ROD_21	Light Rod 30 lb	
+I_ROD_22	Medium Rod 50 lb	
+I_ROD_23	Heavy Rod 80 lb	
+I_ROD_24	Super-Heavy Rod 130 lb	
+I_FOOD_00	Juice	
+I_FOOD_01	Mandarin	
+I_FOOD_02	Milk	
+I_FOOD_03	Bread	
+I_FOOD_04	Rice Ball	
+I_FOOD_05	Pickled Plum Lunch	
+I_FOOD_06	Salmon Lunch	
+I_FOOD_07	Mushroom	
+I_FOOD_10	Canteen	
+I_FOOD_11	Empty Canteen	
+I_TOOL_00	Canoe	
+I_TOOL_01	Magnifying Glass	
+I_TOOL_02	Fishing Notes	
+I_TOOL_03	Postcard	
+I_TOOL_04	Chum, Full	
+I_TOOL_05	Chum, Half	
+I_TOOL_06	Chum, A Little	
+I_TOOL_07	Keep Net (holds 10)	
+I_TOOL_08	Cooler (holds 20)	
+I_TOOL_09	Large Cooler (holds 40)	
+I_TOOL_10	Compass	
+I_TOOL_11	Stereo	
+I_TOOL_12	Mono	
+I_TOOL_13	Key	
+I_TOOL_14	Life Jacket	
+I_TOOL_15	Rock Boots	
+I_TOOL_16	Deck Boots	
+I_TOOL_17	Leather Gloves	
+I_TOOL_18	Sunglasses	
+I_TOOL_19	Headlight	
+I_TOOL_20	Landing Net	
+I_TOOL_21	Gaff	
+I_TOOL_22	Fishing News	
+I_TOOL_23	Pirate's Map	
+I_TOOL_24	Whale's Whisker	
+I_TOOL_25	Event 3	
+I_TOOL_26	Event 4	
+I_TOOL_27	Event 5	
+I_RIG_00	Ball Float	
+I_RIG_01	Stick Float	
+I_RIG_02	Chili Pepper Float	
+I_RIG_03	Standing Float	
+I_RIG_04	Ringed Standing Float	
+I_RIG_05	Parrotfish Float	
+I_RIG_06	Cone Float	
+I_RIG_07	Foam Cone Float	
+I_RIG_08	Underwater Cone Float	
+I_RIG_09	Electric Float	
+I_RIG_10	Glow Stick Foam Float	
+I_RIG_11	Casting Float	
+I_RIG_12	Shimori Float	
+I_RIG_13	Split Shot	
+I_RIG_14	Small Teardrop Sinker	
+I_RIG_15	Spike Tenbin Sinker	
+I_RIG_16	Jet Tenbin Sinker	
+I_RIG_17	Odawara Sinker	
+I_RIG_18	Date Sinker	
+I_RIG_19	Large Teardrop Sinker	
+I_RIG_20	Tenbin Sinker	
+I_RIG_21	Dropper + Tenbin Rig	
+I_RIG_22	Chum Net Basket	
+I_RIG_23	Flip Basket	
+I_RIG_24	Wire Basket	
+I_RIG_25	Plastic Basket	
+I_RIG_26	Wire Bishi	
+I_RIG_27	Plastic Bishi	
+I_RIG_28	Stainless Can	
+I_RIG_29	Glow Stick	
+I_FOE_01	Shore Crab	
+I_FOE_02	Crow	
+I_FOE_03	Seagull	
+I_FOE_04	Calico Cat	
+I_FOE_05	Starfish	
+I_FOE_06	Sea Cucumber	
+I_FOE_07	Tern	
+I_FOE_08	Sandpiper	
+I_FOE_11	Sea Slug	
+I_FOE_12	Kite	
+I_FOE_13	Cormorant	
+I_FOE_14	Otter	
+I_FOE_15	Black-tailed Gull	
+I_FOE_16	White-tailed Eagle	
+I_FOE_17	Dolphin	
+I_FOE_18	Hammerhead Shark	
+I_FOE_19	Humpback Whale	
+I_FOE_20	Sea Anemone	
+I_FOE_21	Eight-armed Starfish	
+I_FOE_22	Rock Crab	
+I_FOE_23	Murrelet	
+I_FOE_24	Seal	
+I_FOE_25	Jellyfish	
+I_FOE_26	Albatross	
+I_FOE_27	Fur Seal	
+I_FOE_28	Great White Shark	
+I_FOE_29	Sperm Whale	
+I_FOE_31	Booby	
+I_FOE_32	Shearwater	
+I_FOE_33	Sea Snake	
+I_FOE_34	Giant Wave	
+F000_N	Rabbitfish	
+F000_D	Eats small creatures such as shrimp and lugworms, as well as seaweed. The venomous spines on its fins give a painful sting. It pulls hard for its size.	
+F000_C	Miso-pickled, deep-fried	
+F001_N	Greenling	
+F001_D	Peeks out of its hole and waits for food to fall from above. It eats the eggs of its own kind, so the males stand guard over theirs.	
+F001_C	Sashimi, freshly caught	
+F002_N	Sunrise Perch	
+F002_D	Lives in schools over fairly deep coastal reefs. Offshore anglers catch it along with alfonsino. A meat eater that feeds on crustaceans and small fish.	
+F002_C	Salt-grilled, simmered	
+F003_N	Red Barracuda	
+F003_D	Swims in schools near the surface and in midwater offshore. Eats small fish such as sardines and mackerel. Often cuts your leader with its sharp teeth.	
+F003_C	Salt-grilled, half-dried	
+F004_N	Red Rockfish	
+F004_D	Gathers at deep-sea drop-offs and eats shrimp, squid and fish. Its big eyes pop out from the pressure change on the way up, so it's nicknamed "Menuke."	
+F004_C	Simmered, hot pot	
+F005_A	Japanese Jack Mackerel	
+F005_D	Roams in schools through the middle and lower waters off all of Japan's coasts. A row of spiny scales called zengo runs along its side. Best in summer.	
+F005_C	Minced raw, sashimi	
+F006_N	Conger Eel	
+F006_D	Like the freshwater eel, it hatches into a leaf-shaped larva. It is slimy and has no scales. Pokes its head out of the sand by day and feeds at night.	
+F006_C	Tempura, sushi	
+F007_N	Red Tilefish	
+F007_A	Tilefish	
+F007_D	A bottom fish that digs its burrow in sand and mud. Its mouth is small, so use small pieces of bait and make them dance to tempt it.	
+F007_C	Pickled in miso or sake lees	
+F008_N	Yellow Tilefish	
+F008_D	Its fins and body are yellower than the red tilefish's. A silver band runs from eye to mouth. It doesn't grow very big, and its flavor is a step below.	
+F009_N	White Tilefish	
+F009_D	The white tilefish lives in the shallows, the red one deeper, and the yellow one deepest. This is the biggest and tastiest of the three.	
+F010_N	Webfoot Octopus	
+F010_D	When boiled, the eggs inside the female look like grains of rice, so it's called iidako, "rice octopus." Hides in shells on shallow sand inside bays.	
+F010_C	Oden stew	
+F011_N	Threeline Grunt	
+F011_D	The young have three brown stripes, so they're called "uribo," like striped boar piglets. Schools stay near the bottom by day and rise at night.	
+F011_C	Salt-grilled, deep-fried	
+F012_N	Spotted Knifejaw	
+F012_D	Lives on coastal reefs. Its beak-like mouth crunches up turban shells, barnacles, sea urchins and crabs, shell and all.	
+F012_C	Sashimi, salt-grilled	
+F013_N	Whitemouth	
+F013_D	In old age, the spotted knifejaw loses its pattern and turns white around the mouth, hence the name. Pulls even harder than the striped knifejaw.	
+F014_N	Stone Flounder	
+F014_D	Prefers sand to mud. It has rows of stone-like bony plates and a smooth skin. Males are small. Best in summer, but some dislike its slight smell.	
+F014_C	Sashimi, simmered	
+F015_D	Its strong, beak-like teeth crush sea urchins and shellfish. Look for it near the bottom of reefs where currents meet.	
+F015_C	Chilled sashimi, sashimi	
+F016_N	Blackmouth	
+F016_D	The hard-pulling king of the shore. In old age, the striped knifejaw loses its stripes and turns black around the mouth, hence the name.	
+F017_N	Striped Wreckfish	
+F017_A	Bigmouth Wreckfish	
+F017_D	Lives on deep reefs and dives for the rocks as soon as it bites. Its liver is so rich in vitamin A that eating it can poison you.	
+F018_N	Croaker	
+F018_A	Nibe Croaker	
+F018_D	Makes a croaking sound with its air bladder. Its Japanese name, "stone holder," comes from its big ear stones. Bites at night or in murky water by day.	
+F018_C	Fish cake, fried fish cake	
+F019_N	Brassy Chub	
+F019_D	Gathers around rough coasts and far-off islands. A popular catch for winter shore fishing. Eats shrimp, crabs, haba seaweed and other seaweeds.	
+F019_C	Salt-grilled, miso-pickled	
+F020_N	Dogtooth Tuna	
+F020_D	Roams near the surface along the coast in small schools, eating sardines, mackerel, squid and flying fish. Not very tasty.	
+F020_C	Teriyaki	
+F021_N	Threadfin Bream	
+F021_D	The top of its tail fin is long, and as it swims it looks like it's spinning yellow thread. Lives on muddy bottoms and eats small bottom creatures.	
+F022_A	Japanese Anchovy	
+F022_D	Roams near the surface along the coast. It was once the biggest catch in all of Japan's fisheries. Try breakwater tips where the tide flows well.	
+F022_C	Salt-grilled, fish balls	
+F023_N	Horseface Filefish	
+F023_D	A master bait thief that nibbles with its small mouth. Named for its long, horse-like face. Often hooked by anglers after red sea bream.	
+F023_C	Dried, thin sashimi, hot pot	
+F024_N	Surfperch	
+F024_D	Bears live young instead of laying eggs. Mates around autumn and gives birth the next spring. Look for it over rocky bottoms with seaweed.	
+F024_C	Simmered, salt-grilled	
+F025_N	False Fusilier	
+F025_D	Lives on deep reefs. It pulls hard and tastes good, too. A meat eater that feeds on small fish, squid and shrimp. Its back is the color of a ripe plum.	
+F026_N	Snake Mackerel	
+F026_A	Roudi Escolar	
+F026_D	Lives on the continental shelf floor and rises at night. Sometimes hooked by red rockfish anglers. A meat eater that feeds on shrimp, crab and squid.	
+F026_C	Fish cake	
+F027_N	Devil Stinger	
+F027_D	The sharp spines on its back are venomous and hurt terribly. It has soft skin and no scales. Lives in sand and mud and eats bottom creatures.	
+F027_C	Sashimi, clear soup	
+F028_N	Whitefin Trevally	
+F028_D	Has a black band on its dorsal and anal fins. Digs worms, shrimp and shellfish out of the sand and mud, from the shallows to fairly deep water.	
+F028_C	Sashimi, salt-grilled	
+F029_N	Marbled Rockfish	
+F029_D	Pounces on any food it sees without a second thought. Watch out for its sharp dorsal fin. Mates from winter to early spring and bears live young.	
+F030_N	Skipjack Tuna	
+F030_D	Huge schools swim near the surface at over 40 km/h. Goes north in spring and summer and south in fall and winter to stay in warm water. Eats sardines.	
+F030_C	Seared, dried flakes	
+F031_N	Black Trevally	
+F031_D	Has black, spiny scales on its side near the tail. Lives on the slopes of reefs and coral where the tide flows well. A meat eater that loves fish.	
+F032_A	---	
+F033_A	Littlemouth Flounder	
+F033_D	Changes its color and even its pattern to match its surroundings. Often caught in the Sea of Japan, where the slender ones are called "kuchiboso."	
+F033_C	Simmered, deep-fried	
+F034_N	Filefish	
+F034_D	Covered in tough skin as rough as a file. A master bait thief that eats anything: small fish, crustaceans, shellfish and seaweed.	
+F034_C	The liver is delicious	
+F035_N	Skate	
+F035_D	Lives on the bottom, from the shallows to fairly deep water. The male has one row of thorns on its tail; the female has three. Made into fish paste.	
+F036_N	Bulgehead Wrasse	
+F036_A	Asian Sheepshead	
+F036_D	The male has a big bump on its forehead. Tears off shellfish and crabs with its huge jaws and crushes them. Pairs live on reefs thick with seaweed.	
+F036_C	Deep-fried	
+F037_N	Amberjack	
+F037_D	From above, the dark bands by its eyes look like the character for "eight" (hachi), hence its name, kanpachi. The big ones don't taste as good.	
+F037_C	A prized fish, sashimi	
+F038_N	Yellow Sea Bream	
+F038_D	A little yellower than the red and crimson sea bream. Lives on the muddy floor of the continental shelf. Eats shrimp, crab, squid and small fish.	
+F038_C	In place of red sea bream	
+F039_N	Sharpnose Puffer	
+F039_D	A small, poisonous puffer often hooked by shore anglers. Found around coastal reefs. A greedy meat eater and a master bait thief.	
+F039_C	Not eaten	
+F040_N	Foxfish	
+F040_D	Lives on fairly deep reefs and feeds mainly on bottom creatures. Has a long, pointed snout and a big black spot in the middle of its dorsal fin.	
+F041_N	Yellowfin Tuna	
+F041_A	Kihada	
+F041_D	Its second dorsal and anal fins are yellow, tall and curved like sickles. Its light pink meat is firm and has little fat.	
+F041_C	Sashimi, sushi	
+F042_N	Alfonsino	
+F042_D	Has a crimson body and big golden eyes. Stays in the deep sea by day, but rises to the surface at night. Eats small fish, squid and shrimp.	
+F043_N	Grass Puffer	
+F043_D	Lives in brackish and shallow coastal waters, bays, reefs and seaweed beds. Swells up big when it's angry. Deadly poisonous.	
+F043_C	Rarely eaten	
+F044_N	Blue Marlin	
+F044_A	Kurokajiki	
+F044_D	It shines cobalt blue while it's alive, hence the name blue marlin. Once hooked, it puts up the greatest fight of all.	
+F044_C	Sashimi, miso-pickled	
+F045_N	Black Sea Bream	
+F045_D	The young poop the moment they're caught, so some call them "babatare." Changes from male to female as it grows, and will eat just about anything.	
+F046_N	Bluefin Tuna	
+F046_D	When people say "tuna," they mean this one. Swims from Japan all the way to the west coast of America and back. Adults swim at up to 150 km/h.	
+F047_N	Young Bluefin	
+F047_D	A young bluefin two or three years old, known as "meji." Bluefin are best in winter, but meji are said to taste better in spring and summer.	
+F048_N	Cuttlefish	
+F048_A	Ink Squid	
+F048_D	Named for the oval shell inside its belly. Be careful when you land it, because it squirts a powerful blast of ink.	
+F048_C	Sashimi, dried squid	
+F049_N	Flathead	
+F049_A	Bartail Flathead	
+F049_D	Lives on sand and mud. Use live shrimp or goby for bait, and don't strike too early. Best in summer, with plenty of soft, mild white meat.	
+F049_C	Delicious in miso soup	
+F050_N	Gizzard Shad	
+F050_D	The young are called kohada. Has a black spot on its shoulder. Common along the coast in summer and in bays in winter. Eats plankton and small creatures.	
+F050_C	Salt-grilled, millet-pickled	
+F051_N	Sardinella	
+F051_D	Common over sand and mud in bays and river mouths. Called "mamakari," "rice borrower," because it's so tasty you have to borrow more. Famous pickled.	
+F051_C	Pickled in vinegar	
+F052_D	Roams the coast in huge schools, eating mainly small fish and large plankton. "Mackerel rots alive," they say, because it spoils so quickly.	
+F052_C	Cured in vinegar, canned	
+F053_D	Swims in small schools near the surface along the coast. The tip of its lower jaw looks like red lipstick. Scoops up plankton and tiny shrimp.	
+F053_C	Thin-sliced sashimi, dried	
+F054_N	Spanish Mackerel	
+F054_D	Its name changes as it grows: sagoshi, nagi, then sawara. Swims near the surface along the coast, and moves to deeper water offshore in winter.	
+F054_C	Sashimi, teriyaki	
+F055_N	Mahi-Mahi	
+F055_D	Swims in schools near the surface of the open sea along the Black Current. Eats mostly fish. Likes to gather around driftwood and other floating things.	
+F056_N	Striped Jack	
+F056_D	Roams near the coast but doesn't come into bays. In Tokyo, the big ones are called "wolves." A fighter with real horsepower.	
+F057_N	Pomfret	
+F057_D	Its head looks squashed flat. Silvery white when alive, it turns blackish brown when it dies. Swims in schools in deep water offshore.	
+F057_C	Fried, meuniere	
+F058_D	Lives in the sand and mud of bays. Leaves its burrow at night to catch small crustaceans and fish with its scythe-like legs. Females carry their eggs.	
+F058_C	Vinegared, sushi	
+F059_N	Whiting	
+F059_D	Very wary, it dives into the sand when startled. Look for it on sandy bottoms and in varied places such as around reefs.	
+F059_C	Tempura, grilled	
+F060_N	Walleye Pollock	
+F060_D	Caught deep on the continental shelf in cold northern seas. Roams midwater in huge schools. Its salted roe is known as tarako.	
+F060_C	Fish cake, salted roe	
+F061_D	Called seigo when young, fukko when a bit bigger, and suzuki when full grown. A favorite of lure anglers. Most active at night.	
+F062_N	Flying Squid	
+F062_D	Grows as it drifts on the Black and Tsushima Currents, then heads south. Females take sperm from males while young and lay their eggs alone.	
+F062_C	Dried squid, salted squid	
+F063_N	Soi Rockfish	
+F063_A	Fox Jacopever	
+F063_D	Bears live young from winter to spring. Stays still in the shade of rocks by day, and hunts small crustaceans and worms at night.	
+F064_D	Lives along rocky coasts and forms huge schools in deep water. Its back is blue-green, with one wide yellow band running all the way to its tail.	
+F064_C	Grilled	
+F065_N	Cutlassfish	
+F065_D	A long fish that really does look like a sword. The silver dust on its skin is used to make fake pearls. Rises at night to chase small fish.	
+F066_N	Longfin Bigeye	
+F066_D	Egg-shaped, with a big mouth and big eyes. Lives in schools over deep, rocky bottoms. Eats small fish, crustaceans and worms.	
+F066_C	Thin sashimi, simmered	
+F067_N	Crimson Sea Bream	
+F067_A	Flower Bream	
+F067_D	Lives alone over fairly deep reefs. Eats small fish, crustaceans, sea urchins and worms. A substitute for red sea bream.	
+F067_C	Sashimi, clear soup	
+F068_N	Rainbow Runner	
+F068_D	An open-sea fish that roams near the surface and often comes close to shore. Takes off like a shot when hooked, so it's called the sprinter of the shore.	
+F069_N	Velvetfish	
+F069_D	The venom in its dorsal fin gives a very painful sting, so be careful when you unhook it. Gathers around weedy shores and breakwaters.	
+F070_N	Boxfish	
+F070_D	A box-shaped puffer covered in a hard shell. It isn't poisonous, and you can eat it once the shell is removed. Lives on rocky shores and coral reefs.	
+F071_N	Sailfish	
+F071_A	Basho-kajiki	
+F071_D	Its dorsal fin looks like a banana leaf (basho), hence its Japanese name. The fin spreads like a yacht's sail, so it's also called sailfish.	
+F071_C	Salt-grilled, teriyaki	
+F072_D	Eats worms and algae. In winter it digs a burrow with several exits in the mud and lays its eggs there. It lives for only one year.	
+F072_C	Tempura	
+F074_N	Ruby Snapper	
+F074_D	Gathers on slopes that drop away from deep-sea reefs. A meat eater that feeds on small fish, shrimp, crab and squid. Known for its big eyes.	
+F074_C	Sashimi, grilled	
+F075_N	Porcupinefish	
+F075_D	Its body is covered in long, strong spines. It can swallow water and puff itself up into a ball. Lives on shallow reefs and coral.	
+F076_N	Lavender Snapper	
+F076_D	Lives over fairly deep coastal reefs and eats small fish, shrimp and crab. Has tiny teeth on its tongue and a deeply forked tail fin.	
+F076_C	Sashimi	
+F077_N	Swimming Crab	
+F077_D	The tips of its fourth pair of legs are shaped like paddles, for swimming. Sometimes caught when casting for whiting. Lives on beaches and in bays.	
+F077_C	Miso soup, salt-boiled	
+F078_N	Kingfish	
+F078_D	Once hooked, it runs to the very end and never turns toward you. The ultimate fighter in both speed and power. Comes around from summer to fall.	
+F078_C	Delicious as sashimi	
+F079_N	Halibut	
+F079_D	"Halibut left, flounder right," the saying goes, and its eyes are on the left. Chases live fish around reefs and rocks. Best in winter.	
+F080_N	Albacore	
+F080_D	Roams warm seas. Known for its long pectoral fins. Unusually for a tuna, it has little red meat, so it isn't suited to sashimi or sushi.	
+F080_C	Canned tuna	
+F081_N	Parrotfish	
+F081_D	Males are bluish and females reddish. It looks tropical, but it lives fairly far north. Has a big face and a small mouth full of teeth. Best in winter.	
+F082_N	Wakashi	
+F082_A	Yellowtail	
+F082_D	Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). A wakashi is about 30 cm. The tiny young are called mojako.	
+F083_N	Inada	
+F083_D	Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). An inada is about 40 cm. Fish for it at a depth of 20 to 50 m.	
+F084_N	Warasa	
+F084_D	Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). A warasa is about 70 cm. Roams coastal reefs in the fall.	
+F085_D	Its name changes as it grows. Over 10 kg, it's called buri, or yellowtail. Try trolling or lures. Winter yellowtail is rich with fat and delicious.	
+F085_C	Teriyaki, salt-grilled	
+F086_N	Wrasse	
+F086_A	Kyusen Wrasse	
+F086_D	Eats anything and likes sand near rocks. Males are bluish and called blue wrasse; females are reddish and called red wrasse. Sleeps in the sand at night.	
+F086_C	Simmered, spicy marinade	
+F087_N	Gurnard	
+F087_D	The three lowest rays of its pectoral fins are separate, so it can walk on the sea floor. Goes "boo, boo" with its air bladder at dusk.	
+F088_N	Ina Mullet	
+F088_A	Mullet	
+F088_D	Its name changes as it grows: ina, bora, then todo. The young live in river mouths and fresh water, and move to the deep offshore in autumn.	
+F088_C	Dried roe	
+F089_D	The mullet's name keeps changing until it's finally called todo. That's where the phrase "todo no tsumari," meaning "in the end," comes from.	
+F090_N	Marbled Flounder	
+F090_D	Prefers mud and sand. Its eyes are on its right side. Females grow about twice as big as males. Best in winter, and the tastiest of all flounder.	
+F090_C	Sashimi, chilled sashimi	
+F091_D	The "king of sea fish," red with blue-green spots. Gathers around reefs. Crushes shellfish and crustaceans with its strong teeth.	
+F091_C	Sashimi, roasted head	
+F092_N	Octopus	
+F092_D	Lives in holes and hollows on coastal reefs. Stays still by day, then comes out at night to eat shrimp, crabs, shellfish and sea urchins.	
+F092_C	Sashimi, vinegared	
+F093_N	Sevenband Grouper	
+F093_D	Lives in fairly deep, rocky coastal waters. Very active at night. Eats shrimp, squid, crab, small fish and more.	
+F093_C	Hot pot, sake lees pickle	
+F094_N	Purple Puffer	
+F094_A	Shosai Puffer	
+F094_D	Gulps water or air to swell its belly when it senses danger. Its ovaries and liver are deadly poisonous, so amateurs must never cook it.	
+F095_N	Ocean Sunfish	
+F095_D	With no tail fin, it can't swim very actively. Eats jellyfish. Lays 300 million eggs. The young look like puffers at first, then change shape.	
+F095_C	Vinegared	
+F096_N	Lionfish	
+F096_D	Lives near the bottom of coastal reefs. Touch the venomous spines on its back and you'll feel terrible pain. Its wing-like fins are elegant.	
+F097_D	Gathers on the slopes of undersea mountains at 300 to 500 m. Has sharp fangs in both jaws. Eats small fish, squid and crustaceans.	
+F097_C	Hot pot, salt-grilled	
+F098_D	Forms huge schools in midwater a little way offshore. Use it as live bait for kingfish, striped jack, amberjack, tuna and giant grouper.	
+F098_C	Sashimi, minced raw	
+F099_N	Large-eye Bream	
+F099_D	Known for the single dark band that runs through its eye. Lives on fairly deep reefs offshore. Eats crustaceans and small bottom creatures.	
+F100_N	Dragonet	
+F100_D	Lives on sand and mud from the shallows to 100 m, south of Tokyo and Niigata. People dislike it because it's slimy, but it tastes delicious.	
+F100_C	Delicious as tempura	
+F101_N	Blackfish	
+F101_D	Lives on coastal reefs and eats seaweed and small creatures. It normally stays near the rocks, but anglers use chum to lure it up.	
+F101_C	A little weedy in flavor	
+F102_N	Barrelfish	
+F102_D	Lives in deep midwater around rocky bottoms. Eats crustaceans, squid and the like. Its Japanese name means "eye bream," for its big eyes. Has a round head.	
+F103_N	Bigeye Tuna	
+F103_D	Named for its big eyes. It roams the open sea and dives fairly deep. Its meat is pink and soft.	
+F103_C	Sashimi, sushi	
+F104_D	A fish with big eyes, known as mebaru, "wide eyes." Bears live young around February. When the sea is rough, it stays quietly in the shade of rocks.	
+F104_C	Sweet-and-sour sauce	
+F105_D	A huge fish you can catch from the shore. Lives on reefs down to 50 m, and swims around at night to feed. Eats small fish and squid.	
+F105_C	Sashimi, hot pot	
+F106_N	Spear Squid	
+F106_D	The tip of its fins is pointed like the head of a spear. Gathers in fairly deep coastal waters. Moves quickly, at up to 50 km/h.	
+F106_C	Salted squid, sashimi	
+F107_N	Bullhead Shark	
+F107_D	Its belly is reddish. It has one to three big spines on its tail. They're venomous, so beware of being stung. Eats worms, shrimp and crab.	
+F107_C	Fish cake, stew	
+F108_N	Moray Eel	
+F108_D	Has a nasty temper and sharp teeth, so its bite is very painful. Has no pectoral or pelvic fins. By day it lurks in holes and cracks in the rocks.	
+F108_C	Broiled in sauce, tempura	
+F109_N	Tonguefish	
+F109_D	Lives on coastal sand and mud. Hides in the sand all day, then ripples its body and swims along the bottom at night. Eats worms, shrimp and shellfish.	
+F109_C	Fried in butter, meuniere	
+F110_N	Monkfish	
+F110_D	Has a giant head, but a small body and tail. Hides in the sand, lures fish with the fake bait on its back, and gulps them down. The boss of the deep.	
+F110_C	Hot pot, steamed liver	
+F111_N	Spare	

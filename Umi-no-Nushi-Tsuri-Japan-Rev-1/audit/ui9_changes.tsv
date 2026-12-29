@@ -1,0 +1,54 @@
+id	en_old	en_new	reason
+T207	You ate the[n][D5].	You ate the [D5].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T212	You grilled the[n][D8][n]and ate it.	You grilled the[n][D8] and ate it.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T214	Poisoned by the[n][D8],[n]you collapsed.	Poisoned by the [D8],[n]you collapsed.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T216	You drank the[n][D5].	You drank the [D5].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T223	You found[n][CE] (x[DA])!	You found [CE] (x[DA])!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T224	You found[n][CE] (x[DA])!	You found [CE] (x[DA])!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T229	You found[n][D5]!	You found [D5]!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T234	You found[n][CE],[n]but you can't carry any more.	You found [CE], but you[n]can't carry any more.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T248	You got the[n][D6].	You got the [D6].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T249	It's the[n][D6].	It's the [D6].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T290	Give away the[n][D3]?	Give away the [D3]?	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T291	Give away the[n][CF]?	Give away the [CF]?	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T292	Give away the[n][D2]?	Give away the [D2]?	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T316	[D9][n]appeared!	[D9] appeared!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T325	[D9][n]strikes back!	[D9] strikes back!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T326	[D9][n]attacks!	[D9] attacks!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T327	[D9][n]came crashing in!	[D9] came crashing in!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T330	[D9][n]caught you.	[D9] caught you.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T331	[D9][n]did not follow you.	[D9] did not follow you.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T332	[D9][n]finished you off.	[D9] finished you off.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T333	[D9][n]swallowed you up.	[D9] swallowed you up.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T343	You gave it the[n][D5].	You gave it the [D5].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T344	You gave it the[n][D8].	You gave it the [D8].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T345	[D9][n]happily took it in its mouth[n]and went away.[n]You became [DA] points friendlier.	[D9] happily took it in its[n]mouth and went away.[n]You became [DA] points friendlier.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T346	[D9][n]happily ate it up.[n]You became [DA] points friendlier.	[D9] happily ate it up.[n]You became [DA] points friendlier.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T350	[D9][n]happily took it in its mouth[n]and went away.[n]You became the best of friends.	[D9] happily took it in its[n]mouth and went away.[n]You became the best of friends.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T351	[D9][n]happily ate it up.[n]You became the best of friends.	[D9] happily ate it up.[n]You became the best of friends.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T352	[D9][n]looked at you with adorable eyes.	[D9] looked at you with[n]adorable eyes.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T353	[D9][n]ate the[n][D8][n]and suddenly keeled over.	[D9] ate[n]the [D8] and[n]suddenly keeled over.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T357	This is the[n][D8][n]tournament! We rank the total length[n]of five fish. The entry fee is [DA][n]yen, and first prize is 2000 yen.[n]Your fish go back to the sea after we[n]measure them. Do your best and bring us[n]five at once!	This is the [D8][n]tournament! We rank the total length[n]of five fish. The entry fee is [DA][n]yen, and first prize is 2000 yen.[n]Your fish go back to the sea after we[n]measure them. Do your best and bring us[n]five at once!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T374	In this contest we count how many[n][D8][n]you can catch. The entry fee is [DA][n]yen, and first prize is 2000 yen. We[n]keep the fish we count. Do your best and[n]bring us your catch!	In this contest we count how many[n][D8] you can catch. The[n]entry fee is [DA] yen, and first prize[n]is 2000 yen. We keep the fish we count.[n]Do your best and bring us your catch!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T383	You opened the treasure chest.[n]Inside was the[n][D2].	You opened the treasure chest.[n]Inside was the [D2].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T384	You opened the treasure chest.[n]Inside was the[n][D5].	You opened the treasure chest.[n]Inside was the [D5].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T385	You opened the treasure chest.[n]Inside was the[n][D3].	You opened the treasure chest.[n]Inside was the [D3].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T388	You offered the[n][D5].	You offered the [D5].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T390	Bait is now[n][CE].	Bait is now [CE].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T393	Hook is now[n][CF].	Hook is now [CF].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T398	You will use the[n][D8][n]you caught as live bait.	You will use the [D8] you[n]caught as live bait.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T400	You put on the[n][D1].	You put on the [D1].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T401	You put on the[n][D2].	You put on the [D2].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T440	You landed a[n][D8]![n]It is [DA] cm long.	You landed the [D8]![n]It is [DA] cm long.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T441	It took your hook![n][D8][n]got away.[n]You took [DA] damage.	It took your hook![n][D8] got away.[n]You took [DA] damage.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T443	[D8][n]got away.[n]It took your bait.	[D8] got away.[n]It took your bait.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T444	You landed a young[n][D8]![n]It is [DA] cm long.	You landed a young [D8]![n]It is [DA] cm long.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T445	[D8][n]swam away in good spirits.	[D8] swam away[n]in good spirits.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T446	You landed a[n][D8]![n]It is [DA] cm long.[n]That's your best[n][D8][n]ever!	You landed the [D8]![n]It is [DA] cm long.[n]That's your best[n][D8] ever!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T449	It took your lure![n][D8][n]got away.[n]You took [DA] damage.	It took your lure![n][D8] got away.[n]You took [DA] damage.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T450	It took your fly![n][D8][n]got away.[n]You took [DA] damage.	It took your fly![n][D8] got away.[n]You took [DA] damage.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T451	It took your rig![n][D8][n]got away.[n]You took [DA] damage.	It took your rig![n][D8] got away.[n]You took [DA] damage.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T452	[D8][n]got away.	[D8] got away.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T453	You landed a[n][D8]![n]You gained [DA] experience.	You landed the [D8]![n]You gained [DA] experience.	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T454	You landed a[n][D8]![n]You gained [DA] experience.[n]Your full stamina went up by one! It is[n]now [D4].	You landed the [D8]![n]You gained [DA] experience.[n]Your full stamina went up by one! It is[n]now [D4].	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T586	You did it! At long last, you landed the[n][D8]![n]It is [DA] cm long.[n]Will you make it in time for the birth?[n]Hurry back to the village!	You did it! At long last, you landed[n]the [D8]![n]It is [DA] cm long.[n]Will you make it in time for the birth?[n]Hurry back to the village!	gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an

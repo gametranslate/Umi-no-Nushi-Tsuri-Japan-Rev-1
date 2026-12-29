@@ -1,0 +1,16 @@
+check_id	area	what	status	screenshot	fix_note
+T01	Title	Không còn chữ Nhật: mọi nút/nhãn/mục con (Press Start, New Game, Continue, Load, Settings/Options, Sound, Link/Extra...) và mọi frame nhấp nháy	PASS	playtest/shots/title/03_title.png	1 mục Start, 2 trạng thái con trỏ
+T02	Title	Nhãn đã dịch đúng STYLE chữ Nhật gốc: màu, gradient, viền, cỡ cao, vị trí, hiệu ứng blink/chọn; so cạnh ảnh title ROM sạch; logo/title art y hệt gốc	PASS	playtest/shots/title/compare_title.png	so cạnh ROM sạch; logo khớp từng pixel (graphics-check)
+T03	Title	Dòng https://gametranslate.us căn giữa màn, nằm ngay trên dòng copyright, không đè logo/copyright, còn sau vòng attract/demo	PASS	playtest/shots/title/07_title_again.png	x lệch 0-1 px, còn sau demo
+T04	Intro	Intro/opening/lời dẫn/màn công ty: không chữ Nhật sót, chữ FE căn giữa, bóng tối không nhòe	PASS	playtest/shots/newgame/10_intro1.png	
+T05	Name entry	Màn đặt tên: tiêu đề, bàn phím A-Z a-z 0-9, nút OK/xoá, tên đang gõ, con trỏ: tất cả là glyph FE, khoảng cách theo advance	PASS	playtest/shots/newgame/09_8_letters.png	xoá hết, gõ 8 chữ, tên trống không cho kết thúc
+T06	Menu font	Menu chính + mọi tab/submenu: chữ là FE (đối chiếu ảnh chụp ×3 với font_tool preview + fontscan), không còn Latin gốc bản Nhật	PASS	playtest/shots/menu/_sheet.png	quét glyph gốc: 0
+T07	Digits	Mọi con số (HP/MP/LV/EXP/giá/Gold/số lượng/trang/thời gian/ngày giờ save) là chữ số FE, cùng baseline với nhãn, cột căn phải thẳng	FIXED	playtest/shots/menu/01_main.png	số vẽ lại bằng FE, cùng dòng với nhãn
+T08	Status	Màn chỉ số: nhãn + số thẳng hàng ngang/dọc, tên/số dài nhất không tràn	PASS	playtest/shots/menu/01_main.png	game chỉ có khung trạng thái Stamina/Money/Species
+T09	Shop	Shop mua/bán: tên, giá, tiền đang có, số lượng, câu xác nhận, không đủ tiền/túi đầy: tất cả font FE, thẳng cột	FIXED	playtest/shots/shop/_sheet.png	tên hàng trong shop từng hiện sai do đọc thẳng bank text cũ
+T10	Battle	Battle: lệnh, tên quái, HP/MP, damage/heal number, log, skill/item + mô tả, thắng/thua/EXP/Gold/drop: tất cả font FE, không che sprite	PASS	playtest/shots/battle/_sheet.png	3 loại quái; Fight/Eat/Feed/Flee
+T11	Dialogue	Hộp thoại đầu game: tên người nói, word-wrap, sang trang, câu dài nhất, mã chèn tên	PASS	playtest/shots/newgame/_sheet.png	
+T12	Save/Load	Save/Load/Continue: slot, tên vùng, thời gian, Yes/No, thông báo lưu/lỗi	PASS	playtest/shots/save/_sheet.png	game tự lưu; chọn file, xoá, vào lại
+T13	JP sweep	Quét lại toàn bộ ảnh đã chụp: 0 chữ Nhật, 0 glyph Latin/số gốc (fontscan exit 0 cho mọi màn đã dump)	PASS	playtest/shots/title/_sheet.png	quét glyph gốc bằng adapter/playtest.py: 0 màn
+T14	Menu perf	Lên/xuống/đổi tab/đổi nhân vật nhanh: không lag, không chớp rác 1 frame, không bóng ma chữ cũ, con trỏ đúng dòng	PASS	playtest/shots/perf/01_after.png	số frame phản hồi bằng bản Nhật: 4,1,2,2,2,2,9
+T15	Text box	Câu dài nhất mỗi loại box, câu nhiều trang nhất, câu có biến dài nhất (tên tối đa ký tự), có portrait, shop/battle: không tràn/cắt chữ, không từ/trang mồ côi, khớp audit/textfit.tsv	FIXED	playtest/shots/boards/_sheet.png	lời nhắn dài không dấu cách từng tràn mép; pagefit + textfit 0 BLOCK

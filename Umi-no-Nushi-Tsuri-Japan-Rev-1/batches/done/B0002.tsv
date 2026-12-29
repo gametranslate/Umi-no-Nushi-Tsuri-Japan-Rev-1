@@ -1,0 +1,622 @@
+id	scene	speaker	kind	ctx	dup_of	jp	en	note
+T671	dialog		dialogue	1		昔はこの離島はあまり人が[n]来れなくて 魚の天国[n]だったんだ。[n]でも最近は 船がいいから[n]人が来すぎるんだよな。	Hardly anyone could reach this far isle in[n]the old days, so it was a paradise for[n]fish. But the boats are so good now that[n]too many people come.	
+T672	dialog		dialogue	1		わしは じっくり深場を[n]探るんだ。大物を釣るぞ。	I take my time and probe the depths. I'll[n]get a big one!	
+T673	dialog		dialogue	1		イシダイが大きくなると[n]クチグロになるんだぞ。[n]しってた?	When a striped knifejaw grows big, it[n]turns into a Blackmouth. Did you know[n]that?	
+T674	dialog		dialogue	1		イシガキダイが[n]大きくなると[n]クチジロになるんだぞ。[n]しってた?	When a spotted knifejaw grows big, it[n]turns into a Whitemouth. Did you know[n]that?	
+T675	dialog		dialogue	1		モロコを釣ったことが[n]あるかい? 釣って来たら[n]名人と 言ってやるぜっ!	Ever caught a giant grouper? Bring me[n]one, and I'll call you a master!	
+T676	dialog		dialogue			いよっ![n]モロコ釣り名人。		
+T677	dialog		dialogue			この西の離島は 波が高い[n]から注意するんだぞ。		
+T678	dialog		dialogue			このあたりは 私の庭[n]みたいな ものよ。[n]この先の 西の離島は[n]絶好の 釣り場ね。		
+T679	dialog		dialogue			先日は 産卵のとき[n]どうも ありがとう。		
+T680	dialog		dialogue			この先の 西の離島に[n]つれていって あげるわ。[n]背中に 乗って		
+T681	dialog		dialogue			東の離島に 戻りましょう。[n]背中に 乗って		
+T682	dialog		dialogue			しっかり つかまって。		
+T683	dialog		dialogue			それじゃ また今度ね。		
+T684	dialog		dialogue			水がほしければ おいらの[n]攻撃を のがれてみな。[n]おいらの正面にきたら[n]スミを かけるぞ。[n]タコ壺を 持ってきたら[n]タコ壺に 入ってあげる。[n]タコ壺は 一個だけ[n]押して 運べるよ。[n]やってみな。		
+T685	dialog		dialogue			ペッ[n]残念でした。		
+T686	dialog		dialogue			ありがとう。[n]これで タコ壺の中で[n]安心して くらせるよ。[n]水は 好きなだけ[n]持っていきな。		
+T708	dialog		dialogue			ついに[n]海のぬしを 見つけた。		
+T709	dialog		dialogue			ついに[n]アンコウを 見つけた。		
+T710	dialog		dialogue			汗かくべなあ。[n]おめえも やるべか?		
+I_BAIT_00	bait		item			ゴカイ・カット		
+I_BAIT_01	bait		item			ゴカイ		
+I_BAIT_02	bait		item			ゴカイ房掛け		
+I_BAIT_03	bait		item			アオイソメ・カット		
+I_BAIT_04	bait		item			アオイソメ		
+I_BAIT_05	bait		item			アオイソメ房掛け		
+I_BAIT_06	bait		item			イワイソメ・カット		
+I_BAIT_07	bait		item			イワイソメ		
+I_BAIT_08	bait		item			イワイソメ房掛け		
+I_BAIT_09	bait		item			ジャリメ・カット		
+I_BAIT_10	bait		item			ジャリメ		
+I_BAIT_11	bait		item			ジャリメ房掛け		
+I_BAIT_12	bait		item			フクロイソメ・カット		
+I_BAIT_13	bait		item			フクロイソメ		
+I_BAIT_14	bait		item			フクロイソメ房掛け		
+I_BAIT_15	bait		item			エラコ・カット		
+I_BAIT_16	bait		item			エラコ		
+I_BAIT_17	bait		item			エラコ房掛け		
+I_BAIT_18	bait		item			イガイ		
+I_BAIT_19	bait		item			イガイ・ムキ身		
+I_BAIT_20	bait		item			サザエ		
+I_BAIT_21	bait		item			アサリ		
+I_BAIT_22	bait		item			クロアワビ		
+I_BAIT_23	bait		item			トコブシ		
+I_BAIT_24	bait		item			ネリエサ		
+I_BAIT_25	bait		item			人工ワーム・カット		
+I_BAIT_26	bait		item			人工ワーム		
+I_BAIT_27	bait		item			人工ワーム房掛け		
+I_BAIT_28	bait		item			モエビ		
+I_BAIT_29	bait		item			ザリガニ		
+I_BAIT_30	bait		item			オキアミ		
+I_BAIT_31	bait		item			オキアミ2尾掛け		
+I_BAIT_32	bait		item			大粒アカアミ		
+I_BAIT_33	bait		item			大粒アカアミ房掛け		
+I_BAIT_34	bait		item			サイマキ		
+I_BAIT_35	bait		item			サイマキ尾掛け		
+I_BAIT_36	bait		item			イセエビ		
+I_BAIT_37	bait		item			豆ガニ		
+I_BAIT_38	bait		item			タンクガニ		
+I_BAIT_39	bait		item			カニのツメ		
+I_BAIT_40	bait		item			イソガニ		
+I_BAIT_41	bait		item			シャコ		
+I_BAIT_42	bait		item			フナムシ		
+I_BAIT_43	bait		item			青ノリ		
+I_BAIT_44	bait		item			ハバノリ		
+I_BAIT_45	bait		item			ホンダワラ		
+I_BAIT_46	bait		item			イワシ		
+I_BAIT_47	bait		item			イワシの切り身		
+I_BAIT_48	bait		item			アジ		
+I_BAIT_49	bait		item			アジの切り身		
+I_BAIT_50	bait		item			ムロアジ		
+I_BAIT_51	bait		item			ムロアジの切り身		
+I_BAIT_52	bait		item			タカベ		
+I_BAIT_53	bait		item			タカベの切り身		
+I_BAIT_54	bait		item			イカ		
+I_BAIT_55	bait		item			イカの切り身		
+I_BAIT_56	bait		item			サバ		
+I_BAIT_57	bait		item			サバの切り身		
+I_BAIT_58	bait		item			サナギ		
+I_BAIT_59	bait		item			ウニ		
+I_BAIT_60	bait		item			ヤドカリ		
+I_BAIT_61	bait		item			スイカ		
+I_HOOK_00	hook		item			チヌ		
+I_HOOK_01	hook		item			メバル		
+I_HOOK_02	hook		item			グレ		
+I_HOOK_04	hook		item			伊勢尼		
+I_HOOK_05	hook		item			袖		
+I_HOOK_06	hook		item			カレイ		
+I_HOOK_07	hook		item			ハゼ		
+I_HOOK_08	hook		item			キス		
+I_HOOK_09	hook		item			流線		
+I_HOOK_10	hook		item			スズキ		
+I_HOOK_11	hook		item			カイズ		
+I_HOOK_12	hook		item			ムツ		
+I_HOOK_13	hook		item			丸セイゴ		
+I_HOOK_14	hook		item			胴突き深海		
+I_HOOK_15	hook		item			マダイ		
+I_HOOK_16	hook		item			サヨリ		
+I_HOOK_17	hook		item			海タナゴ		
+I_HOOK_18	hook		item		I_BAIT_50	ムロアジ		
+I_HOOK_19	hook		item			大型ムツ		
+I_HOOK_20	hook		item			クエ		
+I_HOOK_21	hook		item			ブラクリ型		
+I_HOOK_22	hook		item			タコ掛カニ付き		
+I_HOOK_23	hook		item			2本バリ		
+I_HOOK_24	hook		item			松葉テンビン		
+I_HOOK_25	hook		item			胴つき仕掛け		
+I_HOOK_26	hook		item			イカ仕掛け・串角		
+I_HOOK_27	hook		item			イカ仕掛け・スッテ		
+I_HOOK_28	hook		item		I_HOOK_25	胴つき仕掛け		
+I_HOOK_29	hook		item			サビキ仕掛け		
+I_HOOK_30	hook		item			4本バリ		
+I_LURE_00	lure		item			ミノー・フローティング		
+I_LURE_01	lure		item			ミノー・シンキング		
+I_LURE_02	lure		item		I_LURE_00	ミノー・フローティング		
+I_LURE_03	lure		item		I_LURE_00	ミノー・フローティング		
+I_LURE_04	lure		item		I_LURE_01	ミノー・シンキング		
+I_LURE_05	lure		item		I_LURE_01	ミノー・シンキング		
+I_LURE_06	lure		item		I_LURE_00	ミノー・フローティング		
+I_LURE_07	lure		item		I_LURE_01	ミノー・シンキング		
+I_LURE_08	lure		item		I_LURE_00	ミノー・フローティング		
+I_LURE_09	lure		item		I_LURE_00	ミノー・フローティング		
+I_LURE_10	lure		item		I_LURE_00	ミノー・フローティング		
+I_LURE_11	lure		item			ジグ		
+I_LURE_12	lure		item		I_LURE_11	ジグ		
+I_LURE_13	lure		item			ワーム		
+I_LURE_14	lure		item			餌木		
+I_LURE_15	lure		item			カグラ・イナダ		
+I_LURE_16	lure		item			カグラ・カツオ		
+I_LURE_17	lure		item			カグラ・メジ		
+I_LURE_18	lure		item			カグラ・シイラ		
+I_LURE_19	lure		item			カグラ・サワラ		
+I_LURE_20	lure		item			カグラ・マカジキ		
+I_LURE_21	lure		item			カグラ・クロカジキ		
+I_LURE_22	lure		item			ツノバリ		
+I_LURE_23	lure		item		I_BAIT_54	イカ		
+I_LURE_24	lure		item			トビウオ		
+I_ROD_00	rod		item			小物ザオ5ｍ		
+I_ROD_01	rod		item			磯ザオ1号5.3ｍ		
+I_ROD_02	rod		item			磯ザオ3号5.3ｍ		
+I_ROD_03	rod		item			磯ザオ5号5.3ｍ		
+I_ROD_04	rod		item			イシダイザオ5.2ｍ		
+I_ROD_05	rod		item			モロコザオ5ｍ		
+I_ROD_06	rod		item			落とし込みザオ3ｍ		
+I_ROD_07	rod		item			前打ちザオ5ｍ		
+I_ROD_08	rod		item			船先調子2.5ｍ		
+I_ROD_09	rod		item			船中小物用2.5ｍ		
+I_ROD_10	rod		item			船中型リール2.5ｍ		
+I_ROD_11	rod		item			船電動リール2.5ｍ		
+I_ROD_12	rod		item			船大物用2.7ｍ		
+I_ROD_13	rod		item			船深海用2.3ｍ		
+I_ROD_14	rod		item			船泳がせ2.4ｍ		
+I_ROD_15	rod		item			船コマセ釣り用3.6ｍ		
+I_ROD_16	rod		item			船イカ釣り用2.4ｍ		
+I_ROD_17	rod		item			投げザオ4ｍ		
+I_ROD_18	rod		item			ルアーロッド8フィート		
+I_ROD_19	rod		item			ルアーロッド10フィート		
+I_ROD_20	rod		item			ルアーロッド14フィート		
+I_ROD_21	rod		item			軽量級30ポンド		
+I_ROD_22	rod		item			中量級50ポンド		
+I_ROD_23	rod		item			重量級80ポンド		
+I_ROD_24	rod		item			超重量級130ポンド		
+I_FOOD_00	food		item			ジュース		
+I_FOOD_01	food		item			ミカン		
+I_FOOD_02	food		item			牛乳		
+I_FOOD_03	food		item			パン		
+I_FOOD_04	food		item			おむすび		
+I_FOOD_05	food		item			日の丸弁当		
+I_FOOD_06	food		item			シャケ弁当		
+I_FOOD_07	food		item			きのこ		
+I_FOOD_08	food		item		I_BAIT_23	トコブシ		
+I_FOOD_09	food		item		I_BAIT_20	サザエ		
+I_FOOD_10	food		item			水筒		
+I_FOOD_11	food		item			空の水筒		
+I_TOOL_00	tool		item			カヌー		
+I_TOOL_01	tool		item			虫メガネ		
+I_TOOL_02	tool		item			釣りノート		
+I_TOOL_03	tool		item			届いた絵はがき		
+I_TOOL_04	tool		item			コマセ、一杯		
+I_TOOL_05	tool		item			コマセ、半分		
+I_TOOL_06	tool		item			コマセ、少し		
+I_TOOL_07	tool		item			磯アミ容量10		
+I_TOOL_08	tool		item			クーラー容量20		
+I_TOOL_09	tool		item			大型クーラー容量40		
+I_TOOL_10	tool		item			磁石		
+I_TOOL_11	tool		item			ステレオ		
+I_TOOL_12	tool		item			モノラル		
+I_TOOL_13	tool		item			カギ		
+I_TOOL_14	tool		item			救命胴衣		
+I_TOOL_15	tool		item			磯タビ		
+I_TOOL_16	tool		item			デッキブーツ		
+I_TOOL_17	tool		item			皮手袋		
+I_TOOL_18	tool		item			サングラス		
+I_TOOL_19	tool		item			ヘッドライト		
+I_TOOL_20	tool		item			タモ		
+I_TOOL_21	tool		item			ギャフ		
+I_TOOL_22	tool		item			釣り新聞		
+I_TOOL_23	tool		item			海賊の地図		
+I_TOOL_24	tool		item			クジラのヒゲ		
+I_TOOL_25	tool		item			イベント3		
+I_TOOL_26	tool		item			イベント4		
+I_TOOL_27	tool		item			イベント5		
+I_RIG_00	rig		item			玉ウキ		
+I_RIG_01	rig		item			棒ウキ		
+I_RIG_02	rig		item			トウガラシウキ		
+I_RIG_03	rig		item			立ちウキ		
+I_RIG_04	rig		item			環付き立ウキ		
+I_RIG_05	rig		item			ブダイウキ		
+I_RIG_06	rig		item			円錐ウキ		
+I_RIG_07	rig		item			発泡円錐ウキ		
+I_RIG_08	rig		item			水中円錐ウキ		
+I_RIG_09	rig		item			電気ウキ		
+I_RIG_10	rig		item			ケミホタル用発泡ウキ		
+I_RIG_11	rig		item			飛ばしウキ		
+I_RIG_12	rig		item			シモリウキ		
+I_RIG_13	rig		item			カミツブシ		
+I_RIG_14	rig		item			ナス型小		
+I_RIG_15	rig		item			スパイクテンビン		
+I_RIG_16	rig		item			ジェットテンビン		
+I_RIG_17	rig		item			小田原型		
+I_RIG_18	rig		item			ナツメ型		
+I_RIG_19	rig		item			ナス型大		
+I_RIG_20	rig		item			テンビンオモリ		
+I_RIG_21	rig		item			胴突き型+片テンビン		
+I_RIG_22	rig		item			アミカゴ		
+I_RIG_23	rig		item			反転カゴ		
+I_RIG_24	rig		item			金網カゴ		
+I_RIG_25	rig		item			プラスチックカゴ		
+I_RIG_26	rig		item			金網ビシ		
+I_RIG_27	rig		item			プラスチックビシ		
+I_RIG_28	rig		item			ステンレス缶		
+I_RIG_29	rig		item			ケミホタル		
+I_FOE_00	foe		enemy		I_BAIT_42	フナムシ		
+I_FOE_01	foe		enemy			ヒライソガニ		
+I_FOE_02	foe		enemy			カラス		
+I_FOE_03	foe		enemy			カモメ		
+I_FOE_04	foe		enemy			ミケネコ		
+I_FOE_05	foe		enemy			ヒトデ		
+I_FOE_06	foe		enemy			ナマコ		
+I_FOE_07	foe		enemy			アジサシ		
+I_FOE_08	foe		enemy			シギ		
+I_FOE_10	foe		enemy		I_BAIT_60	ヤドカリ		
+I_FOE_11	foe		enemy			ウミウシ		
+I_FOE_12	foe		enemy			トビ		
+I_FOE_13	foe		enemy			ウミウ		
+I_FOE_14	foe		enemy			カワウソ		
+I_FOE_15	foe		enemy			ウミネコ		
+I_FOE_16	foe		enemy			オジロワシ		
+I_FOE_17	foe		enemy			イルカ		
+I_FOE_18	foe		enemy			シュモクザメ		
+I_FOE_19	foe		enemy			ザトウクジラ		
+I_FOE_20	foe		enemy			イソギンチャク		
+I_FOE_21	foe		enemy			ヤツデヒトデ		
+I_FOE_22	foe		enemy			イワガニ		
+I_FOE_23	foe		enemy			ウミスズメ		
+I_FOE_24	foe		enemy			アザラシ		
+I_FOE_25	foe		enemy			クラゲ		
+I_FOE_26	foe		enemy			アホウドリ		
+I_FOE_27	foe		enemy			オットセイ		
+I_FOE_28	foe		enemy			ホオジロザメ		
+I_FOE_29	foe		enemy			マッコウクジラ		
+I_FOE_30	foe		enemy		I_BAIT_59	ウニ		
+I_FOE_31	foe		enemy			カツオドリ		
+I_FOE_32	foe		enemy			ミズナギドリ		
+I_FOE_33	foe		enemy			ウミヘビ		
+I_FOE_34	foe		enemy			オオナミ		
+F000_N	fish		fish			アイゴ		
+F000_D	fish		fish_desc			海藻やエビ、ゴカイなどの小動物を食べる。ヒレにある棘には毒腺があるので刺されると痛い大きさのわりに引きが強い。		
+F000_C	fish		cooking			味噌漬け・から揚げ		
+F001_N	fish		fish			アイナメ		
+F001_D	fish		fish_desc			穴の中から顔を出すようにして上から落ちてくるエサを待ち構える。自分以外の卵を食べてしまうので、雄は卵を保護する。		
+F001_C	fish		cooking			釣りたてを刺し身		
+F002_N	fish		fish			アカイサキ		
+F002_D	fish		fish_desc			沿岸のやや深い岩礁底に、群れをなしてすむ。沖釣りで、キンメダイに混じって釣れる。甲殻類や小魚を食べる肉食性。		
+F002_C	fish		cooking			塩焼き・煮付け		
+F003_N	fish		fish			アカカマス		
+F003_D	fish		fish_desc			沖合いの表層、中層に群れをつくって遊泳する。イワシ、アジサバのような小魚を食べる。よく鋭い歯でハリスを切られる。		
+F003_C	fish		cooking			塩焼き・一夜干し		
+F004_N	fish		fish			アコウダイ		
+F004_D	fish		fish_desc			深海のタチに群れている。エビ・イカ・魚類を食べる。釣り上げる途中で水圧の変化で大きな目が飛び出すのでメヌケと呼ぶ。		
+F004_C	fish		cooking			煮付け・水炊き		
+F005_N	fish		fish		I_BAIT_48	アジ		
+F005_A	fish		fish			マアジ		
+F005_D	fish		fish_desc			日本全土の沿岸域の中・底層域を群れをなして回游する魚。ゼンゴという棘のある鱗が側線に並んでいる。夏が旬。		
+F005_C	fish		cooking			たたき・刺し身		
+F006_N	fish		fish			アナゴ		
+F006_D	fish		fish_desc			ウナギと同様に卵からレプトケファルス幼生が育つ。鱗が無くヌルヌルしている。日中は砂中から頭を出し夜間エサを取る。		
+F006_C	fish		cooking			テンプラ・寿司種		
+F007_N	fish		fish			アカアマダイ		
+F007_A	fish		fish			アマダイ		
+F007_D	fish		fish_desc			砂泥地にすむ底魚で、穴を掘って隠れ家を作る。口が小さいので、エサを小さく切って付け、エサを踊らせて誘いをかける。		
+F007_C	fish		cooking			味噌漬け・粕漬け		
+F008_N	fish		fish			キアマダイ		
+F008_A	fish		fish		F007_A	アマダイ		
+F008_D	fish		fish_desc			アカアマダイよりヒレなどに黄色が強い。目の下縁から口にかけて銀白色の帯が走る。あまり大きくならず、味も落ちる。		
+F008_C	fish		cooking		F007_C	味噌漬け・粕漬け		
+F009_N	fish		fish			シロアマダイ		
+F009_A	fish		fish		F007_A	アマダイ		
+F009_D	fish		fish_desc			浅いところにいるのがシロアマダイ、次いでアカアマダイ、キアマダイと深くなる。アマダイの中で最も大きくなりうまい。		
+F009_C	fish		cooking		F007_C	味噌漬け・粕漬け		
+F010_N	fish		fish			イイダコ		
+F010_D	fish		fish_desc			茹でると雌の体の中の卵が米粒に似ているので飯(イイ)ダコの名がある。おもに内湾の浅い砂地で貝殻などの巣穴にすむ。		
+F010_C	fish		cooking			おでん種		
+F011_N	fish		fish			イサキ		
+F011_D	fish		fish_desc			幼魚は3本の褐色の縦縞があるのでウリンボウ(イノシシの子供)と呼ばれる。昼間は海底近くに群れ、夜に浮上する。		
+F011_C	fish		cooking			塩焼き・から揚げ		
+F012_N	fish		fish			イシガキダイ		
+F012_D	fish		fish_desc			沿岸の岩礁にすみ、くちばし状の口で、サザエ、フジツボ、ウニ、カニなどを、殻ごと噛み砕いて食べる。		
+F012_C	fish		cooking			刺し身・塩焼き		
+F013_N	fish		fish			クチジロ		
+F013_A	fish		fish		F012_N	イシガキダイ		
+F013_D	fish		fish_desc			イシガキダイの老成魚は石垣模様が消え、口のあたりが白くなるので、クチジロと呼ばれる。イシダイより引きが強い。		
+F013_C	fish		cooking		F012_C	刺し身・塩焼き		
+F014_N	fish		fish			イシガレイ		
+F014_D	fish		fish_desc			泥よりも砂底を好む。石のような骨板が並び、表面はツルツル。雄は小さい。旬は夏、やや匂いがあるので嫌う人もいる。		
+F014_C	fish		cooking			刺し身・煮付け		
+F015_D	fish		fish_desc			くちばし状の強固な歯で、ウニや貝類などを噛み砕いて食べる。潮のぶつかる潮表、岩礁帯の底近くがポイントになる。		
+F015_C	fish		cooking			洗・刺し身		
+F016_N	fish		fish			クチグロ		
+F016_D	fish		fish_desc			引きが強く、磯の王者。イシダイの老成魚は縞模様が消え、口のあたりが黒くなるので、クチグロと呼ばれる。		
+F016_C	fish		cooking		F012_C	刺し身・塩焼き		
+F017_N	fish		fish			イシナギ		
+F017_A	fish		fish			オオクチイシナギ		
+F017_D	fish		fish_desc			深海の岩礁帯にすむ。エサを食べた途端、根に潜ろうとする肝臓にビタミンＡを多量に含み、中毒をおこすことがある。		
+F017_C	fish		cooking		F012_C	刺し身・塩焼き		
+F018_N	fish		fish			イシモチ		
+F018_A	fish		fish			ニベ		
+F018_D	fish		fish_desc			ウキブクロをグウグウと鳴らす。耳石が大きいのでイシモチの名がある。夜や、日中でも潮が濁っているとよく釣れる。		
+F018_C	fish		cooking			カマボコ・さつま揚げ		
+F019_N	fish		fish			イズスミ		
+F019_D	fish		fish_desc			沿岸に面した荒磯や、離島などに群れている、冬の磯釣りの人気魚。エビ、カニ、ハバノリ、海藻を食べる雑食性。		
+F019_C	fish		cooking			塩焼き・味噌漬け		
+F020_N	fish		fish			イソマグロ		
+F020_D	fish		fish_desc			沿岸の表層を小さな群れをつくり回游する。イワシ、サバ、イカ、トビウオなどを食べる。あまりおいしくない。		
+F020_C	fish		cooking			照り焼き		
+F021_N	fish		fish			イトヨリダイ		
+F021_D	fish		fish_desc			尾ビレの上が長く伸びて泳ぐとき黄色い糸を撚っているように見える。泥質の海底に生息。底生小動物を食べる肉食性。		
+F021_C	fish		cooking		F020_C	照り焼き		
+F022_N	fish		fish		I_BAIT_46	イワシ		
+F022_A	fish		fish			カタクチイワシ		
+F022_D	fish		fish_desc			沿岸の表層を回游している漁獲高が日本の漁業で最大であったこともある。潮通しがよい防波堤の先端がポイント。		
+F022_C	fish		cooking			塩焼き・つみれ		
+F023_N	fish		fish			ウマヅラハギ		
+F023_D	fish		fish_desc			口が小さくエサをかじるエサ取りの名人。顔が長く、馬の面に似ていることから名付けられた。マダイの外道によく掛かる。		
+F023_C	fish		cooking			干物・薄造り・鍋物		
+F024_N	fish		fish			ウミタナゴ		
+F024_D	fish		fish_desc			胎生なので、卵では産まず秋ごろ交尾して、翌春に仔魚を産む。海底が岩礁で海藻が生えているところがポイント。		
+F024_C	fish		cooking			煮付け・塩焼き		
+F025_N	fish		fish			ウメイロ		
+F025_D	fish		fish_desc			深場の岩礁帯に生息する。引きが強く、味もよい。小魚、イカエビなどを食べる肉食性。背面が梅の実のような色。		
+F025_C	fish		cooking		F024_C	煮付け・塩焼き		
+F026_N	fish		fish			オキザワラ		
+F026_A	fish		fish			クロシビカマス		
+F026_D	fish		fish_desc			大陸棚の海底にすみ、夜間浮上してくる。アコウダイの外道でハリに掛かる。エビ、カニ、イカを食べる肉食性。		
+F026_C	fish		cooking			カマボコ		
+F027_N	fish		fish			オニオコゼ		
+F027_D	fish		fish_desc			背ビレの棘は鋭く、毒腺があり、刺されるとひどく痛む。鱗が無く、皮膚は柔らかい。砂泥地にすみ、底生動物を食べる。		
+F027_C	fish		cooking			刺し身・椀種		
+F028_N	fish		fish			カイワリ		
+F028_D	fish		fish_desc			背ビレと尻ビレに黒縦帯がある。砂泥底のゴカイ類やエビ貝類を掘り出して食べる。沿岸の浅場からやや深い砂泥底に生息。		
+F028_C	fish		cooking			造り・塩焼き		
+F029_N	fish		fish			カサゴ		
+F029_D	fish		fish_desc			目の前にエサがあると見境なしに飛びつく。鋭い背ビレに注意。冬から早春にかけて交尾をして仔魚を産む卵胎生。		
+F029_C	fish		cooking		F024_C	煮付け・塩焼き		
+F030_N	fish		fish			カツオ		
+F030_D	fish		fish_desc			大群で沿岸から外洋の表層を時速40キロ以上で泳ぐ。春夏に北上し、秋冬に南下して適水温を回游する。イワシ類を食べる。		
+F030_C	fish		cooking			たたき・かつお節		
+F031_N	fish		fish			カッポレ		
+F031_D	fish		fish_desc			側線の尾ビレ近くに黒色のゼンゴがある。磯やサンゴ礁の潮通しのよい斜面に生息する。魚を好んで食べる肉食性。		
+F031_C	fish		cooking		F012_C	刺し身・塩焼き		
+F032_A	fish		fish			欠番		
+F033_N	fish		fish		I_HOOK_06	カレイ		
+F033_A	fish		fish			マガレイ		
+F033_D	fish		fish_desc			体の色を周りにあわせて変えたり、模様をまねしたりする。日本海でよく釣れ、「クチボソ」といわれ、ほっそりしている。		
+F033_C	fish		cooking			煮付け・から揚げ		
+F034_N	fish		fish			カワハギ		
+F034_D	fish		fish_desc			ザラザラしてヤスリのような固い皮に覆われている。エサ取りの名手。雑食性で、小魚、甲殻類貝類、海藻なども食べる。		
+F034_C	fish		cooking			肝がうまい		
+F035_N	fish		fish			ガンギエイ		
+F035_D	fish		fish_desc			浅場からやや深い海底に生息する。尾部に雄は1列、雌は3列の棘が並ぶ。底引網で漁獲され、練製品の原料となる。		
+F035_C	fish		cooking		F026_C	カマボコ		
+F036_N	fish		fish			カンダイ		
+F036_A	fish		fish			コブダイ		
+F036_D	fish		fish_desc			雄は額がこぶ状にふくれる貝類、甲殻類などを大きなアゴでもぎ取り、頑丈な歯で砕く。夫婦で海藻の多い岩礁にすむ。		
+F036_C	fish		cooking			から揚げ		
+F037_N	fish		fish			カンパチ		
+F037_D	fish		fish_desc			目に黒褐色の斜走帯があり背から見ると「八」の字に見えるので、カンパチの名が付いた。大きいものは味がよくない。		
+F037_C	fish		cooking			高級魚・刺し身		
+F038_N	fish		fish			キダイ		
+F038_D	fish		fish_desc			マダイ、チダイに比べやや黄みを帯びる。やや深場の大陸棚の泥底にいる。エビ、カニ、イカ、小型魚を食べる。		
+F038_C	fish		cooking			マダイの代用品		
+F039_N	fish		fish			キタマクラ		
+F039_D	fish		fish_desc			磯釣りで外道で掛かる、有毒の小型のフグ。沿岸の岩礁域で釣れる。倉欲な肉食性で小動物を食べる。エサ取りの名手。		
+F039_C	fish		cooking			食べない		
+F040_N	fish		fish			キツネダイ		
+F040_D	fish		fish_desc			やや深い岩礁域に生息。底生動物を主食にする。吻の先端がとがり、長い。背ビレ中央に大きな黒斑がある。		
+F040_C	fish		cooking		F036_C	から揚げ		
+F041_N	fish		fish			キワダマグロ		
+F041_A	fish		fish			キハダ		
+F041_D	fish		fish_desc			第2背ビレと尻ビレは黄色で高く鎌状に伸びている。薄いピンク色の身は、脂肪が少なくよく締まっている。		
+F041_C	fish		cooking			刺し身・寿司		
+F042_N	fish		fish			キンメダイ		
+F042_D	fish		fish_desc			体は紅色で目は大きく黄金色。昼間は深海にすむが、夜になると表層に浮いてくる。小魚、イカ、エビなどを食べる。		
+F042_C	fish		cooking		F014_C	刺し身・煮付け		
+F043_N	fish		fish			クサフグ		
+F043_D	fish		fish_desc			汽水域を含む沿岸から内湾の浅いところ、岩礁、藻場に生息。怒ると体を大きくふくらませる。猛毒。		
+F043_C	fish		cooking			あまり食べない		
+F044_N	fish		fish			クロカジキ		
+F044_A	fish		fish			ブルーマーリン		
+F044_D	fish		fish_desc			生きているときにコバルト色が見られるのでブルーマーリンと呼ばれる。ハリに掛かってからのファイトが最高。		
+F044_C	fish		cooking			刺し身・味噌漬け		
+F045_N	fish		fish			クロダイ		
+F045_D	fish		fish_desc			幼魚は釣り上げたとたん糞をするので「ババタレ」と呼んだりする。雄から雌へ性転換をする悪食でなんでも食べる。		
+F045_C	fish		cooking		F028_C	造り・塩焼き		
+F046_N	fish		fish			クロマグロ		
+F046_D	fish		fish_desc			一般にマグロといえば、クロマグロ。日本からアメリカ西海岸まで回游して帰ってくる。成魚は時速150キロで泳ぐ。		
+F046_C	fish		cooking		F041_C	刺し身・寿司		
+F047_N	fish		fish			メジマグロ		
+F047_A	fish		fish		F046_N	クロマグロ		
+F047_D	fish		fish_desc			クロマグロの若魚、2ー3歳魚のこと。クロマグロの旬は冬だが、メジマグロは春夏がおいしいといわれる。		
+F047_C	fish		cooking		F041_C	刺し身・寿司		
+F048_N	fish		fish			コウイカ		
+F048_A	fish		fish			スミイカ		
+F048_D	fish		fish_desc			腹に楕円形の貝殻(イカの甲)が入っているのでコウイカ。取り込むとき、強烈なスミを出すので注意。		
+F048_C	fish		cooking			刺し身・スルメ		
+F049_N	fish		fish			コチ		
+F049_A	fish		fish			マゴチ		
+F049_D	fish		fish_desc			砂泥底にすみ、エサは生きたエビやハゼなどを使う。早アワセは禁物である。夏が旬で肉量が多くやわらかくクセのない白身。		
+F049_C	fish		cooking			味噌汁美味		
+F050_N	fish		fish			コノシロ		
+F050_D	fish		fish_desc			若魚はコハダという。肩部に黒い斑があり、夏は沿岸域に多く冬には内湾にいて、小型のプランクトン、小動物などを食べる。		
+F050_C	fish		cooking			塩焼き・あわ漬け		
+F051_N	fish		fish			サッパ		
+F051_D	fish		fish_desc			内湾や、河口汽水域の砂泥底域に多い。瀬戸内ではママカリ(とても美味しいので飯を借りにいく)と呼ばれ酢漬けが名産。		
+F051_C	fish		cooking			酢漬け		
+F052_N	fish		fish		I_BAIT_56	サバ		
+F052_D	fish		fish_desc			沿岸を大群で回游する。主として小魚、大形プランクトンを食べる。「サバの生き腐れ」といわれ、鮮度が落ちやすい。		
+F052_C	fish		cooking			しめサバ・カン詰		
+F053_N	fish		fish		I_HOOK_16	サヨリ		
+F053_D	fish		fish_desc			沿岸を小さな群れで表層を泳ぐ。下アゴの先端が赤い口紅のように見える。動物性プランクトンやエビ類をすくって食べる。		
+F053_C	fish		cooking			糸造り・干物		
+F054_N	fish		fish			サワラ		
+F054_D	fish		fish_desc			サゴシ・ナギ・サワラと名前を変える出世魚。沿岸の表層を泳ぐ回游魚。冬は沖合の深いところに移動する。		
+F054_C	fish		cooking			刺し身・照り焼き		
+F055_N	fish		fish			シイラ		
+F055_D	fish		fish_desc			黒潮流域の外洋の表層近くを群泳して、おもに魚を食べる。流木など海上の浮遊物に集まる性質がある。		
+F055_C	fish		cooking		F054_C	刺し身・照り焼き		
+F056_N	fish		fish			シマアジ		
+F056_D	fish		fish_desc			近海魚で回游してくるが、湾内までは入ってこない。大型を東京では「オオカミ」という。馬力のあるファイターです。		
+F056_C	fish		cooking		F037_C	高級魚・刺し身		
+F057_N	fish		fish			シマガツオ		
+F057_D	fish		fish_desc			頭を押しつぶしたような形をしている。生きているときは銀白色で死ぬと黒褐色になる。沖合の深場で群れをなして遊泳する。		
+F057_C	fish		cooking			フライ・ムニエル		
+F058_N	fish		fish		I_BAIT_41	シャコ		
+F058_D	fish		fish_desc			内湾の砂泥底にすむ。夜間に穴から出て鎌状の脚で小甲殻類や小魚をとらえて食べる。雌は卵を口もとにかかえて孵化させる。		
+F058_C	fish		cooking			酢の物・寿司種		
+F059_N	fish		fish			シロギス		
+F059_D	fish		fish_desc			警戒心が強く、驚くと砂中に潜りこむ習性がある。沿岸の砂底や岩礁の様な変化に富んだ場所がポイント。		
+F059_C	fish		cooking			テンプラ・焼き魚		
+F060_N	fish		fish			スケトウダラ		
+F060_D	fish		fish_desc			冷たい北の海の大陸棚の深場の釣り。中層に大きな群れをつくり回游する。卵巣を塩漬けにしたのがタラコである。		
+F060_C	fish		cooking			カマボコ・タラコ		
+F061_N	fish		fish		I_HOOK_10	スズキ		
+F061_D	fish		fish_desc			幼魚をセイゴ、やや大きいものをフッコ、成魚をスズキと呼ぶ出世魚。海のルアー釣りで人気が高い。夜間が活発。		
+F061_C	fish		cooking		F015_C	洗・刺し身		
+F062_N	fish		fish			スルメイカ		
+F062_D	fish		fish_desc			黒潮と対馬海流に流されながら成長し、成熟すると南下する雌は若いうちに雄から精子を受け取り、単独で産卵する。		
+F062_C	fish		cooking			スルメ・塩辛		
+F063_N	fish		fish			ソイ		
+F063_A	fish		fish			キツネメバル		
+F063_D	fish		fish_desc			卵胎生で冬から春に仔魚を産む。日中岩陰にじっとしていて夜間活発に小甲殻類やゴカイ類を食べる。		
+F063_C	fish		cooking		F011_C	塩焼き・から揚げ		
+F064_N	fish		fish		I_BAIT_52	タカベ		
+F064_D	fish		fish_desc			沿岸の岩礁の多い場所にすみ深場で大群をつくる。背が青緑で幅広い黄色の縦帯が1本、尾ビレまで延びている。		
+F064_C	fish		cooking			焼き魚		
+F065_N	fish		fish			タチウオ		
+F065_D	fish		fish_desc			「太刀魚」まさしく太刀のような長い魚。体表の銀粉状のグアニンは模造真珠の原料になる。夜に小魚を追って浮上してくる。		
+F065_C	fish		cooking		F028_C	造り・塩焼き		
+F066_N	fish		fish			チカメキントキ		
+F066_D	fish		fish_desc			卵型で目も口も大きい。深場の岩礁のある海底にすみ、群れをつくる。肉食性で小魚、甲殻類、ゴカイ類を食べる。		
+F066_C	fish		cooking			薄造り・煮付け		
+F067_N	fish		fish			チダイ		
+F067_A	fish		fish			ハナダイ		
+F067_D	fish		fish_desc			岩礁帯のある海底のやや深いところに単独ですみ、小魚、甲殻類、ウニ、ゴカイ類などを食べる。マダイの代用品。		
+F067_C	fish		cooking			刺し身・潮汁		
+F068_N	fish		fish			ツムブリ		
+F068_D	fish		fish_desc			外洋性の表層回游魚で磯に近づいてくることが多い。ハリ掛かりすると一気に走り出すので、磯のスプリンターと呼ばれる。		
+F068_C	fish		cooking		F012_C	刺し身・塩焼き		
+F069_N	fish		fish			ハオコゼ		
+F069_D	fish		fish_desc			背ビレに毒があり、刺されると非常に痛い。ハリをはずす時は注意する。藻の多い磯場や、防波堤周りに群れている。		
+F069_C	fish		cooking		F039_C	食べない		
+F070_N	fish		fish			ハコフグ		
+F070_D	fish		fish_desc			堅い甲で覆われた、箱型のフグ。無毒で堅い甲を取りのぞくと食べられる。沿岸の磯や珊瑚礁に生息する。		
+F070_C	fish		cooking		F043_C	あまり食べない		
+F071_N	fish		fish			バショウカジキ		
+F071_A	fish		fish			セイルフィッシュ		
+F071_D	fish		fish_desc			背ビレが芭蕉の葉に似ているのでこの名が付いた。ヨットのセイルのように大きく広がるのでセイルフィッシュともいう。		
+F071_C	fish		cooking			塩焼き・照り焼き		
+F072_N	fish		fish		I_HOOK_07	ハゼ		
+F072_D	fish		fish_desc			ゴカイ類や藻類を食べる。産卵期は冬で、泥底に出口が数個ある穴を掘って産卵。寿命が短く1年で死んでしまう。		
+F072_C	fish		cooking			テンプラ		
+F073_A	fish		fish		F032_A	欠番		
+F074_N	fish		fish			ハマダイ		
+F074_D	fish		fish_desc			深海の岩礁底で落ち込む斜面に群れている。肉食性で小魚、エビ、カニ、イカ類を食べる。大きな目が特徴。		
+F074_C	fish		cooking			刺し身・焼き物		
+F075_N	fish		fish			ハリセンボン		
+F075_D	fish		fish_desc			体が強い長い棘で覆われ、水を飲み込み体を球形にふくらませることができる。浅い岩礁、珊瑚礁にすむ。		
+F075_C	fish		cooking		F039_C	食べない		
+F076_N	fish		fish			ヒメダイ		
+F076_D	fish		fish_desc			沿岸のやや深い岩礁底にすむ。肉食性で小魚、エビ、カニを食べる。舌の上に細かい歯がある。尾ビレが深く切れ込んでいる。		
+F076_C	fish		cooking			刺し身		
+F077_N	fish		fish			ワタリガニ		
+F077_D	fish		fish_desc			4本めの後ろ脚の先がうちわ状になっていて泳ぐのに使う。シロギスの投げ釣りで釣れる時もある。外洋の砂浜や湾内にすむ。		
+F077_C	fish		cooking			味噌汁・塩ゆで		
+F078_N	fish		fish			ヒラマサ		
+F078_D	fish		fish_desc			ハリに掛かると最後までこちらを向かずに泳ぎまわる。スピード、パワーとも最高のファイター。夏から秋に回游してくる。		
+F078_C	fish		cooking			刺し身美味		
+F079_N	fish		fish			ヒラメ		
+F079_D	fish		fish_desc			「左ヒラメの右カレイ」といわれるように眼は左側。ポイントは岩礁帯、根の周辺で生きた魚を追いかけ捕食する。旬は冬。		
+F079_C	fish		cooking		F076_C	刺し身		
+F080_N	fish		fish			ビンナガ		
+F080_D	fish		fish_desc			温暖な海を回游している。胸ビレが長いのが特徴。マグロには珍しく赤身が少ないので、刺し身や寿司種には向かない。		
+F080_C	fish		cooking			シーチキン		
+F081_N	fish		fish			ブダイ		
+F081_D	fish		fish_desc			雄は青みが強く、雌は赤みが強い。熱帯魚のようだが北の方までいる。大きな顔に小さな口で歯が沢山生えている。冬が旬。		
+F081_C	fish		cooking		F076_C	刺し身		
+F082_N	fish		fish			ワカシ		
+F082_A	fish		fish			ブリ		
+F082_D	fish		fish_desc			出世魚で名前が変わる。ワカシ・イナダ・ワラサ・ブリとなる。ワカシ級で30㎝以上。幼魚はモジャコと呼ばれる。		
+F082_C	fish		cooking		F054_C	刺し身・照り焼き		
+F083_N	fish		fish			イナダ		
+F083_A	fish		fish		F082_A	ブリ		
+F083_D	fish		fish_desc			出世魚で名前が変わる。ワカシ・イナダ・ワラサ・ブリとなる。イナダ級で40㎝。タナは中層から底層20ー50ｍ。		
+F083_C	fish		cooking		F054_C	刺し身・照り焼き		
+F084_N	fish		fish			ワラサ		
+F084_A	fish		fish		F082_A	ブリ		
+F084_D	fish		fish_desc			出世魚で名前が変わる。ワカシ・イナダ・ワラサ・ブリとなる。ワラサ級で70㎝。秋になると沿岸の岩礁周りを回游する。		
+F084_C	fish		cooking		F054_C	刺し身・照り焼き		
+F085_N	fish		fish		F082_A	ブリ		
+F085_D	fish		fish_desc			出世魚で名前が変わる。10キロ以上をブリと呼ぶ。トローリングやルアーでも狙える。寒ブリが脂ものってうまい。		
+F085_C	fish		cooking			照り焼き・塩焼き		
+F086_N	fish		fish			ベラ		
+F086_A	fish		fish			キュウセン		
+F086_D	fish		fish_desc			岩礁がある砂地を好み、雑食性。雄は青みが強くアオベラ雌は赤みが強くアカベラと呼ぶ。夜間は砂に潜り睡眠をとる。		
+F086_C	fish		cooking			煮付け・南蛮漬け		
+F087_N	fish		fish			ホウボウ		
+F087_D	fish		fish_desc			胸ビレ下部の3本の軟条が分離していて、海底を歩ける。夕方にウキブクロでポーッ、ポーッと音を出して鳴く。		
+F087_C	fish		cooking		F011_C	塩焼き・から揚げ		
+F088_N	fish		fish			イナ		
+F088_A	fish		fish			ボラ		
+F088_D	fish		fish_desc			イナ、ボラ、トドと成長につれて名前が変わる。雑魚は河口域や淡水域にすみ、秋に沖の深みに移動する。		
+F088_C	fish		cooking			カラスミ		
+F089_N	fish		fish		F088_A	ボラ		
+F089_A	fish		fish		F088_A	ボラ		
+F089_D	fish		fish_desc			ボラが成長につれて名前が変わり、最後にトドになることから「とどのつまり」という。結局のところと言う意味。		
+F089_C	fish		cooking		F088_C	カラスミ		
+F090_N	fish		fish			マコガレイ		
+F090_D	fish		fish_desc			泥砂底を好み、眼は体の右側にある。雌は雄の倍ぐらい大きくなる。旬は冬、カレイの中で、もっとも美味。		
+F090_C	fish		cooking			刺し身・洗		
+F091_N	fish		fish		I_HOOK_15	マダイ		
+F091_D	fish		fish_desc			「海魚の王者」赤色に青緑色の斑点のある魚。岩礁帯に群れている。貝類・甲殻類を丈夫な歯で噛み砕いて食べる。		
+F091_C	fish		cooking			刺し身・兜焼き		
+F092_N	fish		fish			マダコ		
+F092_D	fish		fish_desc			沿岸の岩礁帯の岩穴やくぼみにすむ。日中はじっとしていて夜間、エビ、カニ、貝類、ウニ類などを食べる。		
+F092_C	fish		cooking			刺し身・酢だこ		
+F093_N	fish		fish			マハタ		
+F093_D	fish		fish_desc			岩礁の多い沿岸のやや深いところにすむ。夜行性が強く、エビイカ、カニ、小魚などを食べる雑食性。		
+F093_C	fish		cooking			鍋物・粕漬け		
+F094_N	fish		fish			マフグ		
+F094_A	fish		fish			ショウサイフグ		
+F094_D	fish		fish_desc			危険を感じると水や空気を吸い込んで、腹をふくらませる。卵巣肝臓に猛毒があるので、素人は調理できない。		
+F094_C	fish		cooking		F039_C	食べない		
+F095_N	fish		fish			マンボウ		
+F095_D	fish		fish_desc			尾ビレが無いので、活発に泳げない。クラゲ類を食べている3億粒の卵を産み、孵化後はフグの形をしているが変態をする。		
+F095_C	fish		cooking			酢の物		
+F096_N	fish		fish			ミノカサゴ		
+F096_D	fish		fish_desc			沿岸の岩礁底近くにすむ。毒腺のある背ビレにうっかり刺されると激しい痛みに襲われる。翼のような胸ビレが優雅。		
+F096_C	fish		cooking		F039_C	食べない		
+F097_N	fish		fish		I_HOOK_12	ムツ		
+F097_D	fish		fish_desc			水深300ー500ｍの海山などの斜面に群れている。両あごに鋭い犬歯を持っていて、小魚、イカ、甲殻類を食べる。		
+F097_C	fish		cooking			鍋物・塩焼き		
+F098_N	fish		fish		I_BAIT_50	ムロアジ		
+F098_D	fish		fish_desc			やや沖合いの中層に大きな群れをつくる。生きエサにしてヒラマサ、シマアジ、カンパチ、マグロ、モロコを釣る。		
+F098_C	fish		cooking			刺し身・たたき		
+F099_N	fish		fish			メイチダイ		
+F099_D	fish		fish_desc			眼を通る1本の暗色の横帯が名前の由来。沖合のやや深い岩礁帯にすみ、甲殻類、底生の小動物を食べる。		
+F099_C	fish		cooking		F012_C	刺し身・塩焼き		
+F100_N	fish		fish			メゴチ		
+F100_D	fish		fish_desc			東京と新潟以南の浅場から水深100ｍまでの砂泥底にすむ。ヌルヌルしていて嫌われるが、味は美味。		
+F100_C	fish		cooking			テンプラ美味		
+F101_N	fish		fish			メジナ		
+F101_D	fish		fish_desc			沿岸の岩礁帯にすむ魚で、海藻や小動物を食べる。本来は、根につく魚だが、コマセで浮かせて釣る。		
+F101_C	fish		cooking			やや磯臭い		
+F102_N	fish		fish			メダイ		
+F102_D	fish		fish_desc			深海中層の岩礁底周辺にすみ、甲殻類やイカなどを食べる。眼が大きいことが名前の由来。頭部がまるい。		
+F102_C	fish		cooking		F054_C	刺し身・照り焼き		
+F103_N	fish		fish			メバチ		
+F103_D	fish		fish_desc			眼が大きいのが名前の由来外洋性の回游魚でやや深いところまで潜る。身はピンク色でやわらかい。		
+F103_C	fish		cooking			刺し身・寿司種		
+F104_N	fish		fish		I_HOOK_01	メバル		
+F104_D	fish		fish_desc			「目張」目の大きな魚。卵胎生で2月ごろ仔魚が産まれる。海が荒れていると岩陰でおとなしくしている。		
+F104_C	fish		cooking			甘酢あんかけ		
+F105_A	fish		fish		I_HOOK_20	クエ		
+F105_D	fish		fish_desc			磯で釣れる大型の魚。水深50ｍまでの岩礁帯にすみ、夜になると泳ぎまわりエサを取る。肉食性で小魚、イカ類を食べる。		
+F105_C	fish		cooking			刺し身・ちり鍋		
+F106_N	fish		fish			ヤリイカ		
+F106_D	fish		fish_desc			ヒレの先端が尖り、槍先のように見える。沿岸のやや深いところを群れる。動きが敏捷で時速50キロで泳ぐ。		
+F106_C	fish		cooking			塩辛・刺し身		
+F107_N	fish		fish			ネコザメ		
+F107_D	fish		fish_desc			お腹のまわりが赤い。尾に1ー3本の大きい棘があり、有毒で刺されると危険。肉食性でゴカイ類、エビ、カニを食べる。		
+F107_C	fish		cooking			カマボコ・煮物		
+F108_N	fish		fish			ウツボ		
+F108_D	fish		fish_desc			気が荒く歯が鋭いので、噛まれると非常に痛い。胸ビレや腹ビレが無い。夜行性で昼間は岩の穴や裂け目にひそむ。		
+F108_C	fish		cooking			蒲焼き・テンプラ		
+F109_N	fish		fish			ウミノシタ		
+F109_D	fish		fish_desc			沿岸の砂泥地にすむ。昼は砂に潜りじっとしていて、夜になると体を波立たせ海底を泳ぐ。ゴカイ類エビ貝などを食べる。		
+F109_C	fish		cooking			バター焼き・ムニエル		
+F110_N	fish		fish			アンコウ		
+F110_D	fish		fish_desc			頭が巨大で、胴体と尾ビレは小さい。砂の中に潜り、背ビレについた擬餌で魚をおびき寄せ、ガブリと食いつく。深海のドン。		
+F110_C	fish		cooking			鍋物・あん肝		
+F111_N	fish		fish			予備		
+F112_N	fish		fish		F111_N	予備		

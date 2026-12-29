@@ -1,0 +1,14 @@
+id	en_old	en_new	reason
+T328	You drove off the [D9].	You defeated the [D9].	audit toàn văn lượt 1
+T456	The bait got away and did [DA] damage.	Your live bait got away! You took [DA][n]damage.	audit toàn văn lượt 1
+T472	Yo, Hiroki! Did you come to go fishing?	Yo, Hiroki! Come to take me fishing?	audit toàn văn lượt 1
+T502	Thank you for your trouble.	Thanks for the delivery!	audit toàn văn lượt 1
+T590	Old Man Canoe, that's what they call me![n]Say, I'd love to make a print of a black[n]sea bream. Won't you catch one and bring[n]it to me?	Old Man Canoe, that's what they call me![n]Say, I'd love to make a fish print of a[n]black sea bream. Won't you catch one and[n]bring it to me?	audit toàn văn lượt 1
+T639	The rocky shore is dangerous. No entry[n]without rock boots! Go home! Boo, boo!	The rocky shore is dangerous. No entry[n]without rock boots! Go on home! Oink,[n]oink!	audit toàn văn lượt 1
+T640	I want some rock boots, too. Boo, boo!	I want some rock boots, too. Oink, oink!	audit toàn văn lượt 1
+I_BAIT_42	Sea Louse	Wharf Roach	audit toàn văn lượt 1
+I_FOE_00	Sea Louse	Wharf Roach	audit toàn văn lượt 1
+F000_D	Eats small creatures such as shrimp[n]and lugworms, as well as seaweed. The venomous[n]spines on its fins give a painful sting. It pulls hard[n]for its size.	Eats small creatures such as shrimp[n]and ragworms, as well as seaweed. The venomous[n]spines on its fins give a painful sting. It pulls hard[n]for its size.	audit toàn văn lượt 1
+F058_D	Lives in the sand and mud of bays.[n]Leaves its burrow at night to catch small[n]crustaceans and fish with its scythe-like legs.[n]Females carry their eggs.	Lives in the sand and mud of bays.[n]Leaves its burrow at night to catch small[n]crustaceans and fish with its scythe-like legs.[n]Females hold their eggs by the mouth[n]until they hatch.	audit toàn văn lượt 1
+F082_D	Its name changes as it grows: wakashi,[n]inada, warasa, then buri (yellowtail). A wakashi is[n]about 30 cm. The tiny young are called mojako.	Its name changes as it grows: wakashi,[n]inada, warasa, then buri (yellowtail). A wakashi is[n]over 30 cm. The tiny young are called mojako.	audit toàn văn lượt 1
+F087_D	The three lowest rays of its pectoral fins[n]are separate, so it can walk on the sea floor. Goes[n]"boo, boo" with its air bladder at dusk.	The three lowest rays of its pectoral fins[n]are separate, so it can walk on the sea floor. At[n]dusk it hoots with its air bladder.	audit toàn văn lượt 1

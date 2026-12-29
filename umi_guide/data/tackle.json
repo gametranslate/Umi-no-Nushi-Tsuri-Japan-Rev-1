@@ -1,0 +1,1134 @@
+{
+ "rods": [
+  {
+   "name": "Light Rod 5 m",
+   "line": 8,
+   "best": [
+    "Horse Mackerel",
+    "Surfperch"
+   ],
+   "cls": 0,
+   "price": 200
+  },
+  {
+   "name": "Shore Rod No. 1 5.3 m",
+   "line": 12,
+   "best": [
+    "Black Sea Bream",
+    "Blackfish"
+   ],
+   "cls": 0,
+   "price": 300
+  },
+  {
+   "name": "Shore Rod No. 3 5.3 m",
+   "line": 16,
+   "best": [
+    "Threeline Grunt",
+    "Red Sea Bream"
+   ],
+   "cls": 1,
+   "price": 400
+  },
+  {
+   "name": "Shore Rod No. 5 5.3 m",
+   "line": 20,
+   "best": [
+    "Yellowtail",
+    "Skipjack Tuna"
+   ],
+   "cls": 2,
+   "price": 500
+  },
+  {
+   "name": "Knifejaw Rod 5.2 m",
+   "line": 16,
+   "best": [
+    "Striped Knifejaw",
+    "Spotted Knifejaw"
+   ],
+   "cls": 2,
+   "price": 600
+  },
+  {
+   "name": "Grouper Rod 5 m",
+   "line": 24,
+   "best": [
+    "Giant Grouper",
+    "Amberjack"
+   ],
+   "cls": 3,
+   "price": 1000
+  },
+  {
+   "name": "Drop Rod 3 m",
+   "line": 12,
+   "best": [
+    "Black Sea Bream",
+    "Greenling"
+   ],
+   "cls": 1,
+   "price": 400
+  },
+  {
+   "name": "Wall Rod 5 m",
+   "line": 12,
+   "best": [
+    "Black Sea Bream",
+    "Black Rockfish"
+   ],
+   "cls": 1,
+   "price": 400
+  },
+  {
+   "name": "Boat Tip-Action 2.5 m",
+   "line": 12,
+   "best": [
+    "Filefish",
+    "Crimson Sea Bream"
+   ],
+   "cls": 0,
+   "price": 200
+  },
+  {
+   "name": "Boat Light Rod 2.5 m",
+   "line": 16,
+   "best": [
+    "Goby",
+    "Flounder"
+   ],
+   "cls": 0,
+   "price": 300
+  },
+  {
+   "name": "Boat Medium Reel 2.5 m",
+   "line": 20,
+   "best": [
+    "Red Sea Bream",
+    "Warasa"
+   ],
+   "cls": 1,
+   "price": 500
+  },
+  {
+   "name": "Boat Power Reel 2.5 m",
+   "line": 24,
+   "best": [
+    "Marbled Rockfish",
+    "Black Rockfish"
+   ],
+   "cls": 1,
+   "price": 1000
+  },
+  {
+   "name": "Boat Big-Game 2.7 m",
+   "line": 24,
+   "best": [
+    "Striped Jack",
+    "Kingfish"
+   ],
+   "cls": 2,
+   "price": 600
+  },
+  {
+   "name": "Boat Deep-Sea 2.3 m",
+   "line": 24,
+   "best": [
+    "Alfonsino",
+    "Red Rockfish"
+   ],
+   "cls": 2,
+   "price": 700
+  },
+  {
+   "name": "Boat Live-Bait 2.4 m",
+   "line": 24,
+   "best": [
+    "Skipjack Tuna",
+    "Halibut"
+   ],
+   "cls": 2,
+   "price": 700
+  },
+  {
+   "name": "Boat Chum Rod 3.6 m",
+   "line": 24,
+   "best": [
+    "Red Sea Bream",
+    "Threeline Grunt"
+   ],
+   "cls": 1,
+   "price": 600
+  },
+  {
+   "name": "Boat Squid Rod 2.4 m",
+   "line": 20,
+   "best": [
+    "Flying Squid",
+    "Spear Squid"
+   ],
+   "cls": 1,
+   "price": 1000
+  },
+  {
+   "name": "Casting Rod 4 m",
+   "line": 24,
+   "best": [
+    "Whiting",
+    "Flounder"
+   ],
+   "cls": 0,
+   "price": 1000
+  },
+  {
+   "name": "Lure Rod 8 ft",
+   "line": 12,
+   "best": [
+    "Marbled Rockfish",
+    "Black Rockfish"
+   ],
+   "cls": 0,
+   "price": 300
+  },
+  {
+   "name": "Lure Rod 10 ft",
+   "line": 16,
+   "best": [
+    "Greenling",
+    "Sea Bass"
+   ],
+   "cls": 1,
+   "price": 400
+  },
+  {
+   "name": "Lure Rod 14 ft",
+   "line": 20,
+   "best": [
+    "Kingfish",
+    "Amberjack"
+   ],
+   "cls": 2,
+   "price": 500
+  },
+  {
+   "name": "Light Rod 30 lb",
+   "line": 12,
+   "best": [
+    "Inada",
+    "Skipjack Tuna"
+   ],
+   "cls": 0,
+   "price": 300
+  },
+  {
+   "name": "Medium Rod 50 lb",
+   "line": 16,
+   "best": [
+    "Mahi-Mahi",
+    "Spanish Mackerel"
+   ],
+   "cls": 1,
+   "price": 400
+  },
+  {
+   "name": "Heavy Rod 80 lb",
+   "line": 20,
+   "best": [
+    "Dogtooth Tuna",
+    "Yellowfin Tuna"
+   ],
+   "cls": 2,
+   "price": 500
+  },
+  {
+   "name": "Super-Heavy Rod 130 lb",
+   "line": 24,
+   "best": [
+    "Blue Marlin",
+    "Bluefin Tuna"
+   ],
+   "cls": 3,
+   "price": 1000
+  }
+ ],
+ "hooks": [
+  {
+   "name": "Black Bream Hook",
+   "best": "Black Sea Bream",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Rockfish Hook",
+   "best": "Black Rockfish",
+   "cls": 0,
+   "num": 1,
+   "price": 10
+  },
+  {
+   "name": "Blackfish Hook",
+   "best": "Blackfish",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Knifejaw Hook",
+   "best": "Striped Knifejaw",
+   "cls": 1,
+   "num": 1,
+   "price": 30
+  },
+  {
+   "name": "Iseama Hook",
+   "best": "Threeline Grunt",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Sode Hook",
+   "best": "Horse Mackerel",
+   "cls": 1,
+   "num": 1,
+   "price": 10
+  },
+  {
+   "name": "Flounder Hook",
+   "best": "Flounder",
+   "cls": 1,
+   "num": 1,
+   "price": 10
+  },
+  {
+   "name": "Goby Hook",
+   "best": "Goby",
+   "cls": 0,
+   "num": 1,
+   "price": 10
+  },
+  {
+   "name": "Whiting Hook",
+   "best": "Whiting",
+   "cls": 0,
+   "num": 1,
+   "price": 10
+  },
+  {
+   "name": "Streamline Hook",
+   "best": "Mackerel",
+   "cls": 1,
+   "num": 1,
+   "price": 10
+  },
+  {
+   "name": "Sea Bass Hook",
+   "best": "Sea Bass",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Kaizu Hook",
+   "best": "Marbled Rockfish",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Gnomefish Hook",
+   "best": "Gnomefish",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Round Seigo Hook",
+   "best": "Lionfish",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Deep-sea Dropper",
+   "best": "Alfonsino",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Red Bream Hook",
+   "best": "Red Sea Bream",
+   "cls": 1,
+   "num": 1,
+   "price": 20
+  },
+  {
+   "name": "Halfbeak Hook",
+   "best": "Halfbeak",
+   "cls": 0,
+   "num": 1,
+   "price": 10
+  },
+  {
+   "name": "Surfperch Hook",
+   "best": "Surfperch",
+   "cls": 0,
+   "num": 1,
+   "price": 10
+  },
+  {
+   "name": "Scad Hook",
+   "best": "Mackerel Scad",
+   "cls": 2,
+   "num": 1,
+   "price": 30
+  },
+  {
+   "name": "Large Gnomefish Hook",
+   "best": "Gnomefish",
+   "cls": 2,
+   "num": 1,
+   "price": 30
+  },
+  {
+   "name": "Grouper Hook",
+   "best": "Giant Grouper",
+   "cls": 3,
+   "num": 1,
+   "price": 40
+  },
+  {
+   "name": "Brakuri Rig",
+   "best": "Greenling",
+   "cls": 1,
+   "num": 1,
+   "price": 100
+  },
+  {
+   "name": "Octopus Hook with Crab",
+   "best": "Octopus",
+   "cls": 2,
+   "num": 1,
+   "price": 50
+  },
+  {
+   "name": "Double Hook",
+   "best": "Flounder",
+   "cls": 1,
+   "num": 2,
+   "price": 80
+  },
+  {
+   "name": "Pine-needle Rig",
+   "best": "Parrotfish",
+   "cls": 1,
+   "num": 2,
+   "price": 40
+  },
+  {
+   "name": "Dropper Rig",
+   "best": "Black Rockfish",
+   "cls": 1,
+   "num": 2,
+   "price": 30
+  },
+  {
+   "name": "Squid Rig (Horn)",
+   "best": "Spear Squid",
+   "cls": 1,
+   "num": 4,
+   "price": 100
+  },
+  {
+   "name": "Squid Rig (Sutte)",
+   "best": "Flying Squid",
+   "cls": 1,
+   "num": 4,
+   "price": 100
+  },
+  {
+   "name": "Dropper Rig",
+   "best": "Crimson Sea Bream",
+   "cls": 1,
+   "num": 4,
+   "price": 50
+  },
+  {
+   "name": "Sabiki Rig",
+   "best": "Horse Mackerel",
+   "cls": 1,
+   "num": 4,
+   "price": 70
+  },
+  {
+   "name": "Quad Hook",
+   "best": "Whiting",
+   "cls": 1,
+   "num": 4,
+   "price": 50
+  }
+ ],
+ "lures": [
+  {
+   "name": "Floating Minnow",
+   "cls": 2,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Sinking Minnow",
+   "cls": 2,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Floating Minnow",
+   "cls": 2,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Floating Minnow",
+   "cls": 2,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Sinking Minnow",
+   "cls": 2,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Sinking Minnow",
+   "cls": 1,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Floating Minnow",
+   "cls": 1,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Sinking Minnow",
+   "cls": 1,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Floating Minnow",
+   "cls": 2,
+   "best": "",
+   "grp": [
+    "big whole fish & squid"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Floating Minnow",
+   "cls": 2,
+   "best": "",
+   "grp": [
+    "big whole fish & squid"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Floating Minnow",
+   "cls": 2,
+   "best": "",
+   "grp": [
+    "big whole fish & squid"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Jig",
+   "cls": 0,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 40
+  },
+  {
+   "name": "Jig",
+   "cls": 0,
+   "best": "",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 50
+  },
+  {
+   "name": "Worm Lure",
+   "cls": 0,
+   "best": "",
+   "grp": [
+    "whole worms"
+   ],
+   "price": 20
+  },
+  {
+   "name": "Squid Jig",
+   "cls": 1,
+   "best": "Cuttlefish",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Kagura Fly (Inada)",
+   "cls": 0,
+   "best": "Inada",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 20
+  },
+  {
+   "name": "Kagura Fly (Skipjack)",
+   "cls": 1,
+   "best": "Skipjack Tuna",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 40
+  },
+  {
+   "name": "Kagura Fly (Tuna)",
+   "cls": 1,
+   "best": "Young Bluefin",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 60
+  },
+  {
+   "name": "Kagura Fly (Mahi-Mahi)",
+   "cls": 2,
+   "best": "Mahi-Mahi",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 80
+  },
+  {
+   "name": "Kagura Fly (Mackerel)",
+   "cls": 2,
+   "best": "Spanish Mackerel",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 100
+  },
+  {
+   "name": "Kagura Fly (Marlin)",
+   "cls": 3,
+   "best": "Sailfish",
+   "grp": [
+    "big whole fish & squid"
+   ],
+   "price": 120
+  },
+  {
+   "name": "Kagura Fly (Blue Marlin)",
+   "cls": 3,
+   "best": "Blue Marlin",
+   "grp": [
+    "big whole fish & squid"
+   ],
+   "price": 140
+  },
+  {
+   "name": "Horn Hook",
+   "cls": 1,
+   "best": "Yellowtail",
+   "grp": [
+    "small whole fish"
+   ],
+   "price": 50
+  },
+  {
+   "name": "Squid Lure",
+   "cls": 3,
+   "best": "Sailfish",
+   "grp": [
+    "big whole fish & squid"
+   ],
+   "price": 120
+  },
+  {
+   "name": "Flying Fish Lure",
+   "cls": 3,
+   "best": "Bluefin Tuna",
+   "grp": [
+    "big whole fish & squid"
+   ],
+   "price": 120
+  }
+ ],
+ "baits": [
+  {
+   "name": "Ragworm Piece",
+   "grp": "worm pieces",
+   "price": 5
+  },
+  {
+   "name": "Ragworm",
+   "grp": "whole worms",
+   "price": 5
+  },
+  {
+   "name": "Ragworm Bunch",
+   "grp": "worm bunches",
+   "price": 5
+  },
+  {
+   "name": "Lugworm Piece",
+   "grp": "worm pieces",
+   "price": 5
+  },
+  {
+   "name": "Lugworm",
+   "grp": "whole worms",
+   "price": 5
+  },
+  {
+   "name": "Lugworm Bunch",
+   "grp": "worm bunches",
+   "price": 5
+  },
+  {
+   "name": "Rockworm Piece",
+   "grp": "worm pieces",
+   "price": 5
+  },
+  {
+   "name": "Rockworm",
+   "grp": "whole worms",
+   "price": 5
+  },
+  {
+   "name": "Rockworm Bunch",
+   "grp": "worm bunches",
+   "price": 5
+  },
+  {
+   "name": "Sandworm Piece",
+   "grp": "worm pieces",
+   "price": 5
+  },
+  {
+   "name": "Sandworm",
+   "grp": "whole worms",
+   "price": 5
+  },
+  {
+   "name": "Sandworm Bunch",
+   "grp": "worm bunches",
+   "price": 5
+  },
+  {
+   "name": "Tubeworm Piece",
+   "grp": "worm pieces",
+   "price": 5
+  },
+  {
+   "name": "Tubeworm",
+   "grp": "whole worms",
+   "price": 5
+  },
+  {
+   "name": "Tubeworm Bunch",
+   "grp": "worm bunches",
+   "price": 5
+  },
+  {
+   "name": "Fanworm Piece",
+   "grp": "worm pieces",
+   "price": 5
+  },
+  {
+   "name": "Fanworm",
+   "grp": "whole worms",
+   "price": 5
+  },
+  {
+   "name": "Fanworm Bunch",
+   "grp": "worm bunches",
+   "price": 5
+  },
+  {
+   "name": "Mussel",
+   "grp": "shellfish & urchin",
+   "price": 5
+  },
+  {
+   "name": "Shelled Mussel",
+   "grp": "shellfish & urchin",
+   "price": 5
+  },
+  {
+   "name": "Turban Shell",
+   "grp": "shellfish & urchin",
+   "price": 20
+  },
+  {
+   "name": "Clam",
+   "grp": "shellfish & urchin",
+   "price": 10
+  },
+  {
+   "name": "Black Abalone",
+   "grp": "shellfish & urchin",
+   "price": 30
+  },
+  {
+   "name": "Tokobushi Abalone",
+   "grp": "shellfish & urchin",
+   "price": 5
+  },
+  {
+   "name": "Dough Bait",
+   "grp": "dough bait",
+   "price": 5
+  },
+  {
+   "name": "Fake Worm Piece",
+   "grp": "worm pieces",
+   "price": 10
+  },
+  {
+   "name": "Fake Worm",
+   "grp": "whole worms",
+   "price": 10
+  },
+  {
+   "name": "Fake Worm Bunch",
+   "grp": "worm bunches",
+   "price": 10
+  },
+  {
+   "name": "Shrimp",
+   "grp": "shrimp",
+   "price": 5
+  },
+  {
+   "name": "Crayfish",
+   "grp": "crayfish & prawns",
+   "price": 5
+  },
+  {
+   "name": "Krill",
+   "grp": "krill & roaches",
+   "price": 5
+  },
+  {
+   "name": "Krill x2",
+   "grp": "krill & roaches",
+   "price": 5
+  },
+  {
+   "name": "Red Shrimp",
+   "grp": "shrimp",
+   "price": 5
+  },
+  {
+   "name": "Red Shrimp Bunch",
+   "grp": "shrimp",
+   "price": 5
+  },
+  {
+   "name": "Prawn",
+   "grp": "crayfish & prawns",
+   "price": 5
+  },
+  {
+   "name": "Tail-hooked Prawn",
+   "grp": "crayfish & prawns",
+   "price": 5
+  },
+  {
+   "name": "Spiny Lobster",
+   "grp": "crayfish & prawns",
+   "price": 20
+  },
+  {
+   "name": "Pea Crab",
+   "grp": "crabs",
+   "price": 5
+  },
+  {
+   "name": "Tank Crab",
+   "grp": "crabs",
+   "price": 5
+  },
+  {
+   "name": "Crab Claw",
+   "grp": "crabs",
+   "price": 5
+  },
+  {
+   "name": "Shore Crab",
+   "grp": "crabs",
+   "price": 5
+  },
+  {
+   "name": "Mantis Shrimp",
+   "grp": "crayfish & prawns",
+   "price": 5
+  },
+  {
+   "name": "Wharf Roach",
+   "grp": "krill & roaches",
+   "price": 2
+  },
+  {
+   "name": "Green Seaweed",
+   "grp": "seaweed",
+   "price": 5
+  },
+  {
+   "name": "Haba Seaweed",
+   "grp": "seaweed",
+   "price": 5
+  },
+  {
+   "name": "Gulfweed",
+   "grp": "seaweed",
+   "price": 5
+  },
+  {
+   "name": "Sardine",
+   "grp": "small whole fish",
+   "price": 10
+  },
+  {
+   "name": "Sardine Strip",
+   "grp": "fish strips",
+   "price": 10
+  },
+  {
+   "name": "Horse Mackerel",
+   "grp": "small whole fish",
+   "price": 10
+  },
+  {
+   "name": "H. Mackerel Strip",
+   "grp": "fish strips",
+   "price": 10
+  },
+  {
+   "name": "Mackerel Scad",
+   "grp": "big whole fish & squid",
+   "price": 10
+  },
+  {
+   "name": "Scad Strip",
+   "grp": "fish strips",
+   "price": 10
+  },
+  {
+   "name": "Butterfish",
+   "grp": "small whole fish",
+   "price": 10
+  },
+  {
+   "name": "Butterfish Strip",
+   "grp": "fish strips",
+   "price": 10
+  },
+  {
+   "name": "Squid",
+   "grp": "big whole fish & squid",
+   "price": 10
+  },
+  {
+   "name": "Squid Strip",
+   "grp": "fish strips",
+   "price": 10
+  },
+  {
+   "name": "Mackerel",
+   "grp": "big whole fish & squid",
+   "price": 10
+  },
+  {
+   "name": "Mackerel Strip",
+   "grp": "fish strips",
+   "price": 10
+  },
+  {
+   "name": "Silkworm Pupa",
+   "grp": "shellfish & urchin",
+   "price": 5
+  },
+  {
+   "name": "Sea Urchin",
+   "grp": "shellfish & urchin",
+   "price": 20
+  },
+  {
+   "name": "Hermit Crab",
+   "grp": "shellfish & urchin",
+   "price": 10
+  },
+  {
+   "name": "Watermelon",
+   "grp": "watermelon",
+   "price": 10
+  }
+ ],
+ "floats_sinkers": [
+  {
+   "name": "Ball Float",
+   "price": 10
+  },
+  {
+   "name": "Stick Float",
+   "price": 10
+  },
+  {
+   "name": "Chili Pepper Float",
+   "price": 20
+  },
+  {
+   "name": "Standing Float",
+   "price": 40
+  },
+  {
+   "name": "Ringed Standing Float",
+   "price": 40
+  },
+  {
+   "name": "Parrotfish Float",
+   "price": 40
+  },
+  {
+   "name": "Cone Float",
+   "price": 30
+  },
+  {
+   "name": "Foam Cone Float",
+   "price": 30
+  },
+  {
+   "name": "Underwater Cone Float",
+   "price": 40
+  },
+  {
+   "name": "Electric Float",
+   "price": 80
+  },
+  {
+   "name": "Glow Stick Foam Float",
+   "price": 40
+  },
+  {
+   "name": "Casting Float",
+   "price": 30
+  },
+  {
+   "name": "Shimori Float",
+   "price": 20
+  },
+  {
+   "name": "Split Shot",
+   "price": 10
+  },
+  {
+   "name": "Small Teardrop Sinker",
+   "price": 20
+  },
+  {
+   "name": "Spike Tenbin Sinker",
+   "price": 40
+  },
+  {
+   "name": "Jet Tenbin Sinker",
+   "price": 40
+  },
+  {
+   "name": "Odawara Sinker",
+   "price": 30
+  },
+  {
+   "name": "Date Sinker",
+   "price": 30
+  },
+  {
+   "name": "Large Teardrop Sinker",
+   "price": 30
+  },
+  {
+   "name": "Tenbin Sinker",
+   "price": 50
+  },
+  {
+   "name": "Dropper + Tenbin Rig",
+   "price": 50
+  },
+  {
+   "name": "Chum Net Basket",
+   "price": 10
+  },
+  {
+   "name": "Flip Basket",
+   "price": 10
+  },
+  {
+   "name": "Wire Basket",
+   "price": 20
+  },
+  {
+   "name": "Plastic Basket",
+   "price": 20
+  },
+  {
+   "name": "Wire Bishi",
+   "price": 40
+  },
+  {
+   "name": "Plastic Bishi",
+   "price": 40
+  },
+  {
+   "name": "Stainless Can",
+   "price": 40
+  },
+  {
+   "name": "Glow Stick",
+   "price": 5
+  }
+ ]
+}

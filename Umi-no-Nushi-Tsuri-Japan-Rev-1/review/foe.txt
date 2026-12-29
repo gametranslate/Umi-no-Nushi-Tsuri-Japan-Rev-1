@@ -1,0 +1,35 @@
+I_FOE_00 | - | Sea Louse
+I_FOE_01 | - | Shore Crab
+I_FOE_02 | - | Crow
+I_FOE_03 | - | Seagull
+I_FOE_04 | - | Calico Cat
+I_FOE_05 | - | Starfish
+I_FOE_06 | - | Sea Cucumber
+I_FOE_07 | - | Tern
+I_FOE_08 | - | Sandpiper
+I_FOE_09 | - | Sea Turtle
+I_FOE_10 | - | Hermit Crab
+I_FOE_11 | - | Sea Slug
+I_FOE_12 | - | Kite
+I_FOE_13 | - | Cormorant
+I_FOE_14 | - | Otter
+I_FOE_15 | - | Black-tailed Gull
+I_FOE_16 | - | White-tailed Eagle
+I_FOE_17 | - | Dolphin
+I_FOE_18 | - | Hammerhead Shark
+I_FOE_19 | - | Humpback Whale
+I_FOE_20 | - | Sea Anemone
+I_FOE_21 | - | Eight-armed Starfish
+I_FOE_22 | - | Rock Crab
+I_FOE_23 | - | Murrelet
+I_FOE_24 | - | Seal
+I_FOE_25 | - | Jellyfish
+I_FOE_26 | - | Albatross
+I_FOE_27 | - | Fur Seal
+I_FOE_28 | - | Great White Shark
+I_FOE_29 | - | Sperm Whale
+I_FOE_30 | - | Sea Urchin
+I_FOE_31 | - | Booby
+I_FOE_32 | - | Shearwater
+I_FOE_33 | - | Sea Snake
+I_FOE_34 | - | Giant Wave

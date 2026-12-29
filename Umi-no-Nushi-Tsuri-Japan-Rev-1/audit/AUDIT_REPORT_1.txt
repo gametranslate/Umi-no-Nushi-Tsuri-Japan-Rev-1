@@ -1,0 +1,5 @@
+AUDIT 1 - sát nghĩa Nhật-Anh
+(Bản .md gốc bị lean.py xoá nhầm vì coi .md là ROM Mega Drive; bản này dựng lại từ audit1_changes.tsv.)
+- Đọc: 1244/1244 dòng, cặp Nhật-Anh.
+- Sửa 8 lần trên 7 dòng: T098, T099 (2 lần), T100, T142, T360, F038_C, F099_D.
+- Lỗi chính: tiêu đề báo sai trật tự so với bản Nhật; bào ngư bị dịch thành "top shells"; thứ hạng giải đấu diễn đạt sai.

@@ -1,0 +1,501 @@
+T189 | - | [CD] started fishing.
+T190 | - | [CD] stopped fishing.
+T191 | - | Nothing will bite here.
+T192 | - | You can't catch anything without[n]scattering chum.
+T193 | - | You can't fish while swimming.
+T194 | - | You can't fish here.
+T195 | - | You haven't chosen a rod.
+T196 | - | You haven't chosen a float.
+T197 | - | You haven't chosen a hook.
+T198 | - | You haven't chosen a sinker.
+T199 | - | There is no lure on the line.
+T200 | - | There is no fly on the line.
+T201 | - | There is no rig on the line.
+T202 | - | There is no bait on the hook.
+T203 | - | Your keep net is full. You can't fish.
+T204 | - | Your cooler is full. You can't fish.
+T205 | - | You can't go boat fishing on dry land.
+T206 | - | You can only troll from a cruiser.
+T207 | - | You ate the[n][D5].
+T208 | - | You recovered [DA] stamina.
+T209 | - | You are [DA] short of full stamina.
+T210 | - | Your stamina is fully restored.
+T211 | - | You can't eat another bite.
+T212 | - | You grilled the[n][D8][n]and ate it.
+T213 | - | You have no food.
+T214 | - | Poisoned by the[n][D8],[n]you collapsed.
+T215 | - | You can't eat while swimming.
+T216 | - | You drank the[n][D5].
+T217 | - | The canteen is empty.
+T218 | - | Gulp, gulp, gulp...[n]Ahh, that's good!
+T219 | - | Munch, munch, munch...[n]Mmm, that's good!
+T220 | - | [D6]:[n]You can't use that here.
+T221 | - | You can't use that now.
+T222 | - | You put the canoe in the water.
+T223 | - | You found[n][CE] (x[DA])!
+T224 | - | You found[n][CE] (x[DA])!
+T225 | - | You found nothing.
+T226 | - | You are using the canoe now.
+T227 | - | The compass needle pointed [D7].
+T228 | - | The needle stopped moving.
+T229 | - | You found[n][D5]!
+T230 | - | You have no tools.
+T231 | - | You can't use tools while swimming.
+T232 | - | You can't put the canoe in the water[n]here.
+T233 | - | You can't get into the canoe while[n]swimming.
+T234 | - | You found[n][CE],[n]but you can't carry any more.
+T235 | - | east
+T236 | - | west
+T237 | - | south
+T238 | - | north
+T239 | - | The music is now in stereo.
+T240 | - | The music is now in mono.
+T241 | - | It's a life jacket. You'll be fine even if[n]you fall in the sea.
+T242 | - | These are rock boots. They keep you[n]from slipping on the rocks.
+T243 | - | These are leather gloves. They protect[n]your hands from fish spines and rocks.
+T244 | - | It's a headlight. You need it for night[n]fishing.
+T245 | - | It's a gaff. Use it to haul up big fish.
+T246 | - | It's a whale's whisker. It's as springy as[n]a coil.
+T247 | - | It's the key to a treasure chest.
+T248 | - | You got the[n][D6].
+T249 | - | It's the[n][D6].
+T250 | - | The current will sweep you away and[n]leave you stranded.
+T251 | - | You can't look in the keep net while[n]swimming.
+T252 | - | You can't look in the cooler while[n]swimming.
+T253 | - | A night's stay will cost you [DA] yen.[n]Is that all right?
+T254 | - | Please make yourself at home.
+T255 | - | Oh, that's a shame.
+T256 | - | Thank you very much for staying with us.
+T257 | - | You've got no money? Well, it can't be[n]helped!
+T258 | - | Is that all right?
+T259 | - | It's morning! Time to wake up, dear[n]guest.
+T260 | - | Welcome! What are you looking for?
+T261 | - | Which one would you like?
+T262 | - | You can't carry any more.
+T263 | - | But you already have that cooler with[n]you!
+T264 | - | That one's smaller than the cooler you[n]have now.
+T265 | - | You already have the[n][D6].
+T266 | - | You can't carry any more of those hooks.
+T267 | - | You can't carry any more chum.
+T268 | - | Will there be anything else?
+T269 | - | You don't have enough money.
+T270 | - | Just the one, then! Take good care of it.
+T271 | - | That will be [DA] yen. Is that all right?
+T272 | - | You already have the same lure.
+T273 | - | You already have the same fly.
+T274 | - | [D1]:[n]You can't carry more than nine.
+T275 | - | [D2]:[n]You already have it.
+T276 | - | [D3]:[n]You already have it.
+T277 | - | Welcome! My rods are the finest around.
+T278 | - | [CE]:[n]You can't carry more than nine.
+T279 | - | [D1]:[n]You already have it.
+T280 | - | You've got no money? Well, it can't be[n]helped!
+T281 | - | What will you give away?
+T282 | - | Thank you.
+T283 | - | Take good care of it, okay?
+T284 | - | Take good care of it, will you?
+T285 | - | Take good care of it, dear.
+T286 | - | Take good care of it, you hear?
+T287 | - | You can't give this away.
+T288 | - | It looks like they can't carry any more.
+T289 | - | It looks like they already have the same[n]thing.
+T290 | - | Give away the[n][D3]?
+T291 | - | Give away the[n][CF]?
+T292 | - | Give away the[n][D2]?
+T293 | - | You have no rod you can give away.
+T294 | - | You have no lures.
+T295 | - | You have no floats, nets or baskets.
+T296 | - | You've caught some, I see! For all the[n]fish in your keep net...
+T297 | - | I'll give you [DA] yen. Will you sell them[n]to me?
+T298 | - | Thank you very much.
+T299 | - | Aw, that's too bad!
+T300 | - | It doesn't look like you've caught any[n]fish!
+T301 | - | Let's all have monkfish hot pot to[n]celebrate.
+T302 | - | Hurry and treat your family to roast[n]bluefin tuna head.
+T303 | - | You've caught some, I see! For all the[n]fish in your cooler...
+T304 | - | No, no, not without a life jacket. It'd be[n]a disaster if you fell overboard.
+T305 | - | The boat fare is [DA] yen. Will you[n]come aboard?
+T306 | - | That's too bad.
+T307 | - | We're leaving port. Don't fall overboard[n]now.
+T308 | - | You've got no money? Well, it can't be[n]helped! Get on, get on! We're leaving[n]port.
+T309 | - | I ran out of money and had to sell my[n]fishing boat.
+T310 | - | This boat can only go as far as the[n]coast. How about some squid fishing?
+T311 | - | Isn't she a fine fishing boat? I finally[n]managed to buy her.
+T312 | - | I had to sell my cruiser.
+T313 | - | With this fishing boat you can go fishing[n]in the open sea. The alfonsino are great[n]fun!
+T314 | - | I finally got the cruiser of my dreams!
+T315 | - | Now you can go trolling and take on the[n]marlin!
+T316 | - | [D9][n]appeared!
+T317 | - | You have no food left.
+T318 | - | What will you do?
+T319 | - | You stomped with all your might!
+T320 | - | You threw a stone with all your might!
+T321 | - | You punched with all your might!
+T322 | - | You thrust the harpoon with all your[n]might!
+T323 | - | You stood your ground with all your[n]might!
+T324 | - | You ran for your life!
+T325 | - | [D9][n]strikes back!
+T326 | - | [D9][n]attacks!
+T327 | - | [D9][n]came crashing in!
+T328 | - | [D9]:[n]You drove it off.
+T329 | - | [D9]:[n]It has calmed down.
+T330 | - | [D9][n]caught you.
+T331 | - | [D9][n]did not follow you.
+T332 | - | [D9][n]finished you off.
+T333 | - | [D9][n]swallowed you up.
+T334 | - | You took [DA] damage.
+T335 | - | You dealt [DA] damage.
+T336 | - | Your full stamina went up by one! It is[n]now [DA].
+T337 | - | You gained [DA] points of strength.
+T338 | - | It dodged you.
+T339 | - | It was carrying some chum.
+T340 | - | It was carrying one hook.
+T341 | - | One of your fish was stolen:[n][D8]
+T342 | - | [CD] is completely worn out.
+T343 | - | You gave it the[n][D5].
+T344 | - | You gave it the[n][D8].
+T345 | - | [D9][n]happily took it in its mouth and went[n]away.[n]You became [DA] points friendlier.
+T346 | - | [D9][n]happily ate it up.[n]You became [DA] points friendlier.
+T347 | - | If you don't eat something, you'll[n]collapse.
+T348 | - | You swam until you dropped from[n]exhaustion.
+T349 | - | You paddled until you dropped from[n]exhaustion.
+T350 | - | [D9][n]happily took it in its mouth and went[n]away.[n]You became the best of friends.
+T351 | - | [D9][n]happily ate it up.[n]You became the best of friends.
+T352 | - | [D9][n]looked at you with adorable eyes.
+T353 | - | [D9][n]ate the[n][D8][n]and suddenly keeled over.
+T354 | - | [D9]:[n]You can't tame it with food.
+T355 | - | You have no fish left.
+T356 | - | [D9]:[n]You dodged its attack.
+T357 | - | This is the[n][D8][n]tournament! We rank the total length of[n]five fish. The entry fee is [DA] yen,[n]and first prize is 2000 yen. Your fish[n]go back to the sea after we measure[n]them. Do your best and bring us five at[n]once!
+T358 | - | You've got a catch, I see. Measure it for[n]the [DA] yen entry fee?
+T359 | - | [DA] fish, [D4] cm in all.
+T360 | - | You are now in place [DA].[n]Congratulations!
+T361 | - | Your last record was better, so we won't[n]enter this one. Please try again!
+T362 | - | You've got no money? Well, it can't be[n]helped!
+T363 | - | Oh, that's a shame.
+T364 | - | Congratulations! You are awarded a prize[n]of 2000 yen.
+T365 | - | You are now at the top of the rankings!
+T366 | - | You are now at the top of the rankings!
+T367 | - | You are now at the top of the rankings!
+T368 | - | You are now at the top of the rankings!
+T369 | - | You are now at the top of the rankings!
+T370 | - | You are now at the top of the rankings!
+T371 | - | You are now at the top of the rankings!
+T372 | - | You are now at the top of the rankings!
+T373 | - | Grouper Records
+T374 | - | In this contest we count how many[n][D8][n]you can catch. The entry fee is [DA][n]yen, and first prize is 2000 yen. We[n]keep the fish we count. Do your best and[n]bring us your catch!
+T375 | - | You've got a catch, I see. Count your[n]whiting for the [DA] yen entry fee?
+T376 | - | That makes [D4] fish.
+T377 | - | In this contest we compare the size of[n]marlin. The entry fee is [DA] yen, and[n]first prize is 3000 yen. We keep the[n]fish we measure. Do your best and bring[n]us your catch!
+T378 | - | You've got a catch, I see. Measure your[n]marlin for the [DA] yen entry fee?
+T379 | - | Its full length is [D4] cm.
+T380 | - | Added to your earlier catches, that[n]makes [D4] fish in all.
+T381 | - | Congratulations! You are awarded a prize[n]of 3000 yen.
+T382 | - | There is nothing inside.
+T383 | - | You opened the treasure chest.[n]Inside was the[n][D2].
+T384 | - | You opened the treasure chest.[n]Inside was the[n][D5].
+T385 | - | You opened the treasure chest.[n]Inside was the[n][D3].
+T386 | - | Your progress has been recorded.
+T387 | - | What will you offer to the Jizo statue?
+T388 | - | You offered the[n][D5].
+T389 | - | The treasure chest is locked.
+T390 | - | Bait is now[n][CE].
+T391 | - | [CE]:[n]It is already on the hook.
+T392 | - | You have no hook, so you can't put on[n]any bait.
+T393 | - | Hook is now[n][CF].
+T394 | - | You have no bait.
+T395 | - | You have no lures.
+T396 | - | This bait is too big for your hook.
+T397 | - | This bait is too small for your hook.
+T398 | - | You will use the[n][D8][n]you caught as live bait.
+T399 | - | You have no flies.
+T400 | - | You put on the[n][D1].
+T401 | - | You put on the[n][D2].
+T402 | - | You switched to the[n][D3].
+T403 | - | Choose a hook.
+T404 | - | Choose a float.
+T405 | - | Choose a rod.
+T406 | - | Choose a sinker.
+T407 | - | Choose a lure.
+T408 | - | Choose a fly.
+T409 | - | You have no hooks left.
+T410 | - | You have no floats.
+T411 | - | You have no rods.
+T412 | - | You have no sinkers.
+T413 | - | You have no baskets.
+T414 | - | You have no bishi cages.
+T415 | - | You decided to go float fishing.
+T416 | - | You decided to fish with live bait.
+T417 | - | You decided to go lure fishing.
+T418 | - | You decided to go night fishing.
+T419 | - | You decided to fish by casting out.
+T420 | - | You scattered the chum.
+T421 | - | You just scattered some. There's no[n]need for more yet.
+T422 | - | Scatter the chum at the water's edge.
+T423 | - | You can't choose while swimming.
+T424 | - | You can't use that with this kind of[n]fishing.
+T425 | - | You decided to fish by feel, without a[n]float.
+T426 | - | You decided to go free-line fishing.
+T427 | - | You decided to fish along the wall.
+T428 | - | You decided to fish with a sabiki rig.
+T429 | - | You decided to go basket fishing.
+T430 | - | You decided to go surf casting.
+T431 | - | You decided to fish with a bishi cage.
+T432 | - | You decided to go squid fishing.
+T433 | - | You decided to go octopus fishing.
+T434 | - | You decided to go crab fishing.
+T435 | - | You decided to go trolling.
+T436 | - | [D2]:[n]You can't put it on.
+T437 | - | [D2]:[n]It's already on.
+T438 | - | [D1]:[n]It's already on.
+T439 | - | [D1]:[n]You can't put it on.
+T440 | - | You landed a[n][D8]![n]It is [DA] cm long.
+T441 | - | It took your hook![n][D8][n]got away.[n]You took [DA] damage.
+T442 | - | [CD] is completely worn out.
+T443 | - | [D8][n]got away.[n]It took your bait.
+T444 | - | You landed a young[n][D8]![n]It is [DA] cm long.
+T445 | - | [D8][n]swam away in good spirits.
+T446 | - | You landed a[n][D8]![n]It is [DA] cm long.[n]That's your best[n][D8][n]ever!
+T447 | - | Your keep net is now full.
+T448 | - | Your cooler is now full.
+T449 | - | It took your lure![n][D8][n]got away.[n]You took [DA] damage.
+T450 | - | It took your fly![n][D8][n]got away.[n]You took [DA] damage.
+T451 | - | It took your rig![n][D8][n]got away.[n]You took [DA] damage.
+T452 | - | [D8][n]got away.
+T453 | - | You landed a[n][D8]![n]You gained [DA] experience.
+T454 | - | You landed a[n][D8]![n]You gained [DA] experience.[n]Your full stamina went up by one! It is[n]now [D4].
+T455 | - | Your live bait died.
+T456 | - | Your live bait got away.[n]You took [DA] damage.
+T457 | - | Your rig broke.
+T458 | - | Your lure broke.
+T459 | - | Your fly broke.
+T460 | - | Your hook is ruined.
+T461 | - | You hurt your hand.[n]You took [DA] damage.
+T462 | - | [CE]
+T463 | - | [CF]
+T464 | - | [D1]
+T465 | - | [D2]
+T466 | - | [D3]
+T467 | - | [D5]
+T468 | - | [D8]
+T469 | - | Morning. The sun peeks over the horizon[n]and spreads a carpet of golden light[n]across the sea.[n]The tide has washed the footprints from[n]the sand overnight. Waves hurl[n]themselves ashore and shatter, trying to[n]swallow everything up.[n]Meanwhile, beneath the waves, countless[n]kinds of fish swim merrily about.
+T470 | - | One day, [CD]'s friend Hiroki[n]came to the house...
+T471 | - | Heeey, [CD]!
+T472 | - | Yo, Hiroki! Did you come to take me[n]fishing?
+T473 | - | I'm off to catch the Lord of the Sea!
+T474 | - | The Lord of the Sea?
+T475 | - | The Lord of the Sea is a blue marlin,[n]four meters long! Nobody's ever been[n]able to land it.[n]But I'm gonna catch it, no matter what![n]See ya!
+T476 | - | ........
+T477 | - | .....Hm, hm, hmmm.
+T478 | - | All right! I'm gonna be the one who[n]catches the Lord of the Sea!
+T479 | - | After hearing that, [CD][n]decided to set out and catch the Lord of[n]the Sea, too.
+T480 | - | You're such a sore loser. You just can't[n]stand the thought of little Hiroki beating[n]you, can you?
+T481 | - | Honestly, boys are always like this... And[n]just how do you plan to land a[n]four-meter blue marlin?
+T482 | - | If you want a blue marlin, go trolling in[n]the open sea. Don't you dare lose to[n]Hiroki!
+T483 | - | One day, [CD] was reading a[n]book called "The Gentle Lord of the Sea."
+T484 | - | ...To help a friend whose tail fin had been[n]bitten off by a shark, the ocean sunfish[n]gave away its own tail fin.
+T485 | - | Ever since, the ocean sunfish has been[n]called the gentle Lord of the Sea. Legend[n]says that if you meet one, your wish will[n]come true.
+T486 | - | After reading the story, [CD][n]decided to set out and meet the ocean[n]sunfish, the Lord of the Sea.
+T487 | - | Ocean sunfish are super rare, you know.[n]No way you'll ever meet one!
+T488 | - | My wish is for [CD] to come[n]home safe and sound. Take care out[n]there, dear.
+T489 | - | Your father's wish is for his allowance to[n]go up to 1000 yen. Put in a word with[n]your mother for me, will you?
+T490 | - | One day, a wise old woman suddenly came[n]to call...
+T491 | - | I'm a hundred years old, and still so[n]lively and wise because I eat a dish[n]that's good for the brain.[n][CD], dear, won't you make it[n]for me?
+T492 | - | If it's cooking, leave it to me! What kind[n]of dish makes you smarter?
+T493 | - | You take a huge bluefin tuna, the one[n]they call the Lord of the Sea, and roast[n]its head. It's called kabuto-yaki.
+T494 | - | ........
+T495 | - | .....I'll make it.
+T496 | - | After hearing that, [CD][n]decided to roast the head of the huge[n]bluefin tuna known as the Lord of the[n]Sea.
+T497 | - | I wanna try eating a tuna's eyeball! The[n]old lady said it makes you smart.
+T498 | - | If Mom goes away, who's going to do the[n]cooking, the cleaning and the laundry?[n]Not me!
+T499 | - | Bring home a real whopper of a bluefin![n]I'd love a drink with some fatty tuna[n]sashimi.
+T500 | - | One day, a piece of direct mail arrived.
+T501 | - | Hello! You've got mail.
+T502 | - | Thank you for your trouble.
+T503 | - | Southern Far Isle, the Open Sea
+T504 | - | Giant Grouper
+T505 | - | "In Search of the Lord of the Sea"[n]Dear Sir, every angler dreams of the big[n]one. I, the Lord of the Sea, will make[n]your dream come true. I await your[n]challenge.[n]Sincerely yours
+T506 | - | ........[n]........I'll catch you!
+T507 | - | After reading the letter, [CD][n]decided to set out and catch the Lord of[n]the Sea.
+T508 | - | They say there's a giant grouper as big[n]as a grown-up! It'll be a piece of cake[n]for you, Dad!
+T509 | - | I know about those. A giant grouper is[n]also called a longtooth grouper, right?
+T510 | - | You fall for letters like that every time.[n]You haven't even been fishing lately,[n]have you?
+T511 | - | I'm home!
+T512 | - | Welcome back!
+T513 | - | [CD] told everyone about[n]landing the blue marlin, the Lord of the[n]Sea.
+T514 | - | Blue marlin are amazing fighters. They're[n]strong, and they're huge, and...
+T515 | - | Everyone cheered with joy at the story.
+T516 | - | Hooray!
+T517 | - | Well done! That's my boy!
+T518 | - | Stop playing around and do your[n]homework. You still haven't finished your[n]Fishing Notes, have you?
+T519 | - | Did you really catch it? I'll believe you[n]when your Fishing Notes are complete.
+T520 | - | I'm home!
+T521 | - | Welcome back!
+T522 | - | [CD] told everyone about[n]meeting the legendary Lord of the Sea.
+T523 | - | The ocean sunfish, the Lord of the Sea,[n]was flat and huge. A gentle fish with no[n]tail fin. I made lots and lots of wishes!
+T524 | - | Everyone cheered with joy at the story.
+T525 | - | Hooray!
+T526 | - | My allowance hasn't gone up to 1000[n]yen! Stop playing around and finish your[n]Fishing Notes.
+T527 | - | I should have had you wish for your[n]father to work harder. What did you wish[n]for, [CD]?
+T528 | - | Your wish was about Hiroki, wasn't it,[n]Sis? I know all about it!
+T529 | - | I'm home!
+T530 | - | Welcome back!
+T531 | - | [CD] cooked the bluefin tuna,[n]the Lord of the Sea, right away, and the[n]whole family dug in.
+T532 | - | Munch, munch![n]Chomp, chomp![n]Crunch, crunch![n].....
+T533 | - | It was so delicious that everyone[n]cheered with joy.
+T534 | - | Hooray!
+T535 | - | Well done. Nobody cooks like you do.
+T536 | - | I can't match your cooking, Mom. I'll help[n]out, so teach me how to make it!
+T537 | - | That was yummy, Mom! Make it again for[n]my birthday, okay? I hope you finish[n]your Fishing Notes soon.
+T538 | - | I'm home!
+T539 | - | Welcome back!
+T540 | - | [CD] told everyone about[n]landing the Lord of the Sea.
+T541 | - | The giant grouper, the Lord of the Sea,[n]was huge, and heavy, and ferocious,[n]and...
+T542 | - | Everyone cheered with joy at the story.
+T543 | - | Hooray!
+T544 | - | I see you in a new light. You're[n]wonderful, dear! I'm sure you can[n]complete your Fishing Notes, too. Good[n]luck!
+T545 | - | Dad! You need to do your job, too! And[n]Mom, you're way too soft on him.
+T546 | - | Dad, you're awesome!
+T547 | - | And they all lived happily ever after.
+T548 | - | Monkfish live way, way down deep in the[n]sea.
+T549 | - | Monkfish are really ugly, you know. But[n]they're really delicious, too!
+T550 | - | Monkfish are meat eaters, so use live[n]bait to catch one.
+T551 | - | Eat monkfish and you'll grow up big and[n]strong, and never get sick.
+T552 | - | They're having a baby at Hiroki's house![n]I'm gonna catch a monkfish to celebrate!
+T553 | - | I'm going to catch a monkfish to[n]celebrate the baby at Hiroki's house.
+T554 | - | I'm off to catch a monkfish to celebrate[n]the baby at Hiroki's place!
+T555 | - | I'm going to catch a monkfish to[n]celebrate the baby at Hiroki's house.
+T556 | - | What do I do, what do I do? I sure hope[n]it's a little sister.
+T557 | - | It'll be all right, it'll be all right. The baby[n]will be born safely, won't it?
+T558 | - | Hff, hff...[n]......[n]Hff![n]I think it's coming!
+T559 | - | There, there, you're doing fine. The baby[n]will be born safely. Nothing to worry[n]about.
+T560 | - | Yes, I can see the head! Just a little[n]more. You can do it!
+T561 | - | Nnngh.....[n]........[n]Pop!
+T562 | - | .....[n]Wah.....[n]Waaah! Waaah!
+T563 | - | You did so well. It's a lovely little girl.[n]Congratulations!
+T564 | - | Hooray![n]Hooray![n]Hooray![n]Everyone cheered with joy.
+T565 | - | I'm gonna cook something to celebrate!
+T566 | - | I'll cook something to celebrate, and it'll[n]be every bit as good as Mom's!
+T567 | - | Monkfish hot pot, to celebrate! I'm a[n]pretty good cook, believe it or not.[n]This'll be tasty!
+T568 | - | Monkfish hot pot, to celebrate! It's my[n]specialty, so it'll be delicious.
+T569 | - | The family cooked the monkfish in a hot[n]pot and shared it together.[n] [n]The End
+T570 | - | I'm not gonna be outdone! I'll do my best,[n]too!
+T571 | - | Monkfish really is delicious, isn't it?
+T572 | - | I'm going out to catch the Lord of the[n]Sea, too!
+T573 | - | Fishing, fishing, all the time. What am I to[n]do with you?
+T574 | - | I've got a little sister! That makes me a[n]big brother!
+T575 | - | She's here, she's here! And she takes[n]after her mother. Thank goodness for[n]that!
+T576 | - | Look, look! Isn't she a lovely little girl?
+T577 | - | There, there, everything is fine. The[n]baby was born safely.
+T578 | - | Wah! Wah![n]Waaaaah!
+T579 | - | Dear Jizo, my mom is going to have a[n]baby soon. Please pray with me for a[n]cute little sister. I'm counting on you![n]Yours truly
+T580 | - | Namino Port, Unno Town
+T581 | - | Hiroki
+T582 | - | You did it! At long last, you landed the[n]blue marlin, the Lord of the Sea![n]It is [DA] cm long.[n]Now hurry home and tell everyone how[n]you landed the blue marlin!
+T583 | - | You did it! At long last, you met the[n]ocean sunfish, the Lord of the Sea![n]Now, make your wish![n]........[n]......[n]I hope your wish comes true.[n]Now hurry home and tell everyone how[n]you met the ocean sunfish!
+T584 | - | You did it! At long last, you landed the[n]huge bluefin tuna, the Lord of the Sea![n]It is [DA] cm long.[n]Now hurry home and treat your family to[n]its roast head!
+T585 | - | You did it! At long last, you landed the[n]huge giant grouper, the Lord of the Sea![n]It is [DA] cm long.[n]Now you have something to brag about to[n]your family!
+T586 | - | You did it! At long last, you landed the[n][D8]![n]It is [DA] cm long.[n]Will you make it in time for the birth?[n]Hurry back to the village!
+T587 | - | If you catch a teeny little fish, let it go,[n]okay?
+T588 | - | Don't make a mess![n]Heave, ho!
+T589 | - | I'm mending the holes in the net so we[n]can catch lots of fish.
+T590 | - | Old Man Canoe, that's what they call me![n]Say, I'd love to make a print of a black[n]sea bream. Won't you catch one and bring[n]it to me?
+T591 | - | Oho, you've done it! You caught a fish[n]that even I never could![n]Here, take this canoe. I built it with[n]loving care.
+T592 | - | How do you like the canoe? Don't let the[n]fast currents carry you off!
+T593 | - | Meow! Gimme a fish!
+T594 | - | Meow! Come and look at my fish!
+T595 | - | Thank you! Meow, meow!
+T596 | - | That's a shame, meow.
+T597 | - | Even if your float bobs up and down, a[n]fish will never eat the wrong bait.[n]Did you know black sea bream eat[n]watermelon? Such strange fish!
+T598 | - | Use a magnifying glass to look around the[n]beach and the rocks, and you'll find all[n]the bait you want.
+T599 | - | With a compass you can find the secret[n]direction! On the screen, north is up and[n]south is down. Um, and east is right and[n]west is left.[n]Go the way it points, and I'm sure[n]something good will happen!
+T600 | - | The flounder are biting here. Don't tell[n]anyone!
+T601 | - | I love sabiki fishing. There are so many[n]fish swimming around!
+T602 | - | Look, look, a rockfish! Even an old lady[n]like me can catch them!
+T603 | - | I'm helping out with the tournament.[n]Aren't I a good girl?
+T604 | - | Leave an offering for Jizo, dear. I'm[n]sure something good will come of it.
+T605 | - | Ho! So you want to catch the Lord of the[n]Sea? Bring me a humpback whale's[n]whisker, and I'll give you my treasure.
+T606 | - | Why, that's a humpback whale's whisker![n]Here, take this treasure map.
+T607 | - | Long ago, I was a wicked pirate. Don't[n]tell the villagers!
+T608 | - | So you finally got the grouper rod! Take[n]good care of it.
+T609 | - | The Pirate's Secret Map[n]There is a secret entrance at the place[n]on this map. Chant the spell at the[n]entrance:[n]Abracadabra,[n]Open Sesame!
+T610 | - | I'm putting clams in today's miso soup.
+T611 | - | Aaah, this feels great!
+T612 | - | I made a sand castle! Isn't it cool?
+T613 | - | Goo, goo! My big brother and sister won't[n]play with me. It's so boring! Goo, goo.
+T614 | - | Woof, woof! I found a sea turtle on the[n]beach ahead. It can't move! Please help[n]it! Woof, woof!
+T615 | - | Woof, woof! I'm making a sand castle,[n]too!
+T616 | - | My casting form is perfect, isn't it? This[n]is what surf casting is all about!
+T617 | - | Even I can catch whiting! Look, look,[n]they're biting like crazy!
+T618 | - | I like fishing better than going to school,[n]so here I am, fishing again today. I[n]looove fishing!
+T619 | - | Sea turtles come back to the beach[n]where they were born to lay their eggs.
+T620 | - | Sit tight and wait for a bite. Now that's[n]the royal road of fishing!
+T621 | - | If you want to land a sea bass, lure[n]fishing is great fun.
+T622 | - | We're having goby tempura for dinner[n]tonight.
+T623 | - | I run the tournaments for the fishing[n]co-op.
+T624 | - | Unnh... Plop![n]I always lay my eggs here.[n]Unnh... Plop![n]That's all of them. Ow, ow...[n]I'm so tired I can't move. Won't you push[n]me down to the water's edge?
+T625 | - | Ow, ow... I'm so tired from laying my eggs[n]that I can't move. Won't you push me[n]down to the water's edge?
+T626 | - | Aaah, the sea feels wonderful! I'll be fine[n]once I'm in the water. Thank you for[n]pushing me!
+T627 | - | May the sea be calm again this year, may[n]we have big catches, a happy family,[n]safe travels, easy births, easy births...[n]Mumble, mumble...
+T628 | - | Yay, yay! Pretty flowers!
+T629 | - | Whew, I'm beat! Pulling weeds is hard on[n]the back.
+T630 | - | These big rocks make it hard to walk.[n]Don't slip and fall!
+T631 | - | I'm a black sea bream, and I let myself[n]get caught! How humiliating!
+T632 | - | The fish will get away with a rod like[n]yours. The tackle shop up ahead sells[n]good ones.
+T633 | - | Don't lose your footing and get swept[n]away by the current.
+T634 | - | Puffers are poisonous! You mustn't eat[n]them!
+T635 | - | Dang it! A black sea bream got away from[n]me, a good 50 cm long!
+T636 | - | You're on a journey to catch the Lord of[n]the Sea? That's so cool! Good luck!
+T637 | - | Isn't it annoying when they only take the[n]bait?
+T638 | - | Won't you teach me sea fishing? I'm[n]pretty good at river fishing, you know.
+T639 | - | The rocky shore is dangerous. No entry[n]without rock boots! Go on home, now.[n]Boo, boo!
+T640 | - | I want some rock boots, too. Boo, boo!
+T641 | - | Let's get this stone lantern nice and[n]clean.
+T642 | - | Ships use this light as a guide, so they[n]can sail safely even at night.
+T643 | - | Abalone, turban shells, spiny lobsters...[n]The sea is full of good things to eat, but[n]you mustn't just help yourself!
+T644 | - | Gathering rock seaweed is hard work, but[n]it sure works up a good sweat. Wanna[n]give it a try?
+T645 | - | Heave, ho! They say there's pirate[n]treasure buried around here. Don't you[n]dare tell anyone!
+T646 | - | I feed the seals every day.
+T647 | - | I've got a feeling I'll land a big one[n]today! Those kingfish pull like crazy!
+T648 | - | Ohhh, the sea, the sea! The sea sure is[n]big!
+T649 | - | If it's grunts you're after, they're all[n]over the place.
+T650 | - | You're looking at the master Blackmouth[n]angler!
+T651 | - | So you're on a journey to catch the Lord[n]of the Sea, too? Mm, good luck to you!
+T652 | - | I swim with the seals, and I go fishing. I[n]love playing on this island!
+T653 | - | Parrotfish have such pretty colors. I[n]love pretty fish!
+T654 | - | The tournament is on, everybody!
+T655 | - | What a strange rock. Let's try pushing it.[n]Heave, ho! It won't budge.
+T656 | - | This is the secret entrance on the[n]pirate's map. Let's chant the spell.[n]Abracadabra,[n]Open Sesame![n].......[n]Nothing happened.
+T657 | - | Rumble, rumble, rumble![n]The secret entrance opened. So it was[n]true!
+T658 | - | It's dangerous without rock boots. You[n]can't land on the island.
+T659 | - | The open sea is too dangerous for this[n]boat. Let's go back.
+T660 | - | The boat was swept away by the strong[n]current and lost at sea.
+T661 | - | It's too dangerous to go near the West[n]Far Isle by boat.
+T662 | - | The marlin tournament is on. If you catch[n]a big one, bring it in to be measured!
+T663 | - | It's no use. I'm not strong enough. The[n]fish around this far isle are all so big,[n]it's too much for me.
+T664 | - | Look, a sea turtle is swimming by!
+T665 | - | I love sea urchins! They're delicious. But[n]it hurts if you step on one, so watch[n]out.
+T666 | - | Please, Jizo. We can't live without water.[n]Please drive the octopus away from the[n]West Far Isle. I beg of you!
+T667 | - | Thank you for getting rid of the octopus![n]And thank you, too, Jizo!
+T668 | - | What a pull! Something unbelievably big[n]took my live bait! Heave, ho! I sure hope[n]it's not a shark or a ray!
+T669 | - | Dang it![n].......[n]Next time I'm gonna land that monster[n]grouper!
+T670 | - | I have a feeling there's a big one lurking[n]around here...
+T671 | - | Hardly anyone could reach this far isle in[n]the old days, so it was a paradise for[n]fish. But the boats are so good now that[n]too many people come.
+T672 | - | I take my time and probe the depths. I'll[n]get a big one!
+T673 | - | When a striped knifejaw grows big, it[n]turns into a Blackmouth. Did you know[n]that?
+T674 | - | When a spotted knifejaw grows big, it[n]turns into a Whitemouth. Did you know[n]that?
+T675 | - | Ever caught a giant grouper? Bring me[n]one, and I'll call you a master!
+T676 | - | Hey there, grouper master!
+T677 | - | The waves are high around this West Far[n]Isle, so be careful.
+T678 | - | This area is like my own backyard. The[n]West Far Isle up ahead is a perfect[n]fishing spot.
+T679 | - | Thank you so much for your help when I[n]was laying my eggs.
+T680 | - | I'll take you to the West Far Isle up[n]ahead. Climb on my back!
+T681 | - | Let's go back to the East Far Isle. Climb[n]on my back!
+T682 | - | Hold on tight!
+T683 | - | Well then, see you again soon!
+T684 | - | If you want the water, try and get past[n]my attacks! Come in front of me, and I'll[n]squirt you with ink.[n]Bring me an octopus pot, and I'll climb[n]inside. You can push just one pot at a[n]time. Go ahead and try!
+T685 | - | Ptooey![n]Too bad!
+T686 | - | Thank you! Now I can live safely inside[n]my octopus pot. Take all the water you[n]like.
+T708 | - | At last, you found the Lord of the Sea!
+T709 | - | At last, you found the monkfish!
+T710 | - | It sure works up a good sweat. Wanna[n]give it a try?

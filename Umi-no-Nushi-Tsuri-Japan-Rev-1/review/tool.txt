@@ -1,0 +1,28 @@
+I_TOOL_00 | - | Canoe
+I_TOOL_01 | - | Magnifying Glass
+I_TOOL_02 | - | Fishing Notes
+I_TOOL_03 | - | Postcard
+I_TOOL_04 | - | Chum, Full
+I_TOOL_05 | - | Chum, Half
+I_TOOL_06 | - | Chum, A Little
+I_TOOL_07 | - | Keep Net (holds 10)
+I_TOOL_08 | - | Cooler (holds 20)
+I_TOOL_09 | - | Large Cooler (holds 40)
+I_TOOL_10 | - | Compass
+I_TOOL_11 | - | Stereo
+I_TOOL_12 | - | Mono
+I_TOOL_13 | - | Key
+I_TOOL_14 | - | Life Jacket
+I_TOOL_15 | - | Rock Boots
+I_TOOL_16 | - | Deck Boots
+I_TOOL_17 | - | Leather Gloves
+I_TOOL_18 | - | Sunglasses
+I_TOOL_19 | - | Headlight
+I_TOOL_20 | - | Landing Net
+I_TOOL_21 | - | Gaff
+I_TOOL_22 | - | Fishing News
+I_TOOL_23 | - | Pirate's Map
+I_TOOL_24 | - | Whale's Whisker
+I_TOOL_25 | - | Event 3
+I_TOOL_26 | - | Event 4
+I_TOOL_27 | - | Event 5

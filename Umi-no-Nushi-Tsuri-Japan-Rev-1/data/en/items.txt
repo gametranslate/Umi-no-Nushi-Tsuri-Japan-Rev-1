@@ -1,0 +1,248 @@
+BAIT_00|Ragworm Piece
+BAIT_01|Ragworm
+BAIT_02|Ragworm Bunch
+BAIT_03|Lugworm Piece
+BAIT_04|Lugworm
+BAIT_05|Lugworm Bunch
+BAIT_06|Rockworm Piece
+BAIT_07|Rockworm
+BAIT_08|Rockworm Bunch
+BAIT_09|Sandworm Piece
+BAIT_10|Sandworm
+BAIT_11|Sandworm Bunch
+BAIT_12|Tubeworm Piece
+BAIT_13|Tubeworm
+BAIT_14|Tubeworm Bunch
+BAIT_15|Fanworm Piece
+BAIT_16|Fanworm
+BAIT_17|Fanworm Bunch
+BAIT_18|Mussel
+BAIT_19|Shelled Mussel
+BAIT_20|Turban Shell
+BAIT_21|Clam
+BAIT_22|Black Abalone
+BAIT_23|Tokobushi Abalone
+BAIT_24|Dough Bait
+BAIT_25|Fake Worm Piece
+BAIT_26|Fake Worm
+BAIT_27|Fake Worm Bunch
+BAIT_28|Shrimp
+BAIT_29|Crayfish
+BAIT_30|Krill
+BAIT_31|Krill x2
+BAIT_32|Red Shrimp
+BAIT_33|Red Shrimp Bunch
+BAIT_34|Prawn
+BAIT_35|Tail-hooked Prawn
+BAIT_36|Spiny Lobster
+BAIT_37|Pea Crab
+BAIT_38|Tank Crab
+BAIT_39|Crab Claw
+BAIT_40|Shore Crab
+BAIT_41|Mantis Shrimp
+BAIT_42|Wharf Roach
+BAIT_43|Green Seaweed
+BAIT_44|Haba Seaweed
+BAIT_45|Gulfweed
+BAIT_46|Sardine
+BAIT_47|Sardine Strip
+BAIT_48|Horse Mackerel
+BAIT_49|H. Mackerel Strip
+BAIT_50|Mackerel Scad
+BAIT_51|Scad Strip
+BAIT_52|Butterfish
+BAIT_53|Butterfish Strip
+BAIT_54|Squid
+BAIT_55|Squid Strip
+BAIT_56|Mackerel
+BAIT_57|Mackerel Strip
+BAIT_58|Silkworm Pupa
+BAIT_59|Sea Urchin
+BAIT_60|Hermit Crab
+BAIT_61|Watermelon
+HOOK_00|Black Bream Hook
+HOOK_01|Rockfish Hook
+HOOK_02|Blackfish Hook
+HOOK_03|Knifejaw Hook
+HOOK_04|Iseama Hook
+HOOK_05|Sode Hook
+HOOK_06|Flounder Hook
+HOOK_07|Goby Hook
+HOOK_08|Whiting Hook
+HOOK_09|Streamline Hook
+HOOK_10|Sea Bass Hook
+HOOK_11|Kaizu Hook
+HOOK_12|Gnomefish Hook
+HOOK_13|Round Seigo Hook
+HOOK_14|Deep-sea Dropper
+HOOK_15|Red Bream Hook
+HOOK_16|Halfbeak Hook
+HOOK_17|Surfperch Hook
+HOOK_18|Scad Hook
+HOOK_19|Large Gnomefish Hook
+HOOK_20|Grouper Hook
+HOOK_21|Brakuri Rig
+HOOK_22|Octopus Hook with Crab
+HOOK_23|Double Hook
+HOOK_24|Pine-needle Rig
+HOOK_25|Dropper Rig
+HOOK_26|Squid Rig (Horn)
+HOOK_27|Squid Rig (Sutte)
+HOOK_28|Dropper Rig
+HOOK_29|Sabiki Rig
+HOOK_30|Quad Hook
+LURE_00|Floating Minnow
+LURE_01|Sinking Minnow
+LURE_02|Floating Minnow
+LURE_03|Floating Minnow
+LURE_04|Sinking Minnow
+LURE_05|Sinking Minnow
+LURE_06|Floating Minnow
+LURE_07|Sinking Minnow
+LURE_08|Floating Minnow
+LURE_09|Floating Minnow
+LURE_10|Floating Minnow
+LURE_11|Jig
+LURE_12|Jig
+LURE_13|Worm Lure
+LURE_14|Squid Jig
+LURE_15|Kagura Fly (Inada)
+LURE_16|Kagura Fly (Skipjack)
+LURE_17|Kagura Fly (Tuna)
+LURE_18|Kagura Fly (Mahi-Mahi)
+LURE_19|Kagura Fly (Mackerel)
+LURE_20|Kagura Fly (Marlin)
+LURE_21|Kagura Fly (Blue Marlin)
+LURE_22|Horn Hook
+LURE_23|Squid Lure
+LURE_24|Flying Fish Lure
+ROD_00|Light Rod 5 m
+ROD_01|Shore Rod No. 1 5.3 m
+ROD_02|Shore Rod No. 3 5.3 m
+ROD_03|Shore Rod No. 5 5.3 m
+ROD_04|Knifejaw Rod 5.2 m
+ROD_05|Grouper Rod 5 m
+ROD_06|Drop Rod 3 m
+ROD_07|Wall Rod 5 m
+ROD_08|Boat Tip-Action 2.5 m
+ROD_09|Boat Light Rod 2.5 m
+ROD_10|Boat Medium Reel 2.5 m
+ROD_11|Boat Power Reel 2.5 m
+ROD_12|Boat Big-Game 2.7 m
+ROD_13|Boat Deep-Sea 2.3 m
+ROD_14|Boat Live-Bait 2.4 m
+ROD_15|Boat Chum Rod 3.6 m
+ROD_16|Boat Squid Rod 2.4 m
+ROD_17|Casting Rod 4 m
+ROD_18|Lure Rod 8 ft
+ROD_19|Lure Rod 10 ft
+ROD_20|Lure Rod 14 ft
+ROD_21|Light Rod 30 lb
+ROD_22|Medium Rod 50 lb
+ROD_23|Heavy Rod 80 lb
+ROD_24|Super-Heavy Rod 130 lb
+FOOD_00|Juice
+FOOD_01|Mandarin
+FOOD_02|Milk
+FOOD_03|Bread
+FOOD_04|Rice Ball
+FOOD_05|Pickled Plum Lunch
+FOOD_06|Salmon Lunch
+FOOD_07|Mushroom
+FOOD_08|Tokobushi Abalone
+FOOD_09|Turban Shell
+FOOD_10|Canteen
+FOOD_11|Empty Canteen
+TOOL_00|Canoe
+TOOL_01|Magnifying Glass
+TOOL_02|Fishing Notes
+TOOL_03|Postcard
+TOOL_04|Chum, Full
+TOOL_05|Chum, Half
+TOOL_06|Chum, A Little
+TOOL_07|Keep Net (holds 10)
+TOOL_08|Cooler (holds 20)
+TOOL_09|Large Cooler (holds 40)
+TOOL_10|Compass
+TOOL_11|Stereo
+TOOL_12|Mono
+TOOL_13|Key
+TOOL_14|Life Jacket
+TOOL_15|Rock Boots
+TOOL_16|Deck Boots
+TOOL_17|Leather Gloves
+TOOL_18|Sunglasses
+TOOL_19|Headlight
+TOOL_20|Landing Net
+TOOL_21|Gaff
+TOOL_22|Fishing News
+TOOL_23|Pirate's Map
+TOOL_24|Whale's Whisker
+TOOL_25|Event 3
+TOOL_26|Event 4
+TOOL_27|Event 5
+RIG_00|Ball Float
+RIG_01|Stick Float
+RIG_02|Chili Pepper Float
+RIG_03|Standing Float
+RIG_04|Ringed Standing Float
+RIG_05|Parrotfish Float
+RIG_06|Cone Float
+RIG_07|Foam Cone Float
+RIG_08|Underwater Cone Float
+RIG_09|Electric Float
+RIG_10|Glow Stick Foam Float
+RIG_11|Casting Float
+RIG_12|Shimori Float
+RIG_13|Split Shot
+RIG_14|Small Teardrop Sinker
+RIG_15|Spike Tenbin Sinker
+RIG_16|Jet Tenbin Sinker
+RIG_17|Odawara Sinker
+RIG_18|Date Sinker
+RIG_19|Large Teardrop Sinker
+RIG_20|Tenbin Sinker
+RIG_21|Dropper + Tenbin Rig
+RIG_22|Chum Net Basket
+RIG_23|Flip Basket
+RIG_24|Wire Basket
+RIG_25|Plastic Basket
+RIG_26|Wire Bishi
+RIG_27|Plastic Bishi
+RIG_28|Stainless Can
+RIG_29|Glow Stick
+FOE_00|Wharf Roach
+FOE_01|Shore Crab
+FOE_02|Crow
+FOE_03|Seagull
+FOE_04|Calico Cat
+FOE_05|Starfish
+FOE_06|Sea Cucumber
+FOE_07|Tern
+FOE_08|Sandpiper
+FOE_09|Sea Turtle
+FOE_10|Hermit Crab
+FOE_11|Sea Slug
+FOE_12|Kite
+FOE_13|Cormorant
+FOE_14|Otter
+FOE_15|Black-tailed Gull
+FOE_16|White-tailed Eagle
+FOE_17|Dolphin
+FOE_18|Hammerhead Shark
+FOE_19|Humpback Whale
+FOE_20|Sea Anemone
+FOE_21|Eight-armed Starfish
+FOE_22|Rock Crab
+FOE_23|Murrelet
+FOE_24|Seal
+FOE_25|Jellyfish
+FOE_26|Albatross
+FOE_27|Fur Seal
+FOE_28|Great White Shark
+FOE_29|Sperm Whale
+FOE_30|Sea Urchin
+FOE_31|Booby
+FOE_32|Shearwater
+FOE_33|Sea Snake
+FOE_34|Giant Wave

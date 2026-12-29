@@ -1,0 +1,34 @@
+{
+ "next_batch_no": 3,
+ "merged": [
+  "B0001",
+  "B0002"
+ ],
+ "web": {
+  "done": 10,
+  "note": "v1.0 package built: four full-text audits and a 4-step audit done, 35 text fixes applied, guide and video data ready. Waiting for Human QA.",
+  "lines": 1244,
+  "total": 1244,
+  "updated": "2026-12-23T13:59:59",
+  "pushed": "a523c904f191f76a1e464cb5b1bc1af743ca2917",
+  "pushed_at": "2026-12-23T13:59:59",
+  "merged_at_push": 2,
+  "bugs_fixed": 10
+ },
+ "last_batch": "B0002",
+ "total": 1244,
+ "done": 1244,
+ "keep": 0,
+ "flag": 0,
+ "todo": 0,
+ "pct": 100.0,
+ "uncertain": 0,
+ "updated": "2026-12-23T13:59:59",
+ "audits": {
+  "audit1": 8,
+  "audit2": 4,
+  "audit3": 3,
+  "audit4": 141,
+  "audit4step": 3
+ }
+}

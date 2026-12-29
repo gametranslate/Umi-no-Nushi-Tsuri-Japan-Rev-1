@@ -1,0 +1,1245 @@
+id	text
+T000	Who will go fishing?
+T001	Whose record will you erase?
+T002	Erase [CD]'s record?
+T003	Brother Sister Father Mother Age New Game
+T004	Ichiro
+T005	Mari
+T006	Katsuhiro
+T007	Yoshie
+T008	Start Erase a record
+T009	Yes No
+T013	Caught|Record|Rate|Dishes:|Habits:
+T014	Fishing Notes|Contents|Breakwater Beach Rocky Shore Inshore Near Isle Open Sea Far Isle
+T015	Breakwater
+T016	Beach
+T017	Rocky Shore
+T018	Inshore
+T019	Near Isle
+T020	Open Sea
+T021	Far Isle
+T022	Rank Name Record
+T023	Black Sea Bream Tournament
+T024	Whiting Tournament
+T025	Blackfish Records
+T026	Squid Records
+T027	Sea Bass Tournament
+T028	Marlin Tournament
+T029	Grouper Records
+T030	Hiroki
+T031	Sanpei
+T032	Gihei
+T033	Tomizo
+T034	Toshiji
+T035	Shichiro
+T036	Otokichi
+T037	Chukichi
+T038	Kojiro
+T039	Daigoro
+T040	Yakichi
+T041	Tosaku
+T042	Yasutaro
+T043	Danji
+T044	Takusuke
+T045	Ginnosuke
+T046	Tamijiro
+T047	Sojiro
+T048	Shinkichi
+T049	Namisuke
+T050	Teijiro
+T051	Harukichi
+T052	Koume
+T053	Fujitaro
+T054	Tokisada
+T055	Kitaro
+T056	Chuji
+T057	Kintaro
+T058	Haruo
+T059	Kikuji
+T060	Hideki
+T061	Nagao
+T062	Namino Port, Unno Town
+T063	Dear friend,[n]thank you for playing Umi no Nushi Tsuri all the[n]way to the end. Anyone who loves the sea is a[n]friend of mine. I love you all.[n]Yours truly
+T064	Dragon Palace, Great Ocean
+T065	Princess Otohime
+T066	LETTER OF THANKS[n]Thank you for always being so kind to us. Please[n]stay our friend from now on, too.[n]The Animals' Union
+T067	Ai Beach, Unno Town
+T068	Sea Turtle
+T069	MASTER ANGLER CERTIFICATE[n]You kept good fishing manners, and still tricked us[n]and reeled us in. In recognition of your skill, we[n]hereby certify you as a Master Angler.[n]The Fishes' Union
+T070	Ocean Floor, Great Ocean
+T071	Striped Knifejaw
+T072	Your saved game has been lost.
+T073	Please press a button. The game will be[n]initialized and started.
+T074	Family Message Board
+T078	OK
+T079	Enter
+T080	[D8][n]5 fish: [DA] cm
+T081	After judging at tournament headquarters,[n][CD] snatched the top spot, [DA] cm[n]ahead of second place!
+T082	Whiting Contest[n][DA] fish
+T083	At the Mayor's Cup whiting contest, [CD][n]landed [DA] fish and took home the cup.
+T084	Marlin Record[n][DA] cm
+T085	After an epic battle, [CD] landed a[n][DA] cm marlin. Rod used: [D3].
+T086	[D8][n]Record: [DA] cm
+T087	[CD] landed a [DA] cm blackfish. The[n]spot: [DB]. The angler struck a victory pose[n]with the prize catch.
+T088	[CD] landed a [DA] cm giant grouper. The[n]spot: [DB]. Bam, a strike! Everyone was[n]stunned by its size.
+T089	Squid Record[n][DA] squid
+T090	Squid are biting well, one after another![n][CD] landed a record [DA].
+T098	[DB][n][D8]: hot
+T099	[DB][n][D8]: great
+T100	[DB][n][D8]: good
+T101	[DB][n][D8]
+T102	A slowly sinking rig whets their appetite. Once it hits[n]the bottom, lift your rod gently, then let it sink again.
+T104	Fish by feel: let the sinker touch bottom, tap-tap-tap[n]the rig, then hold it still to tempt the conger eels.
+T106	They lurk in holes in the reef and between blocks,[n]and grab bait in front of them. Pull up fast before[n]they dive in.
+T108	Fish right on the bottom: sound the depth and set[n]your float. Scatter chum and drop your rig into it.
+T110	Halfbeak roam near the surface. Scatter chum to draw[n]them in close before you fish. Use krill for bait.
+T112	Everyone's favorite breakwater fishing: horse[n]mackerel and mackerel! Tasty, popular, and you can[n]catch plenty.
+T114	Rockfish are active on calm days with gentle waves.[n]They bite from dusk into the night. They're called[n]"heralds of spring."
+T116	A ferocious fish with sharp teeth. Use live horse[n]mackerel or mackerel. A wire leader keeps it from[n]cutting your line.
+T118	Fish where currents meet and the tide runs well. A[n]popular winter fish, and perfect with a cup of sake.
+T120	Cast far from the beach! Whiting swim along the[n]troughs in the sand, so aim for those.
+T122	Lure fishing in the sea. There's no need for fancy rod[n]work. Just retrieve at a steady speed.
+T124	A nocturnal fish, but it also bites by day when the[n]sea is murky. Try the troughs and the drop-offs.
+T126	Goby fishing, perfect for beginners! Scale them, cut[n]off the heads, open up the back and make tempura.
+T128	Cast it out and pull now and then to see if one is on.[n]When it feels heavy, strike hard and reel in fast.
+T130	You can catch them in the same spots as whiting.[n]Drag your rig along the bottom and you'll get nothing[n]but dragonets.
+T132	Tie strips of squid to a crab net and cast it. The[n]crabs get tangled in the mesh and can't escape.
+T134	Fun for the whole family on the rocky shore. Fish[n]where there's lots of seaweed and the bottom[n]changes. Use chum.
+T136	Blackfish are biting! Plenty of other fish, too. Even[n]beginners can catch them, and the pull is superb.
+T138	A pretty, playful fish and a tasty winter favorite.[n]Fish where the bottom is rugged and thick with[n]seaweed.
+T140	The striped knifejaw, king of the shore! Anglers[n]brave wild rocks for a big one. Fish at the foot of[n]wave-beaten rocks.
+T142	Lives near the reef bottom. Its beak-like teeth crush[n]turban shells, barnacles, abalone and crabs.
+T144	Filefish favor reef bottoms and spots thick with[n]seaweed. Master bait thieves, they're tricky to hook.
+T146	A bait thief that nibbles with its tiny mouth. Beware of[n]its venomous dorsal and anal spines. Great pull!
+T148	Find a school and you'll catch plenty. They bite poorly[n]in fine weather. Go on a cloudy or drizzly day, or fish[n]at night.
+T150	Tilefish, a favorite on the table! The bottom here[n]goes up and down a lot, so keep checking your depth.
+T152	Spear squid, winter's messengers, are here! Jig up in[n]steps from the bottom, and search the first 20 m.
+T154	Let your bait drift just above the bottom. When a[n]flathead tugs, let it bite down, then strike hard.
+T156	Gourmets adore halibut fin meat! Don't strike too[n]early. Sit tight until the fish pulls the line down.
+T158	Big crimson sea bream, coming right up! Shake out[n]your chum at the right depth, then slowly lift your rod[n]to tempt them.
+T160	Red sea bream season is here! When your rig hits the[n]bottom, take up the slack. Raise your rod to move[n]the rig.
+T162	Deep-sea fishing for alfonsino! Bright red fish come up[n]one after another. Good for hot pot and sashimi.
+T164	A thrilling pull from the sprinter of the sea! Use krill,[n]live bait or lures. It makes superb sashimi.
+T166	Fine red rockfish, one after another! Fish the slopes[n]of deep reefs, and follow the bottom up and down.
+T168	For a big one, try the deep. Follow the rise and fall of[n]the sea floor. The bottom of the reef is the spot.
+T170	Lure fishing for game fish is booming! Cast at the[n]edge of the feeding school and reel in at high speed.
+T172	Sport fishing is booming! Giants of over 200 kg are[n]being landed, even off the coast of Japan.
+T174	Gather the school with chum and drop your bait into[n]it. Keep the fish together and you'll catch plenty.
+T176	Kingfish are on the move! These sprinters yank your[n]rod tip straight down. What a thrill! And they taste[n]first-rate, too.
+T178	The prized striped jack! Put your rig in the chum and[n]drag it along the bottom. Nothing beats the sashimi.
+T180	Yellowtail are still biting! They taste best in winter, as[n]sashimi or teriyaki. They pull you down in one big tug.
+T182	Breakwater
+T183	Beach
+T184	Rocky Shore
+T185	Inshore
+T186	Near Isle
+T187	Open Sea
+T188	Far Isle
+T189	[CD] started fishing.
+T190	[CD] stopped fishing.
+T191	Nothing will bite here.
+T192	You can't catch fish without chum.
+T193	You can't fish while swimming.
+T194	You can't fish here.
+T195	You haven't chosen a rod.
+T196	You haven't chosen a float.
+T197	You haven't chosen a hook.
+T198	You haven't chosen a sinker.
+T199	There is no lure on the line.
+T200	There is no fly on the line.
+T201	There is no rig on the line.
+T202	There is no bait on the hook.
+T203	Your keep net is full. You can't fish.
+T204	Your cooler is full. You can't fish.
+T205	You can't go boat fishing on dry land.
+T206	You can only troll from a cruiser.
+T207	You ate the [D5].
+T208	You recovered [DA] stamina.
+T209	You are [DA] short of full stamina.
+T210	Your stamina is fully restored.
+T211	You can't eat another bite.
+T212	You grilled the [D8] and ate[n]it.
+T213	You have no food.
+T214	[D8] poison! You collapsed.
+T215	You can't eat while swimming.
+T216	You drank the [D5].
+T217	The canteen is empty.
+T218	Gulp, gulp, gulp... Ahh, that's good!
+T219	Munch, munch, munch... Mmm, that's good!
+T220	You can't use the [D6][n]here.
+T221	You can't use that now.
+T222	You put the canoe in the water.
+T223	You found [CE] (x[DA])!
+T224	You found [CE] (x[DA])!
+T225	You found nothing.
+T226	You are using the canoe now.
+T227	The compass needle pointed [D7].
+T228	The needle stopped moving.
+T229	You found [D5]!
+T230	You have no tools.
+T231	You can't use tools while swimming.
+T232	You can't put the canoe in the water here.
+T233	You can't board the canoe while swimming.
+T234	You found [CE], but have no[n]room.
+T235	east
+T236	west
+T237	south
+T238	north
+T239	The music is now in stereo.
+T240	The music is now in mono.
+T241	It's a life jacket. You'll be fine even if you[n]fall in the sea.
+T242	These are rock boots. They keep you from[n]slipping on the rocks.
+T243	These are leather gloves. They protect[n]your hands from fish spines and rocks.
+T244	It's a headlight, for fishing at night.
+T245	It's a gaff. Use it to haul up big fish.
+T246	A whale's whisker. It flexes like a spring.
+T247	It's the key to a treasure chest.
+T248	You got the [D6].
+T249	It's the [D6].
+T250	The current could leave you lost at sea.
+T251	You can't check the net while swimming.
+T252	You can't look in the cooler while swimming.
+T253	A night's stay will cost you [DA] yen. Is[n]that all right?
+T254	Please make yourself at home.
+T255	Oh, that's a shame.
+T256	Thank you very much for staying with us.
+T257	You've got no money? Oh, all right, then!
+T258	Is that all right?
+T259	It's morning! Time to wake up, dear guest.
+T260	Welcome! What are you looking for?
+T261	Which one would you like?
+T262	You can't carry any more.
+T263	But you already have that cooler with you!
+T264	That's smaller than the cooler you have.
+T265	You already have the[n][D6].
+T266	You can't carry any more of those hooks.
+T267	You can't carry any more chum.
+T268	Will there be anything else?
+T269	You don't have enough money.
+T270	Just the one, then! Take good care of it.
+T271	That will be [DA] yen. Is that all right?
+T272	You already have the same lure.
+T273	You already have the same fly.
+T274	[D1]: You can only carry[n]nine.
+T275	You already have the[n][D2].
+T276	You already have the[n][D3].
+T277	Welcome! My rods are the finest around.
+T278	[CE]: You can only carry[n]nine.
+T279	You already have the[n][D1].
+T280	You've got no money? Oh, all right, then!
+T281	What will you give away?
+T282	Thank you.
+T283	Take good care of it, okay?
+T284	Take good care of it, will you?
+T285	Take good care of it, dear.
+T286	Take good care of it, you hear?
+T287	You can't give this away.
+T288	It looks like they can't carry any more.
+T289	They already seem to have the same thing.
+T290	Give away the [D3]?
+T291	Give away the [CF]?
+T292	Give away the [D2]?
+T293	You have no rod you can give away.
+T294	You have no lures.
+T295	You have no floats, nets or baskets.
+T296	You've caught some, I see! For all the fish[n]in your keep net...
+T297	I'll give you [DA] yen. Will you sell them?
+T298	Thank you very much.
+T299	Aw, that's too bad!
+T300	It doesn't look like you've caught any fish!
+T301	Let's have monkfish hot pot to celebrate!
+T302	Hurry and treat your family to some roast[n]bluefin tuna head.
+T303	You've caught some, I see! For all the fish[n]in your cooler...
+T304	No, no, not without a life jacket. It'd be a[n]disaster if you fell overboard.
+T305	The fare is [DA] yen. Are you getting[n]on?
+T306	That's too bad.
+T307	We're leaving port. Don't fall overboard!
+T308	You've got no money? Oh, all right, then![n]Get on, get on! We're leaving port.
+T309	I was broke, so I sold my fishing boat.
+T310	This boat can only go inshore. How about[n]some squid fishing?
+T311	Isn't she a fine fishing boat? I finally[n]managed to buy her.
+T312	I had to sell my cruiser.
+T313	With this fishing boat you can reach the[n]open sea. The alfonsino are great fun!
+T314	I finally got the cruiser of my dreams!
+T315	Now you can troll and take on the marlin!
+T316	[D9] appeared!
+T317	You have no food left.
+T318	What will you do?
+T319	You stomped with all your might!
+T320	You threw a stone with all your might!
+T321	You punched with all your might!
+T322	You thrust the harpoon with all your might!
+T323	You stood your ground with all your might!
+T324	You ran for your life!
+T325	[D9] strikes back!
+T326	[D9] attacks!
+T327	[D9] came crashing in!
+T328	You defeated the [D9].
+T329	The [D9] has calmed down.
+T330	[D9] caught you.
+T331	[D9] did not follow you.
+T332	[D9] finished you off.
+T333	[D9] swallowed you up.
+T334	You took [DA] damage.
+T335	You dealt [DA] damage.
+T336	Your maximum stamina rose to [DA]!
+T337	You gained [DA] experience.
+T338	It dodged you.
+T339	It was carrying some chum.
+T340	It was carrying one hook.
+T341	A fish was stolen: [D8]
+T342	[CD] is completely worn out.
+T343	You gave it the [D5].
+T344	You gave it the [D8].
+T345	[D9] took it happily and[n]left. Your friendship grew by [DA].
+T346	[D9] happily ate it up. Your[n]friendship grew by [DA].
+T347	If you don't eat something, you'll collapse.
+T348	You swam until you collapsed, exhausted.
+T349	You paddled until you collapsed, exhausted.
+T350	[D9] took it happily and[n]left. You became the best of friends.
+T351	[D9] happily ate it up. You[n]became the best of friends.
+T352	[D9] gave you an adorable[n]look.
+T353	[D9] ate the[n][D8] and keeled over.
+T354	You can't tame the [D9][n]with food.
+T355	You have no fish left.
+T356	You dodged the [D9]'s[n]attack.
+T357	This is the [D8] tournament![n]The total length of five fish decides your[n]rank. The entry fee is [DA] yen, and[n]first prize is 2000 yen. Your fish go[n]back to the sea after we measure them.[n]Do your best and bring us five at once!
+T358	You've got a catch, I see. Measure it for[n]the [DA] yen entry fee?
+T359	[DA] fish, [D4] cm in all.
+T360	Congratulations! You are now number[n][DA].
+T361	Your last record was better, so we won't[n]enter this one. Please try again!
+T362	You've got no money? Oh, all right, then!
+T363	Oh, that's a shame.
+T364	Congratulations! You are awarded a prize[n]of 2000 yen.
+T365	You are now at the top of the rankings!
+T366	You are now at the top of the rankings!
+T367	You are now at the top of the rankings!
+T368	You are now at the top of the rankings!
+T369	You are now at the top of the rankings!
+T370	You are now at the top of the rankings!
+T371	You are now at the top of the rankings!
+T372	You are now at the top of the rankings!
+T373	Grouper Records
+T374	In this contest we count how many[n][D8] you can catch.[n]The entry fee is [DA] yen, and first[n]prize is 2000 yen. We keep the fish we[n]count. Do your best and bring us your[n]catch!
+T375	You've got a catch, I see. Count your[n]whiting for the [DA] yen entry fee?
+T376	That makes [D4] fish.
+T377	In this contest we compare the size of[n]marlin. The entry fee is [DA] yen, and[n]first prize is 3000 yen. We keep the[n]fish we measure. Bring us a big one!
+T378	You've got a catch, I see. Measure your[n]marlin for the [DA] yen entry fee?
+T379	Its full length is [D4] cm.
+T380	Added to your earlier catches, that makes[n][D4] fish in all.
+T381	Congratulations! You are awarded a prize[n]of 3000 yen.
+T382	There is nothing inside.
+T383	You opened the treasure chest. Inside was[n]the [D2].
+T384	You opened the treasure chest. Inside was[n]the [D5].
+T385	You opened the treasure chest. Inside was[n]the [D3].
+T386	Your progress has been recorded.
+T387	What will you offer to the Jizo statue?
+T388	You offered the [D5].
+T389	The treasure chest is locked.
+T390	You're now using [CE].
+T391	[CE]: It's already on the[n]hook.
+T392	You can't put on any bait without a hook.
+T393	You put on the [CF].
+T394	You have no bait.
+T395	You have no lures.
+T396	This bait is too big for your hook.
+T397	This bait is too small for your hook.
+T398	You'll use the [D8] you[n]caught as live bait.
+T399	You have no flies.
+T400	You put on the [D1].
+T401	You put on the [D2].
+T402	You switched to the[n][D3].
+T403	Choose a hook.
+T404	Choose a float.
+T405	Choose a rod.
+T406	Choose a sinker.
+T407	Choose a lure.
+T408	Choose a fly.
+T409	You have no hooks left.
+T410	You have no floats.
+T411	You have no rods.
+T412	You have no sinkers.
+T413	You have no baskets.
+T414	You have no bishi cages.
+T415	You decided to go float fishing.
+T416	You decided to fish with live bait.
+T417	You decided to go lure fishing.
+T418	You decided to go night fishing.
+T419	You decided to fish by casting out.
+T420	You scattered the chum.
+T421	You just scattered some. There's no need[n]for more yet.
+T422	Scatter the chum at the water's edge.
+T423	You can't choose while swimming.
+T424	You can't use that with this kind of fishing.
+T425	You decided to fish by feel, with no float.
+T426	You decided to go free-line fishing.
+T427	You decided to fish along the wall.
+T428	You decided to fish with a sabiki rig.
+T429	You decided to go basket fishing.
+T430	You decided to go surf casting.
+T431	You decided to fish with a bishi cage.
+T432	You decided to go squid fishing.
+T433	You decided to go octopus fishing.
+T434	You decided to go crab fishing.
+T435	You decided to go trolling.
+T436	You can't put on the[n][D2].
+T437	The [D2] is already on.
+T438	The [D1] is already on.
+T439	You can't put on the[n][D1].
+T440	You landed the [D8]! It's[n][DA] cm.
+T441	It took your hook! [D8] got[n]away. You took [DA] damage.
+T442	[CD] is completely worn out.
+T443	[D8] got away with your[n]bait.
+T444	You landed a young [D8]![n]It's [DA] cm.
+T445	[D8] swam off in good[n]spirits.
+T446	You landed the [D8]! At[n][DA] cm, it's your best one ever!
+T447	Your keep net is now full.
+T448	Your cooler is now full.
+T449	It took your lure! [D8] got[n]away. You took [DA] damage.
+T450	It took your fly! [D8] got[n]away. You took [DA] damage.
+T451	It took your rig! [D8] got[n]away. You took [DA] damage.
+T452	[D8] got away.
+T453	You landed the [D8]! You[n]gained [DA] experience.
+T454	You landed the [D8]! You[n]gained [DA] experience.[n]Your maximum stamina rose to [D4]!
+T455	Your live bait died.
+T456	Your live bait got away! You took [DA][n]damage.
+T457	Your rig broke.
+T458	Your lure broke.
+T459	Your fly broke.
+T460	Your hook is ruined.
+T461	You hurt your hand and took [DA][n]damage.
+T462	[CE]
+T463	[CF]
+T464	[D1]
+T465	[D2]
+T466	[D3]
+T467	[D5]
+T468	[D8]
+T469	Morning. The sun peeks over the horizon[n]and spreads a carpet of golden light[n]across the sea. The tide has washed the[n]footprints from the sand overnight.[n]Waves hurl themselves ashore and[n]shatter, trying to swallow everything up.[n]Meanwhile, beneath the waves, countless[n]kinds of fish swim merrily about.
+T470	One day, [CD]'s friend Hiroki[n]came by.
+T471	Heeey, [CD]!
+T472	Yo, Hiroki! Come to take me fishing?
+T473	I'm off to catch the Lord of the Sea!
+T474	The Lord of the Sea?
+T475	The Lord of the Sea is a blue marlin, four[n]meters long! Nobody's ever been able to[n]land it. But I'm gonna catch it, no matter[n]what! See ya!
+T476	........
+T477	.....Hm, hm, hmmm.
+T478	All right! I'm gonna be the one who catches[n]the Lord of the Sea!
+T479	After hearing that, [CD] decided[n]to set out and catch the Lord of the[n]Sea, too.
+T480	You're such a sore loser. You just can't[n]stand little Hiroki beating you, can you?
+T481	Boys are always like this... Just how do[n]you plan to land a four-meter blue marlin?
+T482	If you want a blue marlin, go trolling in the[n]open sea. Don't you dare lose to Hiroki!
+T483	One day, [CD] was reading a[n]book called "The Gentle Lord of the Sea."
+T484	...To help a friend whose tail fin had been[n]bitten off by a shark, the ocean sunfish[n]gave away its own tail fin.
+T485	Ever since, the ocean sunfish has been[n]called the gentle Lord of the Sea.[n]Legend says that if you meet one, your[n]wish is sure to come true.
+T486	After reading the story, [CD][n]decided to set out and meet the ocean[n]sunfish, the Lord of the Sea.
+T487	Ocean sunfish are super rare, you know.[n]No way you'll ever meet one!
+T488	My wish is for you to come home safe,[n][CD]. Take care out there,[n]dear.
+T489	Dad's wish is for his allowance to go up to[n]1000 yen. Put in a word with your[n]mother for me, will you?
+T490	One day, a wise old woman came to call...
+T491	I'm a hundred years old, and still so lively[n]and wise because I eat a dish that's[n]good for the brain. [CD], dear,[n]won't you make it for me?
+T492	Cooking? Leave it to me! What kind of dish[n]makes you smarter?
+T493	You take a huge bluefin tuna, the one they[n]call the Lord of the Sea, and roast its[n]head. It's called kabuto-yaki.
+T494	........
+T495	.....I'll make it.
+T496	After hearing that, [CD] decided[n]to roast the head of the huge bluefin[n]tuna known as the Lord of the Sea.
+T497	I wanna try eating a tuna's eyeball! The old[n]lady said it makes you smart.
+T498	If Mom goes away, who'll do the cooking,[n]the cleaning and the laundry? Not me!
+T499	Bring home a real whopper of a bluefin! I'd[n]love a drink with some fatty tuna sashimi.
+T500	One day, a piece of direct mail arrived.
+T501	Hello! You've got mail.
+T502	Thanks for the delivery!
+T503	Southern Far Isle, Open Sea
+T504	Giant Grouper
+T505	"In Search of the Lord of the Sea"[n]Dear Sir, every angler dreams of the big one. I,[n]the Lord of the Sea, will make your dream come[n]true. I await your challenge.[n]Sincerely yours
+T506	........ ........I'm gonna catch it.
+T507	After reading the letter, [CD][n]decided to go and catch the Lord of the[n]Sea.
+T508	They say there's a giant grouper as big as[n]a grown-up! It'll be easy for you, Dad!
+T509	I know about those. A giant grouper is also[n]called a longtooth grouper, right?
+T510	You fall for letters like that every time.[n]Besides, you haven't even fished lately.
+T511	I'm home!
+T512	Welcome back!
+T513	[CD] told everyone about landing[n]the blue marlin, the Lord of the Sea.
+T514	Blue marlin are amazing fighters. They're[n]strong, and they're huge, and...
+T515	Everyone cheered with joy at the story.
+T516	Hooray!
+T517	Well done! That's my boy!
+T518	Stop playing around and do your homework.[n]Your Fishing Notes still aren't done.
+T519	Did you really catch it? I'll believe you[n]when your Fishing Notes are complete.
+T520	I'm home!
+T521	Welcome back!
+T522	[CD] told everyone about meeting[n]the legendary Lord of the Sea.
+T523	The ocean sunfish, the Lord of the Sea,[n]was flat and huge. A gentle fish with no[n]tail fin. I made lots and lots of wishes!
+T524	Everyone cheered with joy at the story.
+T525	Hooray!
+T526	My allowance still isn't 1000 yen! Stop[n]playing and get your Fishing Notes done!
+T527	I should have wished for your father to[n]work harder. And what did you wish for[n]out there, [CD]?
+T528	Your wish was about Hiroki, wasn't it, Sis?[n]I know all about it!
+T529	I'm home!
+T530	Welcome back!
+T531	[CD] cooked the bluefin tuna,[n]the Lord of the Sea, right away, and the[n]whole family dug right in together.
+T532	Munch, munch! Chomp, chomp! .....
+T533	It was so good, everyone cheered.
+T534	Hooray!
+T535	Well done. Nobody cooks like you do.
+T536	I can't match your cooking, Mom. I'll help[n]out, so teach me how to make it!
+T537	Yummy, Mom! Make it again on my birthday![n]And do finish your Fishing Notes soon.
+T538	I'm home!
+T539	Welcome back!
+T540	[CD] told everyone about landing[n]the Lord of the Sea.
+T541	The giant grouper, Lord of the Sea, was[n]huge, and heavy, and ferocious, and...
+T542	Everyone cheered with joy at the story.
+T543	Hooray!
+T544	I see you in a new light. You're wonderful,[n]dear! I'm sure you can complete your[n]Fishing Notes, too. Good luck!
+T545	Dad! You need to do your job, too! And[n]Mom, you're way too soft on him.
+T546	Dad, you're awesome!
+T547	And they all lived happily ever after.
+T548	Monkfish live way down deep in the sea.
+T549	Monkfish are really ugly, you know. But[n]they're really delicious, too!
+T550	Monkfish are meat eaters, so use live bait[n]to catch one.
+T551	Eat monkfish and you'll grow up big and[n]strong, and never get sick.
+T552	They're having a baby at Hiroki's house! I'm[n]gonna catch a monkfish to celebrate!
+T553	I'm going to catch a monkfish to celebrate[n]the baby at Hiroki's house.
+T554	I'm off to catch a monkfish to celebrate[n]the baby at Hiroki's place!
+T555	I'm going to catch a monkfish to celebrate[n]the baby at Hiroki's house.
+T556	What do I do, what do I do? I sure hope[n]it's a little sister.
+T557	It'll be all right, it'll be all right. The baby[n]will be born safely, won't it?
+T558	Hff, hff... ...... Hff! I think it's coming!
+T559	There, there, you're doing fine. The baby[n]will be born safely, don't you worry.
+T560	Yes, I can see the head! Just a little[n]more. You can do it!
+T561	Nnngh..... ........ Pop!
+T562	..... Wah..... Waaah! Waaah!
+T563	You did so well. Congratulations! It's a[n]lovely little girl.
+T564	Hooray! Hooray! Everyone cheered with joy.
+T565	I'm gonna cook something to celebrate!
+T566	I'll cook something to celebrate, and it'll be[n]every bit as good as Mom's!
+T567	Monkfish hot pot, to celebrate! I'm a[n]pretty good cook, so it'll be tasty!
+T568	Monkfish hot pot, to celebrate! It's my[n]specialty, so it'll be delicious.
+T569	The family cooked the monkfish in a hot[n]pot and shared it together.[n] [n]The End
+T570	I won't be outdone! I'll do my best, too!
+T571	Monkfish really is delicious, isn't it?
+T572	I'm off to catch the Lord of the Sea, too!
+T573	Fishing, fishing, all the time. What am I to[n]do with you?
+T574	I've got a little sister! I'm a big brother!
+T575	She's here, she's here! Thank goodness[n]she takes after her mother!
+T576	Look, look! Isn't she a lovely little girl?
+T577	There, there, everything is fine. The baby[n]was born safely.
+T578	Wah! Wah! Waaaaah!
+T579	Dear Jizo, my mom is going to have a baby soon.[n]Please pray with me for a cute little sister. I'm[n]counting on you![n]Yours truly
+T580	Namino Port, Unno Town
+T581	Hiroki
+T582	You did it! At long last, you landed the[n]blue marlin, the Lord of the Sea, a full[n][DA] cm long! Now hurry home and tell[n]everyone how you landed it!
+T583	You did it! At long last, you met the ocean[n]sunfish, the gentle Lord of the Sea![n]Now, make your wish! ........ ...... I hope[n]your wish comes true. Now hurry home[n]and tell everyone all about it!
+T584	You did it! At long last, you landed the[n]huge bluefin tuna, the Lord of the Sea![n]It is [DA] cm long. Now hurry home and[n]treat your family to its roast head!
+T585	You did it! At long last, you landed the[n]huge giant grouper, the Lord of the Sea![n]It is [DA] cm long. Now you have[n]something to brag about to your family!
+T586	You did it! At long last, you landed the[n][D8]! It is [DA] cm long.[n]Will you make it in time for the birth?[n]Hurry back to the village!
+T587	If you catch a tiny fish, let it go, okay?
+T588	Don't make a mess! Heave, ho!
+T589	I'm mending the holes in the net so we can[n]catch lots of fish.
+T590	Old Man Canoe, that's what they call me![n]Say, I'd love to make a fish print of a[n]black sea bream. Won't you catch one and[n]bring it to me?
+T591	Oho, you've done it! You caught a fish that[n]even I never could! Here, take this[n]canoe. I built it with loving care.
+T592	How do you like the canoe? Don't let the[n]fast currents carry you off!
+T593	Meow! Gimme a fish!
+T594	Meow! Come and look at my fish!
+T595	Thank you! Meow, meow!
+T596	That's a shame, meow.
+T597	Even if your float bobs up and down, a[n]fish will never eat the wrong bait.[n]Black sea bream eat watermelon, did you[n]know? Such strange fish!
+T598	Use a magnifying glass to look around the[n]beach and the rocks, and you'll find all[n]the bait you want.
+T599	With a compass you can find the secret[n]direction! On the screen, north is up and[n]south is down. Um, and east is right and[n]west is left. Go the way it points, and I'm[n]sure something good will happen!
+T600	Flounder are biting here. Don't tell anyone!
+T601	I love sabiki fishing. There are so many[n]fish swimming around!
+T602	Look, look, a marbled rockfish! Even an old[n]lady like me can catch them!
+T603	I'm helping out with the tournament. Aren't[n]I a good girl?
+T604	Leave an offering for Jizo, dear. I'm sure[n]something good will come of it.
+T605	Ho! So you want to catch the Lord of the[n]Sea? Bring me a humpback whale's[n]whisker, and I'll give you my treasure.
+T606	Why, that's a humpback whale's whisker![n]Here, take this treasure map.
+T607	I was a wicked pirate once, long ago. Don't[n]tell the villagers!
+T608	So you finally got the grouper rod! Take[n]good care of it.
+T609	The Pirate's Secret Map[n]A secret entrance lies at the place on this map.[n]Chant this spell at the entrance:[n]Abracadabra,[n]Open Sesame!
+T610	I'm putting clams in today's miso soup.
+T611	Aaah, this feels great!
+T612	I made a sand castle! Isn't it cool?
+T613	Goo, goo! My big brother and sister won't[n]play with me. It's so boring! Goo, goo.
+T614	Woof, woof! There's a sea turtle on the[n]beach ahead. It can't move! Help it! Woof!
+T615	Woof, woof! I'm making a sand castle, too!
+T616	My casting form is perfect, isn't it? This is[n]what surf casting is all about!
+T617	Even I can catch whiting! Look, look,[n]they're biting like crazy!
+T618	I like fishing better than going to school,[n]so here I am again. I looove fishing!
+T619	Sea turtles come back to the beach where[n]they were born to lay their eggs.
+T620	Sit tight and wait for a bite. Now that's the[n]true way to fish!
+T621	If you want to land a sea bass, lure[n]fishing is great fun.
+T622	We're having goby tempura tonight.
+T623	I run the fishing co-op's tournaments.
+T624	Unnh... Plop! I always lay my eggs here.[n]Unnh... Plop! That's all of them. Ow, ow...[n]I'm so tired I can't move. Won't you push[n]me down to the water's edge?
+T625	Ow, ow... I'm so tired from laying my eggs[n]that I can't move. Won't you push me[n]down to the water's edge?
+T626	Aaah, the sea feels wonderful! I'll be fine[n]in the water. Thanks for pushing me!
+T627	May the sea be calm again this year, may[n]we have big catches, a happy family,[n]safe travels, easy births, easy births...[n]Mumble, mumble...
+T628	Yay, yay! Pretty flowers!
+T629	Phew, I'm beat! Weeding kills my back.
+T630	These big rocks make it hard to walk. Don't[n]slip and fall!
+T631	I'm a black sea bream, and I let myself get[n]caught! How humiliating!
+T632	The fish will get away with a rod like that.[n]The tackle shop up ahead has good ones.
+T633	Don't lose your footing and get swept away[n]by the current.
+T634	Puffers are poisonous! Don't eat them!
+T635	Dang it! A black sea bream got away from[n]me, a good 50 cm long!
+T636	You're on a journey to catch the Lord of[n]the Sea? That's so cool! Good luck!
+T637	Isn't it annoying when they just steal bait?
+T638	Won't you teach me sea fishing? I'm pretty[n]good at river fishing, you know.
+T639	The rocky shore is dangerous. No entry[n]without rock boots! Go home! Oink, oink!
+T640	I want some rock boots, too. Oink, oink!
+T641	Let's get this stone lantern nice and clean.
+T642	Ships use this light as a guide, so they[n]can sail safely even at night.
+T643	Abalone, turban shells, spiny lobsters...[n]The sea is full of good things to eat, but[n]you mustn't just help yourself!
+T644	Gathering rock seaweed is hard work, but a[n]great way to sweat. Wanna give it a try?
+T645	Heave, ho! They say there's pirate[n]treasure buried nearby. Don't tell anyone!
+T646	I feed the seals every day.
+T647	I've got a feeling I'll land a big one today![n]Those kingfish pull like crazy!
+T648	Ohhh, the sea, the sea! It sure is big!
+T649	Looking for grunts? They're all over here.
+T650	You're looking at the Blackmouth master!
+T651	So you're on a journey to catch the Lord[n]of the Sea, too? Mm, good luck to you!
+T652	I swim with the seals, and I go fishing. I[n]love playing on this island!
+T653	I love parrotfish. They're such pretty fish!
+T654	The tournament is on, everybody!
+T655	What a strange rock. Let's try pushing it.[n]Heave, ho! It won't budge.
+T656	This is the secret entrance on the pirate's[n]map. Let's chant the spell: Abracadabra,[n]Open Sesame! ....... Nothing happened.
+T657	Rumble, rumble, rumble! The secret[n]entrance opened. So it was true!
+T658	It's dangerous without rock boots. You[n]can't land on the island.
+T659	The open sea is too dangerous for this[n]boat. Let's go back.
+T660	The boat was swept away by the strong[n]current and lost at sea.
+T661	It's too dangerous to go near the West Far[n]Isle by boat.
+T662	The marlin tournament is on. If you catch a[n]big one, bring it in to be measured!
+T663	It's no use. I'm not strong enough. The[n]fish around this far isle are all so big,[n]it's too much for me.
+T664	Look, a sea turtle is swimming by!
+T665	I love sea urchins! They're delicious. But it[n]hurts if you step on one, so watch out.
+T666	Please, Jizo. We can't live without water.[n]Please drive the octopus away from the[n]West Far Isle. I beg of you!
+T667	Thank you for getting rid of the octopus![n]And thank you, too, Jizo!
+T668	What a pull! Something unbelievably big took[n]my live bait! Heave, ho! I sure hope it's[n]not a shark or a ray!
+T669	Dang it! ....... Next time I'm gonna land that[n]monster grouper!
+T670	I have a feeling there's a big one lurking[n]around here...
+T671	Hardly anyone could reach this far isle in[n]the old days, so it was a paradise for[n]fish. But the boats are so good now that[n]too many people come.
+T672	I take my time and probe the depths. I'll[n]get a big one!
+T673	When a striped knifejaw grows big, it turns[n]into a Blackmouth. Did you know?
+T674	When a spotted knifejaw grows big, it[n]turns into a Whitemouth. Did you know?
+T675	Ever caught a giant grouper? Bring me[n]one, and I'll call you a master!
+T676	Hey there, grouper master!
+T677	The waves are high around this West Far[n]Isle, so be careful.
+T678	This area is my own backyard. The West[n]Far Isle up ahead is a great fishing spot.
+T679	Thank you so much for your help when I[n]was laying my eggs.
+T680	I'll take you to the West Far Isle up ahead.[n]Climb on my back!
+T681	Climb on! Back to the East Far Isle we go!
+T682	Hold on tight!
+T683	Well then, see you again soon!
+T684	If you want the water, try and get past[n]my attacks! Come in front of me, and I'll[n]squirt you with ink. Bring me an octopus[n]pot, and I'll climb inside. You can push[n]just one pot at a time. Go ahead and try!
+T685	Ptooey! Too bad!
+T686	Thank you! Now I can live safely inside my[n]octopus pot. Take all the water you like.
+T708	At last, you found the Lord of the Sea!
+T709	At last, you found the monkfish!
+T710	It sure works up a good sweat. Wanna give[n]it a try?
+I_BAIT_00	Ragworm Piece
+I_BAIT_01	Ragworm
+I_BAIT_02	Ragworm Bunch
+I_BAIT_03	Lugworm Piece
+I_BAIT_04	Lugworm
+I_BAIT_05	Lugworm Bunch
+I_BAIT_06	Rockworm Piece
+I_BAIT_07	Rockworm
+I_BAIT_08	Rockworm Bunch
+I_BAIT_09	Sandworm Piece
+I_BAIT_10	Sandworm
+I_BAIT_11	Sandworm Bunch
+I_BAIT_12	Tubeworm Piece
+I_BAIT_13	Tubeworm
+I_BAIT_14	Tubeworm Bunch
+I_BAIT_15	Fanworm Piece
+I_BAIT_16	Fanworm
+I_BAIT_17	Fanworm Bunch
+I_BAIT_18	Mussel
+I_BAIT_19	Shelled Mussel
+I_BAIT_20	Turban Shell
+I_BAIT_21	Clam
+I_BAIT_22	Black Abalone
+I_BAIT_23	Tokobushi Abalone
+I_BAIT_24	Dough Bait
+I_BAIT_25	Fake Worm Piece
+I_BAIT_26	Fake Worm
+I_BAIT_27	Fake Worm Bunch
+I_BAIT_28	Shrimp
+I_BAIT_29	Crayfish
+I_BAIT_30	Krill
+I_BAIT_31	Krill x2
+I_BAIT_32	Red Shrimp
+I_BAIT_33	Red Shrimp Bunch
+I_BAIT_34	Prawn
+I_BAIT_35	Tail-hooked Prawn
+I_BAIT_36	Spiny Lobster
+I_BAIT_37	Pea Crab
+I_BAIT_38	Tank Crab
+I_BAIT_39	Crab Claw
+I_BAIT_40	Shore Crab
+I_BAIT_41	Mantis Shrimp
+I_BAIT_42	Wharf Roach
+I_BAIT_43	Green Seaweed
+I_BAIT_44	Haba Seaweed
+I_BAIT_45	Gulfweed
+I_BAIT_46	Sardine
+I_BAIT_47	Sardine Strip
+I_BAIT_48	Horse Mackerel
+I_BAIT_49	H. Mackerel Strip
+I_BAIT_50	Mackerel Scad
+I_BAIT_51	Scad Strip
+I_BAIT_52	Butterfish
+I_BAIT_53	Butterfish Strip
+I_BAIT_54	Squid
+I_BAIT_55	Squid Strip
+I_BAIT_56	Mackerel
+I_BAIT_57	Mackerel Strip
+I_BAIT_58	Silkworm Pupa
+I_BAIT_59	Sea Urchin
+I_BAIT_60	Hermit Crab
+I_BAIT_61	Watermelon
+I_HOOK_00	Black Bream Hook
+I_HOOK_01	Rockfish Hook
+I_HOOK_02	Blackfish Hook
+I_HOOK_03	Knifejaw Hook
+I_HOOK_04	Iseama Hook
+I_HOOK_05	Sode Hook
+I_HOOK_06	Flounder Hook
+I_HOOK_07	Goby Hook
+I_HOOK_08	Whiting Hook
+I_HOOK_09	Streamline Hook
+I_HOOK_10	Sea Bass Hook
+I_HOOK_11	Kaizu Hook
+I_HOOK_12	Gnomefish Hook
+I_HOOK_13	Round Seigo Hook
+I_HOOK_14	Deep-sea Dropper
+I_HOOK_15	Red Bream Hook
+I_HOOK_16	Halfbeak Hook
+I_HOOK_17	Surfperch Hook
+I_HOOK_18	Scad Hook
+I_HOOK_19	Large Gnomefish Hook
+I_HOOK_20	Grouper Hook
+I_HOOK_21	Brakuri Rig
+I_HOOK_22	Octopus Hook with Crab
+I_HOOK_23	Double Hook
+I_HOOK_24	Pine-needle Rig
+I_HOOK_25	Dropper Rig
+I_HOOK_26	Squid Rig (Horn)
+I_HOOK_27	Squid Rig (Sutte)
+I_HOOK_28	Dropper Rig
+I_HOOK_29	Sabiki Rig
+I_HOOK_30	Quad Hook
+I_LURE_00	Floating Minnow
+I_LURE_01	Sinking Minnow
+I_LURE_02	Floating Minnow
+I_LURE_03	Floating Minnow
+I_LURE_04	Sinking Minnow
+I_LURE_05	Sinking Minnow
+I_LURE_06	Floating Minnow
+I_LURE_07	Sinking Minnow
+I_LURE_08	Floating Minnow
+I_LURE_09	Floating Minnow
+I_LURE_10	Floating Minnow
+I_LURE_11	Jig
+I_LURE_12	Jig
+I_LURE_13	Worm Lure
+I_LURE_14	Squid Jig
+I_LURE_15	Kagura Fly (Inada)
+I_LURE_16	Kagura Fly (Skipjack)
+I_LURE_17	Kagura Fly (Tuna)
+I_LURE_18	Kagura Fly (Mahi-Mahi)
+I_LURE_19	Kagura Fly (Mackerel)
+I_LURE_20	Kagura Fly (Marlin)
+I_LURE_21	Kagura Fly (Blue Marlin)
+I_LURE_22	Horn Hook
+I_LURE_23	Squid Lure
+I_LURE_24	Flying Fish Lure
+I_ROD_00	Light Rod 5 m
+I_ROD_01	Shore Rod No. 1 5.3 m
+I_ROD_02	Shore Rod No. 3 5.3 m
+I_ROD_03	Shore Rod No. 5 5.3 m
+I_ROD_04	Knifejaw Rod 5.2 m
+I_ROD_05	Grouper Rod 5 m
+I_ROD_06	Drop Rod 3 m
+I_ROD_07	Wall Rod 5 m
+I_ROD_08	Boat Tip-Action 2.5 m
+I_ROD_09	Boat Light Rod 2.5 m
+I_ROD_10	Boat Medium Reel 2.5 m
+I_ROD_11	Boat Power Reel 2.5 m
+I_ROD_12	Boat Big-Game 2.7 m
+I_ROD_13	Boat Deep-Sea 2.3 m
+I_ROD_14	Boat Live-Bait 2.4 m
+I_ROD_15	Boat Chum Rod 3.6 m
+I_ROD_16	Boat Squid Rod 2.4 m
+I_ROD_17	Casting Rod 4 m
+I_ROD_18	Lure Rod 8 ft
+I_ROD_19	Lure Rod 10 ft
+I_ROD_20	Lure Rod 14 ft
+I_ROD_21	Light Rod 30 lb
+I_ROD_22	Medium Rod 50 lb
+I_ROD_23	Heavy Rod 80 lb
+I_ROD_24	Super-Heavy Rod 130 lb
+I_FOOD_00	Juice
+I_FOOD_01	Mandarin
+I_FOOD_02	Milk
+I_FOOD_03	Bread
+I_FOOD_04	Rice Ball
+I_FOOD_05	Pickled Plum Lunch
+I_FOOD_06	Salmon Lunch
+I_FOOD_07	Mushroom
+I_FOOD_08	Tokobushi Abalone
+I_FOOD_09	Turban Shell
+I_FOOD_10	Canteen
+I_FOOD_11	Empty Canteen
+I_TOOL_00	Canoe
+I_TOOL_01	Magnifying Glass
+I_TOOL_02	Fishing Notes
+I_TOOL_03	Postcard
+I_TOOL_04	Chum, Full
+I_TOOL_05	Chum, Half
+I_TOOL_06	Chum, A Little
+I_TOOL_07	Keep Net (holds 10)
+I_TOOL_08	Cooler (holds 20)
+I_TOOL_09	Large Cooler (holds 40)
+I_TOOL_10	Compass
+I_TOOL_11	Stereo
+I_TOOL_12	Mono
+I_TOOL_13	Key
+I_TOOL_14	Life Jacket
+I_TOOL_15	Rock Boots
+I_TOOL_16	Deck Boots
+I_TOOL_17	Leather Gloves
+I_TOOL_18	Sunglasses
+I_TOOL_19	Headlight
+I_TOOL_20	Landing Net
+I_TOOL_21	Gaff
+I_TOOL_22	Fishing News
+I_TOOL_23	Pirate's Map
+I_TOOL_24	Whale's Whisker
+I_TOOL_25	Event 3
+I_TOOL_26	Event 4
+I_TOOL_27	Event 5
+I_RIG_00	Ball Float
+I_RIG_01	Stick Float
+I_RIG_02	Chili Pepper Float
+I_RIG_03	Standing Float
+I_RIG_04	Ringed Standing Float
+I_RIG_05	Parrotfish Float
+I_RIG_06	Cone Float
+I_RIG_07	Foam Cone Float
+I_RIG_08	Underwater Cone Float
+I_RIG_09	Electric Float
+I_RIG_10	Glow Stick Foam Float
+I_RIG_11	Casting Float
+I_RIG_12	Shimori Float
+I_RIG_13	Split Shot
+I_RIG_14	Small Teardrop Sinker
+I_RIG_15	Spike Tenbin Sinker
+I_RIG_16	Jet Tenbin Sinker
+I_RIG_17	Odawara Sinker
+I_RIG_18	Date Sinker
+I_RIG_19	Large Teardrop Sinker
+I_RIG_20	Tenbin Sinker
+I_RIG_21	Dropper + Tenbin Rig
+I_RIG_22	Chum Net Basket
+I_RIG_23	Flip Basket
+I_RIG_24	Wire Basket
+I_RIG_25	Plastic Basket
+I_RIG_26	Wire Bishi
+I_RIG_27	Plastic Bishi
+I_RIG_28	Stainless Can
+I_RIG_29	Glow Stick
+I_FOE_00	Wharf Roach
+I_FOE_01	Shore Crab
+I_FOE_02	Crow
+I_FOE_03	Seagull
+I_FOE_04	Calico Cat
+I_FOE_05	Starfish
+I_FOE_06	Sea Cucumber
+I_FOE_07	Tern
+I_FOE_08	Sandpiper
+I_FOE_09	Sea Turtle
+I_FOE_10	Hermit Crab
+I_FOE_11	Sea Slug
+I_FOE_12	Kite
+I_FOE_13	Cormorant
+I_FOE_14	Otter
+I_FOE_15	Black-tailed Gull
+I_FOE_16	White-tailed Eagle
+I_FOE_17	Dolphin
+I_FOE_18	Hammerhead Shark
+I_FOE_19	Humpback Whale
+I_FOE_20	Sea Anemone
+I_FOE_21	Eight-armed Starfish
+I_FOE_22	Rock Crab
+I_FOE_23	Murrelet
+I_FOE_24	Seal
+I_FOE_25	Jellyfish
+I_FOE_26	Albatross
+I_FOE_27	Fur Seal
+I_FOE_28	Great White Shark
+I_FOE_29	Sperm Whale
+I_FOE_30	Sea Urchin
+I_FOE_31	Booby
+I_FOE_32	Shearwater
+I_FOE_33	Sea Snake
+I_FOE_34	Giant Wave
+F000_N	Rabbitfish
+F000_D	Eats small creatures such as shrimp[n]and ragworms, as well as seaweed. The venomous[n]spines on its fins give a painful sting. It pulls hard[n]for its size.
+F000_C	Miso-pickled, deep-fried
+F001_N	Greenling
+F001_D	Peeks out of its hole and waits for food[n]to fall from above. It eats the eggs of its own kind,[n]so the males stand guard over theirs.
+F001_C	Sashimi, freshly caught
+F002_N	Sunrise Perch
+F002_D	Lives in schools over fairly deep coastal[n]reefs. Offshore anglers catch it along with alfonsino.[n]A meat eater that feeds on crustaceans[n]and small fish.
+F002_C	Salt-grilled, simmered
+F003_N	Red Barracuda
+F003_D	Swims in schools near the surface[n]and in midwater offshore. Eats small fish such[n]as sardines and mackerel. Often cuts your leader[n]with its sharp teeth.
+F003_C	Salt-grilled, half-dried
+F004_N	Red Rockfish
+F004_D	Gathers at deep-sea drop-offs and eats[n]shrimp, squid and fish. Its big eyes pop out from[n]the pressure change on the way up, so it's[n]nicknamed "Menuke."
+F004_C	Simmered, hot pot
+F005_N	Horse Mackerel
+F005_A	Japanese Jack Mackerel
+F005_D	Roams in schools through the middle[n]and lower waters off all of Japan's coasts. A row[n]of spiny scales called zengo runs along its side.[n]Best in summer.
+F005_C	Minced raw, sashimi
+F006_N	Conger Eel
+F006_D	Like the freshwater eel, it hatches[n]into a leaf-shaped larva. It is slimy and has no[n]scales. Pokes its head out of the sand by day and[n]feeds at night.
+F006_C	Tempura, sushi
+F007_N	Red Tilefish
+F007_A	Tilefish
+F007_D	A bottom fish that digs its burrow in[n]sand and mud. Its mouth is small, so use small[n]pieces of bait and make them dance to tempt it.
+F007_C	Pickled in miso or sake lees
+F008_N	Yellow Tilefish
+F008_A	Tilefish
+F008_D	Its fins and body are yellower than[n]the red tilefish's. A silver band runs from eye[n]to mouth. It doesn't grow very big, and its flavor[n]is a step below.
+F008_C	Pickled in miso or sake lees
+F009_N	White Tilefish
+F009_A	Tilefish
+F009_D	The white tilefish lives in the shallows,[n]the red one deeper, and the yellow one deepest.[n]This is the biggest and tastiest of the three.
+F009_C	Pickled in miso or sake lees
+F010_N	Webfoot Octopus
+F010_D	When boiled, the eggs inside[n]the female look like grains of rice, so it's called[n]iidako, "rice octopus." Hides in shells on shallow[n]sand inside bays.
+F010_C	Oden stew
+F011_N	Threeline Grunt
+F011_D	The young have three brown stripes,[n]so they're called "uribo," like striped boar piglets.[n]Schools stay near the bottom by day and[n]rise at night.
+F011_C	Salt-grilled, deep-fried
+F012_N	Spotted Knifejaw
+F012_D	Lives on coastal reefs. Its beak-like[n]mouth crunches up turban shells, barnacles, sea[n]urchins and crabs, shell and all.
+F012_C	Sashimi, salt-grilled
+F013_N	Whitemouth
+F013_A	Spotted Knifejaw
+F013_D	In old age, the spotted knifejaw loses[n]its pattern and turns white around the mouth,[n]hence the name. Pulls even harder than[n]the striped knifejaw.
+F013_C	Sashimi, salt-grilled
+F014_N	Stone Flounder
+F014_D	Prefers sand to mud. It has rows[n]of stone-like bony plates and a smooth skin.[n]Males are small. Best in summer, but some dislike[n]its slight smell.
+F014_C	Sashimi, simmered
+F015_N	Striped Knifejaw
+F015_D	Its strong, beak-like teeth crush sea[n]urchins and shellfish. Look for it near the bottom of[n]reefs where currents meet.
+F015_C	Chilled sashimi, sashimi
+F016_N	Blackmouth
+F016_A	Striped Knifejaw
+F016_D	The hard-pulling king of the shore. In old[n]age, the striped knifejaw loses its stripes and turns[n]black around the mouth, hence the name.
+F016_C	Sashimi, salt-grilled
+F017_N	Striped Wreckfish
+F017_A	Bigmouth Wreckfish
+F017_D	Lives on deep reefs and dives for the[n]rocks as soon as it bites. Its liver is so rich in[n]vitamin A that eating it can poison you.
+F017_C	Sashimi, salt-grilled
+F018_N	Croaker
+F018_A	Nibe Croaker
+F018_D	Makes a croaking sound with its air[n]bladder. Its Japanese name, "stone holder," comes[n]from its big ear stones. Bites at night or in murky[n]water by day.
+F018_C	Fish cake, fried fish cake
+F019_N	Brassy Chub
+F019_D	Gathers around rough coasts[n]and far-off islands. A popular catch for winter[n]shore fishing. Eats shrimp, crabs, haba seaweed[n]and other seaweeds.
+F019_C	Salt-grilled, miso-pickled
+F020_N	Dogtooth Tuna
+F020_D	Roams near the surface along the coast[n]in small schools, eating sardines, mackerel, squid[n]and flying fish. Not very tasty.
+F020_C	Teriyaki
+F021_N	Threadfin Bream
+F021_D	The top of its tail fin is long, and as it[n]swims it looks like it's spinning yellow thread. Lives[n]on muddy bottoms and eats small bottom creatures.
+F021_C	Teriyaki
+F022_N	Sardine
+F022_A	Japanese Anchovy
+F022_D	Roams near the surface along the coast.[n]It was once the biggest catch in all of Japan's[n]fisheries. Try breakwater tips where the tide flows[n]well.
+F022_C	Salt-grilled, fish balls
+F023_N	Horseface Filefish
+F023_D	A master bait thief that nibbles with its[n]small mouth. Named for its long, horse-like face.[n]Often hooked by anglers after red sea bream.
+F023_C	Dried, thin sashimi, hot pot
+F024_N	Surfperch
+F024_D	Bears live young instead of laying eggs.[n]Mates around fall and gives birth the next spring.[n]Look for it over rocky bottoms with seaweed.
+F024_C	Simmered, salt-grilled
+F025_N	False Fusilier
+F025_D	Lives on deep reefs. It pulls hard and[n]tastes good, too. A meat eater that feeds on small[n]fish, squid and shrimp. Its back is the color of a[n]ripe plum.
+F025_C	Simmered, salt-grilled
+F026_N	Snake Mackerel
+F026_A	Roudi Escolar
+F026_D	Lives on the continental shelf floor and[n]rises at night. Sometimes hooked by red rockfish[n]anglers. A meat eater that feeds on shrimp, crab[n]and squid.
+F026_C	Fish cake
+F027_N	Devil Stinger
+F027_D	The sharp spines on its back[n]are venomous and hurt terribly. It has soft[n]skin and no scales. Lives in sand and mud and[n]eats bottom creatures.
+F027_C	Sashimi, clear soup
+F028_N	Whitefin Trevally
+F028_D	Has a black band on its dorsal[n]and anal fins. Digs worms, shrimp and shellfish[n]out of the sand and mud, from the shallows to[n]fairly deep water.
+F028_C	Sashimi, salt-grilled
+F029_N	Marbled Rockfish
+F029_D	Pounces on any food it sees without[n]a second thought. Watch out for its sharp[n]dorsal fin. Mates from winter to early spring and[n]bears live young.
+F029_C	Simmered, salt-grilled
+F030_N	Skipjack Tuna
+F030_D	Huge schools swim near the surface[n]at over 40 km/h. Goes north in spring and summer[n]and south in fall and winter to stay in warm[n]water. Eats sardines.
+F030_C	Seared, dried flakes
+F031_N	Black Trevally
+F031_D	Has black, spiny scales on its side[n]near the tail. Lives on the slopes of reefs[n]and coral where the tide flows well. A meat eater[n]that loves fish.
+F031_C	Sashimi, salt-grilled
+F032_A	---
+F033_N	Flounder
+F033_A	Littlemouth Flounder
+F033_D	Changes its color and even its pattern[n]to match its surroundings. Often caught[n]in the Sea of Japan, where the slender ones[n]are called "kuchiboso."
+F033_C	Simmered, deep-fried
+F034_N	Filefish
+F034_D	Covered in tough skin as rough as a file.[n]A master bait thief that eats anything: small fish,[n]crustaceans, shellfish and seaweed.
+F034_C	The liver is delicious
+F035_N	Skate
+F035_D	Lives on the bottom, from the shallows[n]to fairly deep water. The male has one row of[n]thorns on its tail; the female has three. Made into[n]fish paste.
+F035_C	Fish cake
+F036_N	Bulgehead Wrasse
+F036_A	Asian Sheepshead
+F036_D	The male has a big bump on its forehead.[n]Tears off shellfish and crabs with its huge[n]jaws and crushes them. Pairs live on reefs[n]thick with seaweed.
+F036_C	Deep-fried
+F037_N	Amberjack
+F037_D	From above, the dark bands by its eyes[n]look like the character for "eight" (hachi), hence its[n]name, kanpachi. The big ones don't taste as good.
+F037_C	A prized fish, sashimi
+F038_N	Yellow Sea Bream
+F038_D	A little yellower than the red[n]and crimson sea bream. Lives on the muddy floor[n]of the continental shelf. Eats shrimp, crab, squid[n]and small fish.
+F038_C	A stand-in for red sea bream
+F039_N	Sharpnose Puffer
+F039_D	A small, poisonous puffer often hooked[n]by shore anglers. Found around coastal reefs. A[n]greedy meat eater and a master bait thief.
+F039_C	Not eaten
+F040_N	Foxfish
+F040_D	Lives on fairly deep reefs and feeds[n]mainly on bottom creatures. Has a long, pointed[n]snout and a big black spot in the middle of its[n]dorsal fin.
+F040_C	Deep-fried
+F041_N	Yellowfin Tuna
+F041_A	Kihada
+F041_D	Its second dorsal and anal fins are[n]yellow, tall and curved like sickles. Its light pink[n]meat is firm and has little fat.
+F041_C	Sashimi, sushi
+F042_N	Alfonsino
+F042_D	Has a crimson body and big golden eyes.[n]Stays in the deep sea by day, but rises to the[n]surface at night. Eats small fish, squid and shrimp.
+F042_C	Sashimi, simmered
+F043_N	Grass Puffer
+F043_D	Lives in brackish and shallow coastal[n]waters, bays, reefs and seaweed beds. Swells up[n]big when it's angry. Deadly poisonous.
+F043_C	Rarely eaten
+F044_N	Blue Marlin
+F044_A	Kurokajiki
+F044_D	It shines cobalt blue while it's alive,[n]hence the name blue marlin. Once hooked, it puts up[n]the greatest fight of all.
+F044_C	Sashimi, miso-pickled
+F045_N	Black Sea Bream
+F045_D	The young poop the moment they're[n]caught, so some call them "babatare." Changes[n]from male to female as it grows, and will eat[n]just about anything.
+F045_C	Sashimi, salt-grilled
+F046_N	Bluefin Tuna
+F046_D	When people say "tuna," they mean this[n]one. Swims from Japan to America's west coast and[n]back. Adults can swim at up to 150 km/h.
+F046_C	Sashimi, sushi
+F047_N	Young Bluefin
+F047_A	Bluefin Tuna
+F047_D	A young bluefin two or three years old,[n]known as "meji." Bluefin are best in winter, but meji[n]are said to taste better in spring and summer.
+F047_C	Sashimi, sushi
+F048_N	Cuttlefish
+F048_A	Ink Squid
+F048_D	Named for the oval shell inside its belly.[n]Be careful when you land it, because it squirts a[n]powerful blast of ink.
+F048_C	Sashimi, dried squid
+F049_N	Flathead
+F049_A	Bartail Flathead
+F049_D	Lives on sand and mud. Use live shrimp[n]or goby for bait, and don't strike too early. Best in[n]summer, with plenty of soft, mild white meat.
+F049_C	Delicious in miso soup
+F050_N	Gizzard Shad
+F050_D	The young are called kohada. Has a black[n]spot on its shoulder. Common along the coast in[n]summer and in bays in winter. Eats plankton and[n]small creatures.
+F050_C	Salt-grilled, millet-pickled
+F051_N	Sardinella
+F051_D	Common over sand and mud in bays[n]and river mouths. Called "mamakari," "rice[n]borrower," because you'll run out and borrow more[n]rice. Famous pickled.
+F051_C	Pickled in vinegar
+F052_N	Mackerel
+F052_D	Roams the coast in huge schools, eating[n]mainly small fish and large plankton. "Mackerel rots[n]alive," they say, because it spoils so quickly.
+F052_C	Cured in vinegar, canned
+F053_N	Halfbeak
+F053_D	Swims in small schools near the surface[n]along the coast. The tip of its lower jaw looks like[n]red lipstick. Scoops up plankton and tiny shrimp.
+F053_C	Thin-sliced sashimi, dried
+F054_N	Spanish Mackerel
+F054_D	Its name changes as it grows: sagoshi,[n]nagi, then sawara. Swims near the surface[n]along the coast, and moves to deeper water[n]offshore in winter.
+F054_C	Sashimi, teriyaki
+F055_N	Mahi-Mahi
+F055_D	Swims in schools near the surface of the[n]open sea along the Black Current. Eats mostly fish.[n]Likes to gather around driftwood and other floating[n]things.
+F055_C	Sashimi, teriyaki
+F056_N	Striped Jack
+F056_D	Roams near the coast but doesn't come[n]into bays. In Tokyo, the big ones are called[n]"wolves." A fighter with real horsepower.
+F056_C	A prized fish, sashimi
+F057_N	Pomfret
+F057_D	Its head looks squashed flat. Silvery[n]white when alive, it turns blackish brown when it[n]dies. Swims in schools in deep water offshore.
+F057_C	Fried, meuniere
+F058_N	Mantis Shrimp
+F058_D	Lives in the sand and mud of bays.[n]Leaves its burrow at night to catch small[n]crustaceans and fish with its scythe-like legs.[n]Females brood eggs at the mouth.
+F058_C	Vinegared, sushi
+F059_N	Whiting
+F059_D	Very wary, it dives into the sand when[n]startled. Look for it on sandy bottoms and in varied[n]places such as around reefs.
+F059_C	Tempura, grilled
+F060_N	Walleye Pollock
+F060_D	Caught deep on the continental shelf in[n]cold northern seas. Roams midwater in huge schools.[n]Its salted roe is known as tarako.
+F060_C	Fish cake, salted roe
+F061_N	Sea Bass
+F061_D	Called seigo when young, fukko when a[n]bit bigger, and suzuki when full grown. A favorite of[n]lure anglers. Most active at night.
+F061_C	Chilled sashimi, sashimi
+F062_N	Flying Squid
+F062_D	Grows as it drifts on the Black[n]and Tsushima Currents, then heads south.[n]Females take sperm from males while young and lay[n]their eggs alone.
+F062_C	Dried squid, salted squid
+F063_N	Soi Rockfish
+F063_A	Fox Jacopever
+F063_D	Bears live young from winter to spring.[n]Stays still in the shade of rocks by day, and hunts[n]small crustaceans and worms at night.
+F063_C	Salt-grilled, deep-fried
+F064_N	Butterfish
+F064_D	Lives along rocky coasts and forms huge[n]schools in deep water. Its back is blue-green, with[n]one wide yellow band running all the way to its tail.
+F064_C	Grilled
+F065_N	Cutlassfish
+F065_D	A long fish that really does look like a[n]sword. The silver dust on its skin is used to make[n]fake pearls. Rises at night to chase small fish.
+F065_C	Sashimi, salt-grilled
+F066_N	Longfin Bigeye
+F066_D	Egg-shaped, with a big mouth and big[n]eyes. Lives in schools over deep, rocky bottoms.[n]Eats small fish, crustaceans and worms.
+F066_C	Thin sashimi, simmered
+F067_N	Crimson Sea Bream
+F067_A	Flower Bream
+F067_D	Lives alone over fairly deep reefs. Eats[n]small fish, crustaceans, sea urchins and worms. A[n]substitute for red sea bream.
+F067_C	Sashimi, clear soup
+F068_N	Rainbow Runner
+F068_D	An open-sea fish that roams near the[n]surface and often comes close to shore. Takes off[n]like a shot when hooked, so it's called the sprinter[n]of the shore.
+F068_C	Sashimi, salt-grilled
+F069_N	Velvetfish
+F069_D	The venom in its dorsal fin gives a very[n]painful sting, so be careful when you unhook it.[n]Gathers around weedy shores and breakwaters.
+F069_C	Not eaten
+F070_N	Boxfish
+F070_D	A box-shaped puffer covered in a hard[n]shell. It isn't poisonous, and you can eat it once[n]the shell is removed. Lives on rocky shores and[n]coral reefs.
+F070_C	Rarely eaten
+F071_N	Sailfish
+F071_A	Basho-kajiki
+F071_D	Its dorsal fin looks like a banana leaf[n](basho), hence its Japanese name. The fin spreads[n]like a yacht's sail, so it's also called sailfish.
+F071_C	Salt-grilled, teriyaki
+F072_N	Goby
+F072_D	Eats worms and algae. In winter it digs a[n]burrow with several exits in the mud and lays its[n]eggs there. It lives for only one year.
+F072_C	Tempura
+F073_A	---
+F074_N	Ruby Snapper
+F074_D	Gathers on slopes that drop away from[n]deep-sea reefs. A meat eater that feeds on small[n]fish, shrimp, crab and squid. Known for its big eyes.
+F074_C	Sashimi, grilled
+F075_N	Porcupinefish
+F075_D	Its body is covered in long, strong[n]spines. It can swallow water and puff itself up into[n]a ball. Lives on shallow reefs and coral.
+F075_C	Not eaten
+F076_N	Lavender Snapper
+F076_D	Lives over fairly deep coastal reefs and[n]eats small fish, shrimp and crab. Has tiny teeth on[n]its tongue and a deeply forked tail fin.
+F076_C	Sashimi
+F077_N	Swimming Crab
+F077_D	The tips of its fourth pair of legs[n]are shaped like paddles, for swimming. Sometimes[n]caught when casting for whiting. Lives on beaches[n]and in bays.
+F077_C	Miso soup, salt-boiled
+F078_N	Kingfish
+F078_D	Once hooked, it runs to the very end and[n]never turns toward you. The ultimate fighter in both[n]speed and power. Comes around from summer to fall.
+F078_C	Delicious as sashimi
+F079_N	Halibut
+F079_D	"Halibut left, flounder right," the saying[n]goes, and its eyes are on the left. Chases live fish[n]around reefs and rocks. Best in winter.
+F079_C	Sashimi
+F080_N	Albacore
+F080_D	Roams warm seas. Known for its long[n]pectoral fins. Unusually for a tuna, it has little red[n]meat, so it isn't suited to sashimi or sushi.
+F080_C	Canned tuna
+F081_N	Parrotfish
+F081_D	Males are bluish and females reddish. It[n]looks tropical, but it lives fairly far north. Has a big[n]face and a small mouth full of teeth. Best in winter.
+F081_C	Sashimi
+F082_N	Wakashi
+F082_A	Yellowtail
+F082_D	Its name changes as it grows: wakashi,[n]inada, warasa, then buri (yellowtail). A wakashi is[n]over 30 cm. The tiny young are called mojako.
+F082_C	Sashimi, teriyaki
+F083_N	Inada
+F083_A	Yellowtail
+F083_D	Its name changes as it grows: wakashi,[n]inada, warasa, then buri (yellowtail). An inada is[n]about 40 cm. Fish for it at a depth of 20 to[n]50 m.
+F083_C	Sashimi, teriyaki
+F084_N	Warasa
+F084_A	Yellowtail
+F084_D	Its name changes as it grows: wakashi,[n]inada, warasa, then buri (yellowtail). A warasa is[n]about 70 cm. Roams coastal reefs in the fall.
+F084_C	Sashimi, teriyaki
+F085_N	Yellowtail
+F085_D	Its name changes as it grows. Over 10[n]kg, it's called buri, or yellowtail. Try trolling or[n]lures. Winter yellowtail is rich with fat and delicious.
+F085_C	Teriyaki, salt-grilled
+F086_N	Wrasse
+F086_A	Kyusen Wrasse
+F086_D	Eats anything and likes sand near rocks.[n]Males are bluish and called blue wrasse; females[n]are reddish and called red wrasse. Sleeps in the[n]sand at night.
+F086_C	Simmered, spicy marinade
+F087_N	Gurnard
+F087_D	The three lowest rays of its pectoral fins[n]are separate, so it can walk on the sea floor. At[n]dusk it hoots with its air bladder.
+F087_C	Salt-grilled, deep-fried
+F088_N	Ina Mullet
+F088_A	Mullet
+F088_D	Its name changes as it grows: ina, bora,[n]then todo. The young live in river mouths and fresh[n]water, and move to the deep offshore in fall.
+F088_C	Dried roe
+F089_N	Mullet
+F089_A	Mullet
+F089_D	The mullet's name keeps changing until[n]it's finally called todo. That's where the phrase[n]"todo no tsumari," meaning "in the end," comes[n]from.
+F089_C	Dried roe
+F090_N	Marbled Flounder
+F090_D	Prefers mud and sand. Its eyes[n]are on its right side. Females grow about twice[n]as big as males. Best in winter, and the tastiest[n]flounder of all.
+F090_C	Sashimi, chilled sashimi
+F091_N	Red Sea Bream
+F091_D	The "king of sea fish," red with[n]blue-green spots. Gathers around reefs. Crushes[n]shellfish and crustaceans with its strong teeth.
+F091_C	Sashimi, roasted head
+F092_N	Octopus
+F092_D	Lives in holes and hollows on coastal[n]reefs. Stays still by day, then comes out at night[n]to eat shrimp, crabs, shellfish and sea urchins.
+F092_C	Sashimi, vinegared
+F093_N	Sevenband Grouper
+F093_D	Lives in fairly deep, rocky coastal[n]waters. Very active at night. Eats shrimp, squid,[n]crab, small fish and more.
+F093_C	Hot pot, sake lees pickle
+F094_N	Purple Puffer
+F094_A	Shosai Puffer
+F094_D	Gulps water or air to swell its belly when[n]it senses danger. Its ovaries and liver are deadly[n]poisonous, so amateurs must never cook it.
+F094_C	Not eaten
+F095_N	Ocean Sunfish
+F095_D	With no tail fin, it can't swim very[n]actively. Eats jellyfish. Lays 300 million eggs. The[n]young look like puffers at first, then change shape.
+F095_C	Vinegared
+F096_N	Lionfish
+F096_D	Lives near the bottom of coastal reefs.[n]Touch the venomous spines on its back and you'll[n]feel terrible pain. Its wing-like fins are elegant.
+F096_C	Not eaten
+F097_N	Gnomefish
+F097_D	Gathers on the slopes of undersea[n]mountains at 300 to 500 m. Has sharp fangs in[n]both jaws. Eats small fish, squid and crustaceans.
+F097_C	Hot pot, salt-grilled
+F098_N	Mackerel Scad
+F098_D	Forms huge schools in midwater a little[n]way offshore. Use it as live bait for kingfish,[n]striped jack, amberjack, tuna and giant grouper.
+F098_C	Sashimi, minced raw
+F099_N	Large-eye Bream
+F099_D	Named for the single dark band that runs[n]through its eye. Lives on fairly deep reefs offshore.[n]Eats crustaceans and small bottom creatures.
+F099_C	Sashimi, salt-grilled
+F100_N	Dragonet
+F100_D	Lives on sand and mud from the shallows[n]to 100 m, south of Tokyo and Niigata. People[n]dislike it because it's slimy, but it tastes delicious.
+F100_C	Delicious as tempura
+F101_N	Blackfish
+F101_D	Lives on coastal reefs and eats seaweed[n]and small creatures. It normally stays near the[n]rocks, but anglers use chum to lure it up.
+F101_C	A little weedy in flavor
+F102_N	Barrelfish
+F102_D	Lives in deep midwater around rocky[n]bottoms. Eats crustaceans, squid and the like. Its[n]Japanese name means "eye bream," for its big eyes.[n]Has a round head.
+F102_C	Sashimi, teriyaki
+F103_N	Bigeye Tuna
+F103_D	Named for its big eyes. It roams the open[n]sea and dives fairly deep. Its meat is pink and soft.
+F103_C	Sashimi, sushi
+F104_N	Black Rockfish
+F104_D	A fish with big eyes, known as mebaru,[n]"wide eyes." Bears live young around February.[n]When the sea is rough, it stays quietly in the[n]shade of rocks.
+F104_C	Sweet-and-sour sauce
+F105_N	Giant Grouper
+F105_A	Longtooth Grouper
+F105_D	A huge fish you can catch from the[n]shore. Lives on reefs down to 50 m, and swims[n]around at night to feed. Eats small fish and squid.
+F105_C	Sashimi, hot pot
+F106_N	Spear Squid
+F106_D	The tip of its fins is pointed like the[n]head of a spear. Gathers in fairly deep coastal[n]waters. Moves quickly, at up to 50 km/h.
+F106_C	Salted squid, sashimi
+F107_N	Bullhead Shark
+F107_D	Its belly is reddish. It has one to three[n]big spines on its tail. They're venomous, so beware[n]of being stung. Eats worms, shrimp and crab.
+F107_C	Fish cake, stew
+F108_N	Moray Eel
+F108_D	Has a nasty temper and sharp teeth,[n]so its bite is very painful. Has no pectoral[n]or pelvic fins. By day it lurks in holes and cracks[n]in the rocks.
+F108_C	Broiled in sauce, tempura
+F109_N	Tonguefish
+F109_D	Lives on coastal sand and mud.[n]Hides in the sand all day, then ripples its body[n]and swims along the bottom at night. Eats worms,[n]shrimp and shellfish.
+F109_C	Fried in butter, meuniere
+F110_N	Monkfish
+F110_D	Has a giant head, but a small body[n]and tail. Hides in the sand, lures fish with the fake[n]bait on its back, and gulps them down. The boss[n]of the deep.
+F110_C	Hot pot, steamed liver
+F111_N	Spare
+F112_N	Spare

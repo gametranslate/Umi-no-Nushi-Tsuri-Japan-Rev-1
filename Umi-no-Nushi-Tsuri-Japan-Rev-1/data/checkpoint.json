@@ -1,0 +1,91 @@
+{
+ "last": {
+  "at": "2026-12-23T14:00:02",
+  "cmd": "progress --note v1.0 package built: four full-text audits and a 4-step audit done, 35 text fixes applied, guide and video data ready. Waiting for Human QA."
+ },
+ "note": "",
+ "web_done": 10,
+ "merged_batches": 2,
+ "history": [
+  {
+   "at": "2026-12-23T12:54:35",
+   "cmd": "graphics-check"
+  },
+  {
+   "at": "2026-12-23T12:54:37",
+   "cmd": "apply audit/full2_changes.tsv --tag full2"
+  },
+  {
+   "at": "2026-12-23T12:54:38",
+   "cmd": "readback build/readback.tsv"
+  },
+  {
+   "at": "2026-12-23T12:54:41",
+   "cmd": "graphics-check"
+  },
+  {
+   "at": "2026-12-23T12:54:42",
+   "cmd": "apply audit/full3_changes.tsv --tag full3"
+  },
+  {
+   "at": "2026-12-23T12:54:43",
+   "cmd": "readback build/readback.tsv"
+  },
+  {
+   "at": "2026-12-23T12:54:46",
+   "cmd": "graphics-check"
+  },
+  {
+   "at": "2026-12-23T12:54:47",
+   "cmd": "apply audit/full4_changes.tsv --tag full4"
+  },
+  {
+   "at": "2026-12-23T12:54:48",
+   "cmd": "readback build/readback.tsv"
+  },
+  {
+   "at": "2026-12-23T12:54:51",
+   "cmd": "graphics-check"
+  },
+  {
+   "at": "2026-12-23T12:55:04",
+   "cmd": "apply audit/full4flag_changes.tsv --tag full4"
+  },
+  {
+   "at": "2026-12-23T12:55:05",
+   "cmd": "apply audit/full4b_changes.tsv --tag full4b"
+  },
+  {
+   "at": "2026-12-23T12:55:07",
+   "cmd": "readback build/readback.tsv"
+  },
+  {
+   "at": "2026-12-23T12:55:09",
+   "cmd": "graphics-check"
+  },
+  {
+   "at": "2026-12-23T12:58:30",
+   "cmd": "readback build/readback.tsv"
+  },
+  {
+   "at": "2026-12-23T12:58:32",
+   "cmd": "graphics-check"
+  },
+  {
+   "at": "2026-12-23T13:15:32",
+   "cmd": "readback build/readback.tsv"
+  },
+  {
+   "at": "2026-12-23T13:15:34",
+   "cmd": "graphics-check"
+  },
+  {
+   "at": "2026-12-23T13:59:59",
+   "cmd": "handoff"
+  },
+  {
+   "at": "2026-12-23T14:00:02",
+   "cmd": "progress --note v1.0 package built: four full-text audits and a 4-step audit done, 35 text fixes applied, guide and video data ready. Waiting for Human QA."
+  }
+ ]
+}

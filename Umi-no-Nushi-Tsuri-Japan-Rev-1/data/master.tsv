@@ -1,0 +1,1245 @@
+id	scene	speaker	kind	jp	en	status	note
+T000	menu		menu	誰が釣りに[n]出かけますか?	Who will go fishing?	done	
+T001	menu		menu	誰の記録を[n]消しますか?	Whose record will you erase?	done	
+T002	menu		menu	[CD]の 記録を[n]消しますか?	Erase [CD]'s record?	done	
+T003	menu		menu	弟姉父母年齢才最初から始める	Brother Sister Father Mother Age New Game	done	ui: nhãn màn chọn file
+T004	menu		menu	一郎	Ichiro	done	
+T005	menu		menu	真理	Mari	done	
+T006	menu		menu	勝洋	Katsuhiro	done	
+T007	menu		menu	好江	Yoshie	done	
+T008	menu		menu	  はじめる  記録を消す	Start Erase a record	done	ui: bố cục menu
+T009	menu		menu	はいいいえ	Yes No	done	
+T013	menu		menu	釣果最長釣率利用生活	Caught|Record|Rate|Dishes:|Habits:	done	ui: bố cục menu
+T014	menu		menu	釣りノートもくじ防波堤砂浜磯沿岸沖島外洋離島	Fishing Notes|Contents|Breakwater Beach Rocky Shore Inshore Near Isle Open Sea Far Isle	done	ui: bố cục menu
+T015	place		location	防波堤	Breakwater	done	
+T016	place		location	 砂浜	Beach	done	
+T017	place		location	  磯	Rocky Shore	done	
+T018	place		location	 沿岸	Inshore	done	ui: bố cục menu
+T019	place		location	 沖島	Near Isle	done	ui: bố cục menu
+T020	place		location	 外洋	Open Sea	done	
+T021	place		location	 離島	Far Isle	done	
+T022	menu		menu	順位名前記録	Rank Name Record	done	
+T023	records		menu	  クロダイ大会	Black Sea Bream Tournament	done	audit2: F2: tên, thuật ngữ, từ vựng thống nhất
+T024	records		menu	  シロギス大会	Whiting Tournament	done	
+T025	records		menu	  メジナの記録	Blackfish Records	done	
+T026	records		menu	 イカ釣りの記録	Squid Records	done	
+T027	records		menu	   スズキ大会	Sea Bass Tournament	done	
+T028	records		menu	   カジキ大会	Marlin Tournament	done	
+T029	records		menu	   クエの記録	Grouper Records	done	
+T030	names		name	弘樹	Hiroki	done	
+T031	names		name	三平	Sanpei	done	
+T032	names		name	義平	Gihei	done	
+T033	names		name	富蔵	Tomizo	done	
+T034	names		name	寿次	Toshiji	done	
+T035	names		name	七郎	Shichiro	done	
+T036	names		name	音吉	Otokichi	done	
+T037	names		name	忠吉	Chukichi	done	
+T038	names		name	小次郎	Kojiro	done	
+T039	names		name	大五郎	Daigoro	done	
+T040	names		name	弥吉	Yakichi	done	
+T041	names		name	東作	Tosaku	done	
+T042	names		name	安太郎	Yasutaro	done	
+T043	names		name	団次	Danji	done	
+T044	names		name	拓助	Takusuke	done	
+T045	names		name	銀之助	Ginnosuke	done	
+T046	names		name	民次郎	Tamijiro	done	
+T047	names		name	聰次郎	Sojiro	done	
+T048	names		name	信吉郎	Shinkichi	done	
+T049	names		name	波介	Namisuke	done	
+T050	names		name	貞次郎	Teijiro	done	
+T051	names		name	春吉	Harukichi	done	
+T052	names		name	小梅	Koume	done	
+T053	names		name	富士太郎	Fujitaro	done	
+T054	names		name	時貞	Tokisada	done	
+T055	names		name	喜太郎	Kitaro	done	
+T056	names		name	忠治	Chuji	done	
+T057	names		name	金太郎	Kintaro	done	
+T058	names		name	春雄	Haruo	done	
+T059	names		name	菊次	Kikuji	done	
+T060	names		name	英樹	Hideki	done	
+T061	names		name	長生	Nagao	done	
+T062	letters		letter	海野町  波野港	Namino Port, Unno Town	done	
+T063	letters		letter	前略 この度は、海のぬし釣り[n]を最後まで 遊んでいただき[n]ありがとうございます。[n]海を愛する人は 私の友達。[n]大好きです。    かしこ	Dear friend,[n]thank you for playing Umi no Nushi Tsuri all the[n]way to the end. Anyone who loves the sea is a[n]friend of mine. I love you all.[n]Yours truly	done	
+T064	letters		letter	大海原  龍宮城	Dragon Palace, Great Ocean	done	ui: thư, phong bì: vừa khung
+T065	letters		letter	乙姫	Princess Otohime	done	
+T066	letters		letter	           感謝状[n]いつも 私たちをかわいがって[n]くれて ありがとう。[n]これからも なかよくして[n]くださいね。    動物組合	LETTER OF THANKS[n]Thank you for always being so kind to us. Please[n]stay our friend from now on, too.[n]The Animals' Union	done	
+T067	letters		letter	海野町  愛の浜	Ai Beach, Unno Town	done	
+T068	letters		letter	ウミガメ	Sea Turtle	done	
+T069	letters		letter	       優良釣師認定証[n]釣師としての マナーを守り[n]我々を見事だまし 釣り上げる[n]貴方の技術を評価し 優良釣師[n]と認定します。   魚類組合	MASTER ANGLER CERTIFICATE[n]You kept good fishing manners, and still tricked us[n]and reeled us in. In recognition of your skill, we[n]hereby certify you as a Master Angler.[n]The Fishes' Union	done	
+T070	letters		letter	大海原  沖の底	Ocean Floor, Great Ocean	done	ui: thư, phong bì: vừa khung
+T071	letters		letter	イシダイ	Striped Knifejaw	done	
+T072	system		dialogue	記録していたゲームが[n]消えてしまいました。	Your saved game has been lost.	done	
+T073	system		dialogue	ボタンを押して下さい。[n]ゲームを初期化して[n]はじめます。	Please press a button. The game will be[n]initialized and started.	done	ui14: không dồn khoảng trống vào một dòng
+T074	menu		menu	家族の伝言板	Family Message Board	done	
+T078	menu		menu	決定	OK	done	
+T079	menu		menu	改行	Enter	done	ui: nhãn xuống dòng thống nhất
+T080	newspaper		news	[D8]大会[n]5尾合計[DA]㎝	[D8][n]5 fish: [DA] cm	done	
+T081	newspaper		news	大会本部で検査の結果、[CD][n]選手が2位に[DA]㎝の差をつけ[n]見事、トップにおどり出た。	After judging at tournament headquarters,[n][CD] snatched the top spot, [DA] cm[n]ahead of second place!	done	
+T082	newspaper		news	シロギス[n]数釣り[DA]尾	Whiting Contest[n][DA] fish	done	
+T083	newspaper		news	町長杯争奪シロギス数釣り大会が[n]開催され、[CD]さんが[DA]尾[n]釣り上げて町長杯を手中にした。	At the Mayor's Cup whiting contest, [CD][n]landed [DA] fish and took home the cup.	done	
+T084	newspaper		news	カジキ大会[n]最高記録[DA]㎝	Marlin Record[n][DA] cm	done	
+T085	newspaper		news	[CD]さんが、壮絶なバトルの[n]結果[DA]㎝のカジキを釣り上げた。[n][D3]のサオを使用。	After an epic battle, [CD] landed a[n][DA] cm marlin. Rod used: [D3].	done	textfit: giữ số đi cùng đơn vị
+T086	newspaper		news	[D8][n]新記録[DA]㎝	[D8][n]Record: [DA] cm	done	
+T087	newspaper		news	[CD]氏が[DA]㎝のメジナを[n]上げた。ポイントは[DB]。[n]大物に大喜びで ハイポーズ。	[CD] landed a [DA] cm blackfish. The[n]spot: [DB]. The angler struck a victory pose[n]with the prize catch.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T088	newspaper		news	[CD]氏が[DA]㎝のモロコを[n]上げた。ポイントは[DB]。[n]ガツンとヒット。大物にびっくり。	[CD] landed a [DA] cm giant grouper. The[n]spot: [DB]. Bam, a strike! Everyone was[n]stunned by its size.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T089	newspaper		news	イカ釣り[n]記録更新[DA]尾	Squid Record[n][DA] squid	done	
+T090	newspaper		news	イカ釣り好調。入れ掛かりで乗り[n]まくり、[CD]さんは最高記録[n]の[DA]尾を釣り上げた。	Squid are biting well, one after another![n][CD] landed a record [DA].	done	
+T098	newspaper		news	[DB][n][D8]好調	[DB][n][D8]: hot	done	audit1: F1: đúng nghĩa JP, trật tự tiêu đề báo
+T099	newspaper		news	[DB][n][D8]堪能	[DB][n][D8]: great	done	audit1: F1: tiêu đề báo 2 dòng
+T100	newspaper		news	[DB][n][D8]順調	[DB][n][D8]: good	done	audit1: F1: đúng nghĩa JP, trật tự tiêu đề báo
+T101	newspaper		news	[DB][n][D8]	[DB][n][D8]	done	
+T102	newspaper		news	ユラユラ落ちる仕掛けが食い気を[n]誘う。底についたら、軽く竿を[n]フワァとあおって、また沈める。	A slowly sinking rig whets their appetite. Once it hits[n]the bottom, lift your rod gently, then let it sink again.	done	
+T104	newspaper		news	ミャク釣りでは、オモリを底に[n]つけ、トントントンと仕掛けを[n]動かしては止め、アナゴを誘う。	Fish by feel: let the sinker touch bottom, tap-tap-tap[n]the rig, then hold it still to tempt the conger eels.	done	
+T106	newspaper		news	岩礁の穴や、ブロックの間に潜み[n]目の前のエサに食いつく。穴に[n]潜る前に、すばやくぬき上げる。	They lurk in holes in the reef and between blocks,[n]and grab bait in front of them. Pull up fast before[n]they dive in.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T108	newspaper		news	ベタ底を釣るので、水深を測り[n]ウキ下を調節する。コマセを入れ、[n]仕掛けをその中に投入する。	Fish right on the bottom: sound the depth and set[n]your float. Scatter chum and drop your rig into it.	done	
+T110	newspaper		news	表層近くを、回遊する魚なので、[n]コマセをまいて、サヨリを近く[n]まで寄せて釣る。エサはオキアミ。	Halfbeak roam near the surface. Scatter chum to draw[n]them in close before you fish. Use krill for bait.	done	
+T112	newspaper		news	防波堤でポピュラーな釣り。[n]アジ、サバ。それでいて味がいい。[n]数釣りも楽しめる人気魚。	Everyone's favorite breakwater fishing: horse[n]mackerel and mackerel! Tasty, popular, and you can[n]catch plenty.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T114	newspaper		news	波の静かな、ナギの日にメバル[n]は活動する。夕まずめから夜に[n]よく釣れる。別名「春告魚」	Rockfish are active on calm days with gentle waves.[n]They bite from dusk into the night. They're called[n]"heralds of spring."	done	
+T116	newspaper		news	鋭い歯を持つ、獰猛な魚。エサに[n]生きたアジ、サバを使う。ハリスは[n]切られない為にワイヤーを使う。	A ferocious fish with sharp teeth. Use live horse[n]mackerel or mackerel. A wire leader keeps it from[n]cutting your line.	done	
+T118	newspaper		news	潮と潮がぶつかるところ、潮通し[n]がよいところがポイント。冬場の[n]人気魚、酒の肴にピッタリ。	Fish where currents meet and the tide runs well. A[n]popular winter fish, and perfect with a cup of sake.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T120	newspaper		news	砂浜で豪快に投げる釣り。砂地に[n]できる、ヨブに沿ってシロギスは[n]泳ぎまわる。ヨブがポイント。	Cast far from the beach! Whiting swim along the[n]troughs in the sand, so aim for those.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T122	newspaper		news	海のルアーフィッシング。[n]ロッドワークは必要ない。同じ[n]スピードでリトリーブしよう。	Lure fishing in the sea. There's no need for fancy rod[n]work. Just retrieve at a steady speed.	done	
+T124	newspaper		news	夜行性の魚だが、海が濁ったり[n]すると、日中でもよく釣れる。[n]ヨブやカケアガリがポイント。	A nocturnal fish, but it also bites by day when the[n]sea is murky. Try the troughs and the drop-offs.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T126	newspaper		news	ビギナーにおすすめのハゼ釣り。[n]ウロコを取って、頭を落とし[n]背開きにして、テンプラにする。	Goby fishing, perfect for beginners! Scale them, cut[n]off the heads, open up the back and make tempura.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T128	newspaper		news	投げ込んだら、ときどき引いて[n]掛かっているか見る。重みを感じ[n]たら大きくあわせ、素早く巻く。	Cast it out and pull now and then to see if one is on.[n]When it feels heavy, strike hard and reel in fast.	done	
+T130	newspaper		news	シロギスと同じようなところで[n]釣れる。仕掛けが底をはうと[n]メゴチばかり釣れる。	You can catch them in the same spots as whiting.[n]Drag your rig along the bottom and you'll get nothing[n]but dragonets.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T132	newspaper		news	イカの切り身を、カニ網に縛り[n]つけ投げる。カニの足が網に[n]からみつき外れなくなる。	Tie strips of squid to a crab net and cast it. The[n]crabs get tangled in the mesh and can't escape.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T134	newspaper		news	磯で家族で楽しむ釣り。海藻の多[n]い、海底が変化しているところ[n]がポイント。コマセで寄せる。	Fun for the whole family on the rocky shore. Fish[n]where there's lots of seaweed and the bottom[n]changes. Use chum.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T136	newspaper		news	メジナ好食い。他外道多数大釣り。[n]女性にも釣れちゃう食いっぷり。[n]抜群の引き味が、楽しめる。	Blackfish are biting! Plenty of other fish, too. Even[n]beginners can catch them, and the pull is superb.	done	
+T138	newspaper		news	色のきれいなヒョウキン者。特に[n]冬場は美味の人気魚。起伏が激し[n]く海藻が多いところがポイント。	A pretty, playful fish and a tasty winter favorite.[n]Fish where the bottom is rugged and thick with[n]seaweed.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T140	newspaper		news	磯の王者、イシダイ。大物を求め[n]釣り人が荒磯にいどむ。潮表が[n]絶好のポイント。磯のヘチ際。	The striped knifejaw, king of the shore! Anglers[n]brave wild rocks for a big one. Fish at the foot of[n]wave-beaten rocks.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T142	newspaper		news	岩礁帯の底近くにすみ、サザエ、[n]フジツボ、トコブシ、カニなどを、[n]クチバシの様な歯で噛み砕く。	Lives near the reef bottom. Its beak-like teeth crush[n]turban shells, barnacles, abalone and crabs.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T144	newspaper		news	カワハギは底近くの、岩礁帯や[n]海藻の多いところがポイント。[n]エサ取り名人、アワセが難しい。	Filefish favor reef bottoms and spots thick with[n]seaweed. Master bait thieves, they're tricky to hook.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T146	newspaper		news	小さな口でエサを噛み切る、エサ[n]取り名人。背ビレや尻ビレに毒が[n]あるから注意。引きは抜群。	A bait thief that nibbles with its tiny mouth. Beware of[n]its venomous dorsal and anal spines. Great pull!	done	ui16: ui16: báo câu cá lấp đầy dòng
+T148	newspaper		news	群れに当たれば数釣りが、楽しめ[n]る。晴れの日は食いが悪い。曇りか[n]小雨、夜釣りに向いている。	Find a school and you'll catch plenty. They bite poorly[n]in fine weather. Go on a cloudy or drizzly day, or fish[n]at night.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T150	newspaper		news	魚料理でおなじみのアマダイ釣り[n]起伏の多い釣り場なので、タナを[n]ときどき とりなおすこと。	Tilefish, a favorite on the table! The bottom here[n]goes up and down a lot, so keep checking your depth.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T152	newspaper		news	ファン待望!冬の使者。ヤリイカ[n]底近くで、段をつけるように[n]しゃくり上げ20ｍまで探る。	Spear squid, winter's messengers, are here! Jig up in[n]steps from the bottom, and search the first 20 m.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T154	newspaper		news	底すれすれをエサが流れるように[n]する。コチがクックッときたら[n]食い込ませ、大きくあわせる。	Let your bait drift just above the bottom. When a[n]flathead tugs, let it bite down, then strike hard.	done	
+T156	newspaper		news	グルメの憧れ「ヒラメの縁側」[n]早あわせは禁物。アタリがきても[n]じっと我慢。相手が引き込むまで。	Gourmets adore halibut fin meat! Don't strike too[n]early. Sit tight until the fish pulls the line down.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T158	newspaper		news	チダイの大物を釣らせますよ![n]タナで寄せエサを軽くひと振り。[n]誘いはサオをゆっくりあおる。	Big crimson sea bream, coming right up! Shake out[n]your chum at the right depth, then slowly lift your rod[n]to tempt them.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T160	newspaper		news	マダイ本番突入。仕掛けが底に[n]ついたら、糸ふけを取る。誘いは[n]サオを立て、仕掛けを動かす。	Red sea bream season is here! When your rig hits the[n]bottom, take up the slack. Raise your rod to move[n]the rig.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T162	newspaper		news	深場の釣り。キンメダイ。[n]深紅の魚体が深海から次々と[n]上がってくる。鍋、刺し身よし。	Deep-sea fishing for alfonsino! Bright red fish come up[n]one after another. Good for hot pot and sashimi.	done	
+T164	newspaper		news	引き味豪快。海のスプリンター。[n]オキアミで狙うもよし、生きエサ[n]ルアー釣りでもよし。刺し身極上。	A thrilling pull from the sprinter of the sea! Use krill,[n]live bait or lures. It makes superb sashimi.	done	
+T166	newspaper		news	アコウダイ、良型オンパレード。[n]深場の岩礁帯のカケアガリが[n]ポイント。起伏にあわせて底立ち。	Fine red rockfish, one after another! Fish the slopes[n]of deep reefs, and follow the bottom up and down.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T168	newspaper		news	大型なら、深場を狙え。[n]海底の起伏にあわせて、底立ちを[n]する。岩礁帯の底層がポイント。	For a big one, try the deep. Follow the rise and fall of[n]the sea floor. The bottom of the reef is the spot.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T170	newspaper		news	ルアー釣り、ゲーム・フィッシュ[n]人気急上昇。ルアーはナブラの[n]端を狙い、ハイスピードで巻く。	Lure fishing for game fish is booming! Cast at the[n]edge of the feeding school and reel in at high speed.	done	
+T172	newspaper		news	スポーツフィッシング人気急上昇[n]日本沿岸でも200キロ以上の[n]大物が上がっている。	Sport fishing is booming! Giants of over 200 kg are[n]being landed, even off the coast of Japan.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T174	newspaper		news	コマセで群れを集めて、付けエサ[n]をその中に投入する。魚を散らさ[n]なければ、数釣りも楽しめる。	Gather the school with chum and drop your bait into[n]it. Keep the fish together and you'll catch plenty.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T176	newspaper		news	ヒラマサ元気!海のスプリンター[n]サオ先がググと突き刺さる。この[n]アタリがたまらない。味も一級品	Kingfish are on the move! These sprinters yank your[n]rod tip straight down. What a thrill! And they taste[n]first-rate, too.	done	ui16: ui16: báo câu cá lấp đầy dòng
+T178	newspaper		news	高級魚、シマアジ。コマセの中に[n]仕掛けを入れ、海底をはわせる[n]ようにする。何といっても刺し身。	The prized striped jack! Put your rig in the chum and[n]drag it along the bottom. Nothing beats the sashimi.	done	
+T180	newspaper		news	ブリ好調持続。寒ブリの食味は[n]最高。刺し身、ブリの照り焼き。[n]アタリは一気にグウッと引き込む	Yellowtail are still biting! They taste best in winter, as[n]sashimi or teriyaki. They pull you down in one big tug.	done	
+T182	place		location	防波堤	Breakwater	done	
+T183	place		location	砂浜	Beach	done	
+T184	place		location	磯	Rocky Shore	done	
+T185	place		location	沿岸	Inshore	done	ui: bố cục menu
+T186	place		location	沖島	Near Isle	done	ui: bố cục menu
+T187	place		location	外洋	Open Sea	done	
+T188	place		location	離島	Far Isle	done	
+T189	dialog		dialogue	[CD]は[n]釣りを始めた。	[CD] started fishing.	done	
+T190	dialog		dialogue	[CD]は[n]釣りを止めた。	[CD] stopped fishing.	done	
+T191	dialog		dialogue	ここでは 釣れない。	Nothing will bite here.	done	
+T192	dialog		dialogue	コマセを まかないと[n]釣れない。	You can't catch fish without chum.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T193	dialog		dialogue	泳いでいるときは[n]釣りができない。	You can't fish while swimming.	done	
+T194	dialog		dialogue	ここでは釣りができない。	You can't fish here.	done	
+T195	dialog		dialogue	サオを選んでいない。	You haven't chosen a rod.	done	
+T196	dialog		dialogue	ウキを選んでいない。	You haven't chosen a float.	done	
+T197	dialog		dialogue	ハリを選んでいない。	You haven't chosen a hook.	done	
+T198	dialog		dialogue	オモリを選んでいない。	You haven't chosen a sinker.	done	
+T199	dialog		dialogue	ルアーがついていない。	There is no lure on the line.	done	
+T200	dialog		dialogue	ギジバリがついていない。	There is no fly on the line.	done	
+T201	dialog		dialogue	シカケがついていない。	There is no rig on the line.	done	
+T202	dialog		dialogue	エサがついていない。	There is no bait on the hook.	done	
+T203	dialog		dialogue	磯アミがいっぱいで[n]釣りができない。	Your keep net is full. You can't fish.	done	
+T204	dialog		dialogue	クーラーがいっぱいで[n]釣りができない。	Your cooler is full. You can't fish.	done	
+T205	dialog		dialogue	陸では 船釣りができない。	You can't go boat fishing on dry land.	done	
+T206	dialog		dialogue	クルーザーでないと[n]トローリングができない。	You can only troll from a cruiser.	done	
+T207	dialog		dialogue	[D5]を食べた。	You ate the [D5].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T208	dialog		dialogue	体力が [DA]回復した。	You recovered [DA] stamina.	done	
+T209	dialog		dialogue	最大体力まで[n]あと [DA]です。	You are [DA] short of full stamina.	done	
+T210	dialog		dialogue	体力が、全部回復した。	Your stamina is fully restored.	done	
+T211	dialog		dialogue	これ以上食べきれない。	You can't eat another bite.	done	
+T212	dialog		dialogue	[D8]を[n]焼いてたべた。	You grilled the [D8] and ate[n]it.	done	ui14: không dồn khoảng trống vào một dòng
+T213	dialog		dialogue	食べ物を持っていない。	You have no food.	done	
+T214	dialog		dialogue	[D8]の毒で[n]力つきてしまった。	[D8] poison! You collapsed.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T215	dialog		dialogue	泳いでいるときは[n]食事ができない。	You can't eat while swimming.	done	
+T216	dialog		dialogue	[D5]を飲んだ。	You drank the [D5].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T217	dialog		dialogue	空の水筒です。	The canteen is empty.	done	
+T218	dialog		dialogue	ゴクゴクゴク・・・[n]おいしー	Gulp, gulp, gulp... Ahh, that's good!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T219	dialog		dialogue	パクパクパク・・・[n]おいしー	Munch, munch, munch... Mmm, that's good!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T220	dialog		dialogue	[D6]は[n]ここでは使えない。	You can't use the [D6][n]here.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T221	dialog		dialogue	今は使えない。	You can't use that now.	done	
+T222	dialog		dialogue	カヌーを水に浮かべた。	You put the canoe in the water.	done	
+T223	dialog		dialogue	[CE]を[n][DA]匹見つけた。	You found [CE] (x[DA])!	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T224	dialog		dialogue	[CE]を[n][DA]コ見つけた。	You found [CE] (x[DA])!	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T225	dialog		dialogue	何も見つからない。	You found nothing.	done	
+T226	dialog		dialogue	カヌーは今使っている。	You are using the canoe now.	done	
+T227	dialog		dialogue	磁石の針が [D7]を指した。	The compass needle pointed [D7].	done	
+T228	dialog		dialogue	針が動かなくなった。	The needle stopped moving.	done	
+T229	dialog		dialogue	[D5]を見つけた。	You found [D5]!	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T230	dialog		dialogue	道具を持っていない。	You have no tools.	done	
+T231	dialog		dialogue	泳いでいるときは[n]道具を使えない。	You can't use tools while swimming.	done	
+T232	dialog		dialogue	ここでは、カヌーを水に[n]浮かべられない。	You can't put the canoe in the water here.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T233	dialog		dialogue	泳いでいるときは[n]カヌーに乗れない。	You can't board the canoe while swimming.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T234	dialog		dialogue	[CE]を見つけたが[n]これ以上 持てません。	You found [CE], but have no[n]room.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T235	dialog		dialogue	東	east	done	
+T236	dialog		dialogue	西	west	done	
+T237	dialog		dialogue	南	south	done	
+T238	dialog		dialogue	北	north	done	
+T239	dialog		dialogue	音楽を ステレオに[n]しました。	The music is now in stereo.	done	
+T240	dialog		dialogue	音楽を モノラルに[n]しました。	The music is now in mono.	done	
+T241	dialog		dialogue	救命胴衣です。[n]海に落ちても 大丈夫。	It's a life jacket. You'll be fine even if you[n]fall in the sea.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T242	dialog		dialogue	磯タビです。磯場で[n]すべらず 転ばない。	These are rock boots. They keep you from[n]slipping on the rocks.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T243	dialog		dialogue	皮手袋です。魚のトゲや[n]岩でけがをしないように。	These are leather gloves. They protect[n]your hands from fish spines and rocks.	done	
+T244	dialog		dialogue	ヘッドライトです。[n]夜釣りに 必要です。	It's a headlight, for fishing at night.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T245	dialog		dialogue	ギャフです。大きな魚を[n]引き上げます。	It's a gaff. Use it to haul up big fish.	done	
+T246	dialog		dialogue	クジラのヒゲです。[n]バネのような弾力です。	A whale's whisker. It flexes like a spring.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T247	dialog		dialogue	宝箱の カギです。	It's the key to a treasure chest.	done	
+T248	dialog		dialogue	[D6]を[n]手に入れた。	You got the [D6].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T249	dialog		dialogue	[D6]です。	It's the [D6].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T250	dialog		dialogue	潮に流されて 遭難して[n]しまいますよ。	The current could leave you lost at sea.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T251	dialog		dialogue	泳いでいるときは[n]磯アミの中を見られない。	You can't check the net while swimming.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T252	dialog		dialogue	泳いでいるときは[n]クーラーを見られない。	You can't look in the cooler while swimming.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T253	dialog		dialogue	お泊まりには お金を[n][DA]円 いただきますが	A night's stay will cost you [DA] yen. Is[n]that all right?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T254	dialog		dialogue	どうぞ ごゆっくり。	Please make yourself at home.	done	
+T255	dialog		dialogue	それは 残念ですね。	Oh, that's a shame.	done	
+T256	dialog		dialogue	この度は ありがとう[n]ございました。	Thank you very much for staying with us.	done	
+T257	dialog		dialogue	お金がないのか![n]しょうがないねえ!	You've got no money? Oh, all right, then!	done	full2: audit toàn văn lượt 2
+T258	dialog		dialogue	よろしいですか?	Is that all right?	done	
+T259	dialog		dialogue	お客さん、朝ですよ。[n]起きてください。	It's morning! Time to wake up, dear guest.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T260	dialog		dialogue	いらっしゃいませ![n]何を、お探しですか?	Welcome! What are you looking for?	done	
+T261	dialog		dialogue	どれに しましょうか?	Which one would you like?	done	
+T262	dialog		dialogue	これ以上 持つことは[n]できません。	You can't carry any more.	done	
+T263	dialog		dialogue	クーラーは 今持っている[n]じゃないですか!	But you already have that cooler with you!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T264	dialog		dialogue	今持っているクーラー[n]よりも 小さいですよ。	That's smaller than the cooler you have.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T265	dialog		dialogue	[D6]はすでに[n]持っていますよ。	You already have the[n][D6].	done	
+T266	dialog		dialogue	ハリは それ以上[n]持てません。	You can't carry any more of those hooks.	done	
+T267	dialog		dialogue	コマセは それ以上[n]持てません。	You can't carry any more chum.	done	
+T268	dialog		dialogue	ほかに ございませんか?	Will there be anything else?	done	
+T269	dialog		dialogue	お金が 足らないけれど。	You don't have enough money.	done	
+T270	dialog		dialogue	1本だけだぞ![n]大事に使えよ。	Just the one, then! Take good care of it.	done	
+T271	dialog		dialogue	[DA]円 いただきますが[n]よろしいですか?	That will be [DA] yen. Is that all right?	done	
+T272	dialog		dialogue	これと同じ ルアーを[n]すでに 持っていますよ。	You already have the same lure.	done	
+T273	dialog		dialogue	これと同じ ギジバリを[n]すでに 持っていますよ。	You already have the same fly.	done	
+T274	dialog		dialogue	[D1]は9本以上[n]持てません。	[D1]: You can only carry[n]nine.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T275	dialog		dialogue	[D2]は[n]すでに 持っていますよ。	You already have the[n][D2].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T276	dialog		dialogue	[D3][n]は 持っていますよ。	You already have the[n][D3].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T277	dialog		dialogue	いらっしゃいませ![n]わたしの 竿は最高だよ。	Welcome! My rods are the finest around.	done	
+T278	dialog		dialogue	[CE]は9個以上[n]持てません。	[CE]: You can only carry[n]nine.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T279	dialog		dialogue	[D1]は[n]すでに 持っていますよ。	You already have the[n][D1].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T280	dialog		dialogue	お金がないのか。[n]しょうがないねえ!	You've got no money? Oh, all right, then!	done	full2: audit toàn văn lượt 2
+T281	dialog		dialogue	何をあげますか?	What will you give away?	done	
+T282	dialog		dialogue	ありがとう。	Thank you.	done	
+T283	dialog		dialogue	大切に使ってよ。	Take good care of it, okay?	done	
+T284	dialog		dialogue	大切に使ってね。	Take good care of it, will you?	done	
+T285	dialog		dialogue	大切に使うのよ。	Take good care of it, dear.	done	
+T286	dialog		dialogue	大切に使うんだぞ。	Take good care of it, you hear?	done	
+T287	dialog		dialogue	これはあげられない。	You can't give this away.	done	
+T288	dialog		dialogue	これ以上 持つことは[n]できないようです。	It looks like they can't carry any more.	done	
+T289	dialog		dialogue	同じ物を すでに[n]持っているようです。	They already seem to have the same thing.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T290	dialog		dialogue	[D3][n]を あげますか?	Give away the [D3]?	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T291	dialog		dialogue	[CF][n]を あげますか?	Give away the [CF]?	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T292	dialog		dialogue	[D2]を[n]あげますか?	Give away the [D2]?	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T293	dialog		dialogue	あげられる サオを[n]持っていません。	You have no rod you can give away.	done	
+T294	dialog		dialogue	ルアーを持っていません。	You have no lures.	done	
+T295	dialog		dialogue	ウキ・アミ・カゴを[n]持っていません。	You have no floats, nets or baskets.	done	
+T296	dialog		dialogue	釣れているじゃないか![n]磯アミの中の 魚全部で	You've caught some, I see! For all the fish[n]in your keep net...	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T297	dialog		dialogue	[DA]円 になるけど[n]売ってくれるかい?	I'll give you [DA] yen. Will you sell them?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T298	dialog		dialogue	ありがとうございました。	Thank you very much.	done	
+T299	dialog		dialogue	それは 残念だなあ!	Aw, that's too bad!	done	
+T300	dialog		dialogue	魚が 釣れていない[n]ようですけれど!	It doesn't look like you've caught any fish!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T301	dialog		dialogue	お祝いに アンコウ鍋を[n]みんなで 食べましょう。	Let's have monkfish hot pot to celebrate!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T302	dialog		dialogue	クロマグロのカブト焼きを[n]早く家族に 食べさせて[n]あげてください。	Hurry and treat your family to some roast[n]bluefin tuna head.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T303	dialog		dialogue	釣れているじゃないか![n]クーラーの 魚全部で	You've caught some, I see! For all the fish[n]in your cooler...	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T304	dialog		dialogue	だめだめ 救命胴衣が[n]なくちゃ。[n]船から落ちたら大変だぞ。	No, no, not without a life jacket. It'd be a[n]disaster if you fell overboard.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T305	dialog		dialogue	船賃は[DA]円です。[n]船に乗るかい。	The fare is [DA] yen. Are you getting[n]on?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T306	dialog		dialogue	それは 残念だな。	That's too bad.	done	
+T307	dialog		dialogue	出港しますよ。[n]船から落ちないようにね。	We're leaving port. Don't fall overboard!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T308	dialog		dialogue	お金がないのか。[n]しょうがないねえ![n]乗った乗った 出港するぞ。	You've got no money? Oh, all right, then![n]Get on, get on! We're leaving port.	done	full2: audit toàn văn lượt 2
+T309	dialog		dialogue	お金が無くて 釣り船を[n]売ってしまったんだ。	I was broke, so I sold my fishing boat.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T310	dialog		dialogue	この船は 沿岸までしか[n]出られないんだ。[n]イカ釣りでも どうだい。	This boat can only go inshore. How about[n]some squid fishing?	done	ui: bố cục menu
+T311	dialog		dialogue	りっぱな 釣り船だろ。[n]やっと 買えたんだ。	Isn't she a fine fishing boat? I finally[n]managed to buy her.	done	
+T312	dialog		dialogue	クルーザーを[n]売ってしまったんだ。	I had to sell my cruiser.	done	
+T313	dialog		dialogue	この釣り船で 外洋に[n]釣りに出かけられるよ。[n]キンメダイが 面白いぞ。	With this fishing boat you can reach the[n]open sea. The alfonsino are great fun!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T314	dialog		dialogue	あこがれの クルーザーを[n]ついに 手に入れたぞ。	I finally got the cruiser of my dreams!	done	
+T315	dialog		dialogue	トローリングで カジキに[n]挑戦できるよ。	Now you can troll and take on the marlin!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T316	dialog		dialogue	[D9]が[n]現われた!	[D9] appeared!	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T317	dialog		dialogue	食べ物は 残っていない。	You have no food left.	done	
+T318	dialog		dialogue	どうする?	What will you do?	done	
+T319	dialog		dialogue	  力一杯 踏みつけた!	You stomped with all your might!	done	
+T320	dialog		dialogue	  力一杯 石を投げた!	You threw a stone with all your might!	done	
+T321	dialog		dialogue	  力一杯 ぶんなぐった!	You punched with all your might!	done	
+T322	dialog		dialogue	  力一杯 銛でついた!	You thrust the harpoon with all your might!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T323	dialog		dialogue	  力一杯 立ち向かった!	You stood your ground with all your might!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T324	dialog		dialogue	  必死に 逃げた!	You ran for your life!	done	
+T325	dialog		dialogue	[D9]の反撃!	[D9] strikes back!	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T326	dialog		dialogue	[D9]の攻撃!	[D9] attacks!	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T327	dialog		dialogue	[D9]が 打ち寄せた!	[D9] came crashing in!	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T328	dialog		dialogue	[D9]を 倒した。	You defeated the [D9].	done	full1: audit toàn văn lượt 1
+T329	dialog		dialogue	[D9]が おさまった。	The [D9] has calmed down.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T330	dialog		dialogue	[D9]に[n]捕まった。	[D9] caught you.	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T331	dialog		dialogue	[D9]は[n]追って来なかった。	[D9] did not follow you.	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T332	dialog		dialogue	[D9]に[n]やられてしまった。	[D9] finished you off.	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T333	dialog		dialogue	[D9]に[n]のまれてしまった。	[D9] swallowed you up.	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T334	dialog		dialogue	[DA]ポイントの[n]ダメージを受けた。	You took [DA] damage.	done	
+T335	dialog		dialogue	[DA]ポイントの[n]ダメージを与えた。	You dealt [DA] damage.	done	
+T336	dialog		dialogue	最大体力が 一つふえて[n][DA]になった。	Your maximum stamina rose to [DA]!	done	full2: audit toàn văn lượt 2
+T337	dialog		dialogue	[DA]ポイント 力をつけた。	You gained [DA] experience.	done	full2: audit toàn văn lượt 2
+T338	dialog		dialogue	かわされて しまった。	It dodged you.	done	
+T339	dialog		dialogue	寄せエサを 持っていた。	It was carrying some chum.	done	
+T340	dialog		dialogue	はりを1本 持っていた。	It was carrying one hook.	done	
+T341	dialog		dialogue	[D8]を[n]1匹 盗まれた。	A fish was stolen: [D8]	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T342	dialog		dialogue	[CD]は[n]力を 使い果たした。	[CD] is completely worn out.	done	
+T343	dialog		dialogue	[D5]を あげた。	You gave it the [D5].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T344	dialog		dialogue	[D8]を[n]あげた。	You gave it the [D8].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T345	dialog		dialogue	[D9]は 歓んで[n]口にくわえて[n]行ってしまった。[n][DA]ポイント[n]なかよしに なった。	[D9] took it happily and[n]left. Your friendship grew by [DA].	done	full2: audit toàn văn lượt 2
+T346	dialog		dialogue	[D9]は[n]よろこんで 食べた。[n][DA]ポイント[n]なかよしに なった。	[D9] happily ate it up. Your[n]friendship grew by [DA].	done	full2: audit toàn văn lượt 2
+T347	dialog		dialogue	何か食べないと[n]力つきて しまいます。	If you don't eat something, you'll collapse.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T348	dialog		dialogue	泳ぎ 疲れて[n]力つきて しまった。	You swam until you collapsed, exhausted.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T349	dialog		dialogue	漕ぎ 疲れて[n]力つきて しまった。	You paddled until you collapsed, exhausted.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T350	dialog		dialogue	[D9]は 歓んで[n]口にくわえて[n]行ってしまった。[n]大のなかよしに なった。	[D9] took it happily and[n]left. You became the best of friends.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T351	dialog		dialogue	[D9]は[n]よろこんで 食べた。[n]大のなかよしに なった。	[D9] happily ate it up. You[n]became the best of friends.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T352	dialog		dialogue	[D9]は[n]かわいい目で 見ていた。	[D9] gave you an adorable[n]look.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T353	dialog		dialogue	[D9]は[n][D8]を食べると[n]突然 ばったり[n]倒れてしまった。	[D9] ate the[n][D8] and keeled over.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T354	dialog		dialogue	[D9]は[n]餌づけできない。	You can't tame the [D9][n]with food.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T355	dialog		dialogue	魚は 残っていない。	You have no fish left.	done	
+T356	dialog		dialogue	[D9]の[n]攻撃を かわした。	You dodged the [D9]'s[n]attack.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T357	dialog		dialogue	[D8]5尾の[n]体長の合計を競う[n]大会です。[n]参加料[DA]円です。[n]優勝賞金は 2000円[n]計量した魚は放流します。[n]がんばって5尾まとめて[n]釣って来てください。	This is the [D8] tournament![n]The total length of five fish decides your[n]rank. The entry fee is [DA] yen, and[n]first prize is 2000 yen. Your fish go[n]back to the sea after we measure them.[n]Do your best and bring us five at once!	done	ui17: ui17: lời mời giải câu
+T358	dialog		dialogue	釣れていますね。[n]大会参加料[DA]円で[n]計量しますか?	You've got a catch, I see. Measure it for[n]the [DA] yen entry fee?	done	
+T359	dialog		dialogue	[DA]尾で[D4]㎝です。	[DA] fish, [D4] cm in all.	done	
+T360	dialog		dialogue	現在[DA]位です。[n]おめでとうございます。	Congratulations! You are now number[n][DA].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T361	dialog		dialogue	前回の記録のほうが[n]よいので登録しません。[n]また がんばって下さい。	Your last record was better, so we won't[n]enter this one. Please try again!	done	
+T362	dialog		dialogue	お金がないのか![n]しょうがねえなあ!	You've got no money? Oh, all right, then!	done	full2: audit toàn văn lượt 2
+T363	dialog		dialogue	それは 残念ですね。	Oh, that's a shame.	done	
+T364	dialog		dialogue	おめでとうございます。[n]賞金として 2000円[n]が贈られます。	Congratulations! You are awarded a prize[n]of 2000 yen.	done	
+T365	dialog		dialogue	現在、ランキングの[n]トップに立ちました!	You are now at the top of the rankings!	done	
+T366	dialog		dialogue	現在、ランキングの[n]トップに立ちました!	You are now at the top of the rankings!	done	
+T367	dialog		dialogue	現在、ランキングの[n]トップに立ちました!	You are now at the top of the rankings!	done	
+T368	dialog		dialogue	現在、ランキングの[n]トップに立ちました!	You are now at the top of the rankings!	done	
+T369	dialog		dialogue	現在、ランキングの[n]トップに立ちました!	You are now at the top of the rankings!	done	
+T370	dialog		dialogue	現在、ランキングの[n]トップに立ちました!	You are now at the top of the rankings!	done	
+T371	dialog		dialogue	現在、ランキングの[n]トップに立ちました!	You are now at the top of the rankings!	done	
+T372	dialog		dialogue	現在、ランキングの[n]トップに立ちました!	You are now at the top of the rankings!	done	
+T373	dialog		dialogue	   クエの記録	Grouper Records	done	
+T374	dialog		dialogue	[D8]の釣り上げ数を[n]競う大会です。[n]参加料[DA]円です。[n]優勝賞金は 2000円[n]数えた魚は 頂きます。[n]がんばって 釣って来て[n]ください。	In this contest we count how many[n][D8] you can catch.[n]The entry fee is [DA] yen, and first[n]prize is 2000 yen. We keep the fish we[n]count. Do your best and bring us your[n]catch!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T375	dialog		dialogue	釣れていますね。[n]大会参加料[DA]円で[n]シロギスを数えますか?	You've got a catch, I see. Count your[n]whiting for the [DA] yen entry fee?	done	
+T376	dialog		dialogue	全部で[D4]尾です。	That makes [D4] fish.	done	
+T377	dialog		dialogue	カジキの大きさを[n]競う大会です。[n]参加料[DA]円です。[n]優勝賞金は 3000円[n]計測した魚は 頂きます。[n]がんばって 釣って来て[n]ください。	In this contest we compare the size of[n]marlin. The entry fee is [DA] yen, and[n]first prize is 3000 yen. We keep the[n]fish we measure. Bring us a big one!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T378	dialog		dialogue	釣れていますね。[n]大会参加料[DA]円で[n]カジキを計測します?	You've got a catch, I see. Measure your[n]marlin for the [DA] yen entry fee?	done	
+T379	dialog		dialogue	全長[D4]㎝です。	Its full length is [D4] cm.	done	
+T380	dialog		dialogue	いままでのを合計すると[n]全部で[D4]尾になります。	Added to your earlier catches, that makes[n][D4] fish in all.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T381	dialog		dialogue	おめでとうございます。[n]賞金として 3000円[n]が贈られます。	Congratulations! You are awarded a prize[n]of 3000 yen.	done	
+T382	dialog		dialogue	何も 入っていない。	There is nothing inside.	done	
+T383	dialog		dialogue	宝箱を 開けた。[n][D2]が[n]入っていた。	You opened the treasure chest. Inside was[n]the [D2].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T384	dialog		dialogue	宝箱を 開けた。[n][D5]が 入っていた。	You opened the treasure chest. Inside was[n]the [D5].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T385	dialog		dialogue	宝箱を 開けた。[n][D3]が[n]入っていた。	You opened the treasure chest. Inside was[n]the [D3].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T386	dialog		dialogue	確かに 記憶しました。	Your progress has been recorded.	done	
+T387	dialog		dialogue	お地蔵さまに[n]何をお供えしますか?	What will you offer to the Jizo statue?	done	
+T388	dialog		dialogue	[D5]を[n]お供えしました。	You offered the [D5].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T389	dialog		dialogue	宝箱に カギが[n]かかっている。	The treasure chest is locked.	done	
+T390	dialog		dialogue	[CE][n]にした。	You're now using [CE].	done	full2: audit toàn văn lượt 2
+T391	dialog		dialogue	[CE][n]は、ついている。	[CE]: It's already on the[n]hook.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T392	dialog		dialogue	針が無いので、エサを[n]つけられない。	You can't put on any bait without a hook.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T393	dialog		dialogue	[CF][n]にした。	You put on the [CF].	done	ui11: Soát UI theo yêu cầu: câu dùng chung cho lưỡi và mồi giả
+T394	dialog		dialogue	エサが無い。	You have no bait.	done	
+T395	dialog		dialogue	ルアーを持っていない。	You have no lures.	done	
+T396	dialog		dialogue	この針にはエサが大きくて[n]つけられない。	This bait is too big for your hook.	done	
+T397	dialog		dialogue	この針にはエサが小さくて[n]つけられない。	This bait is too small for your hook.	done	
+T398	dialog		dialogue	釣った[D8]を[n]生きエサにした。	You'll use the [D8] you[n]caught as live bait.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T399	dialog		dialogue	ギジバリを持っていない。	You have no flies.	done	
+T400	dialog		dialogue	[D1]を[n]つけた。	You put on the [D1].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T401	dialog		dialogue	[D2]を[n]つけた。	You put on the [D2].	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T402	dialog		dialogue	[D3][n]に 持ちかえた。	You switched to the[n][D3].	done	
+T403	dialog		dialogue	ハリを選んでください。	Choose a hook.	done	
+T404	dialog		dialogue	ウキを選んでください。	Choose a float.	done	
+T405	dialog		dialogue	サオを選んでください。	Choose a rod.	done	
+T406	dialog		dialogue	オモリを選んでください。	Choose a sinker.	done	
+T407	dialog		dialogue	ルアーを選んでください。	Choose a lure.	done	
+T408	dialog		dialogue	ギジバリを選んでください。	Choose a fly.	done	
+T409	dialog		dialogue	ハリは、残っていない。	You have no hooks left.	done	
+T410	dialog		dialogue	ウキを持っていない。	You have no floats.	done	
+T411	dialog		dialogue	サオを持っていない。	You have no rods.	done	
+T412	dialog		dialogue	オモリを持っていない。	You have no sinkers.	done	
+T413	dialog		dialogue	カゴを持っていない。	You have no baskets.	done	
+T414	dialog		dialogue	ビシを持っていない。	You have no bishi cages.	done	
+T415	dialog		dialogue	ウキづりを[n]することにした。	You decided to go float fishing.	done	
+T416	dialog		dialogue	泳がせづりを[n]することにした。	You decided to fish with live bait.	done	
+T417	dialog		dialogue	ルアーづりを[n]することにした。	You decided to go lure fishing.	done	
+T418	dialog		dialogue	夜づりを[n]することにした。	You decided to go night fishing.	done	
+T419	dialog		dialogue	投げ込みづりを[n]することにした。	You decided to fish by casting out.	done	
+T420	dialog		dialogue	コマセを まいた。	You scattered the chum.	done	
+T421	dialog		dialogue	さっき まいたのでまだ[n]まく必要がありません。	You just scattered some. There's no need[n]for more yet.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T422	dialog		dialogue	水際で、コマセを[n]まきましょう。	Scatter the chum at the water's edge.	done	
+T423	dialog		dialogue	泳いでいるときは[n]選べない。	You can't choose while swimming.	done	
+T424	dialog		dialogue	この釣り方では、[n]つかえません。	You can't use that with this kind of fishing.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T425	dialog		dialogue	ミャクづりを[n]することにした。	You decided to fish by feel, with no float.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T426	dialog		dialogue	フカセづりを[n]することにした。	You decided to go free-line fishing.	done	
+T427	dialog		dialogue	ヘチづりを[n]することにした。	You decided to fish along the wall.	done	
+T428	dialog		dialogue	サビキづりを[n]することにした。	You decided to fish with a sabiki rig.	done	
+T429	dialog		dialogue	カゴづりを[n]することにした。	You decided to go basket fishing.	done	
+T430	dialog		dialogue	投げづりを[n]することにした。	You decided to go surf casting.	done	
+T431	dialog		dialogue	ビシづりを[n]することにした。	You decided to fish with a bishi cage.	done	
+T432	dialog		dialogue	イカづりを[n]することにした。	You decided to go squid fishing.	done	
+T433	dialog		dialogue	タコづりを[n]することにした。	You decided to go octopus fishing.	done	
+T434	dialog		dialogue	カニづりを[n]することにした。	You decided to go crab fishing.	done	
+T435	dialog		dialogue	トローリングを[n]することにした。	You decided to go trolling.	done	
+T436	dialog		dialogue	[D2]は[n]つけれない。	You can't put on the[n][D2].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T437	dialog		dialogue	[D2]は[n]すでについている。	The [D2] is already on.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T438	dialog		dialogue	[D1]は[n]すでについている。	The [D1] is already on.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T439	dialog		dialogue	[D1]は[n]つけれない。	You can't put on the[n][D1].	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T440	dialog		dialogue	[D8]を[n]釣り上げた。[n]大きさは [DA]㎝。	You landed the [D8]! It's[n][DA] cm.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T441	dialog		dialogue	ハリが盗られてしまった。[n][D8]に[n]逃げられた。[n][DA]ポイントの[n]ダメージを受けた。	It took your hook! [D8] got[n]away. You took [DA] damage.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T442	dialog		dialogue	[CD]は、力を[n]使い果たした。	[CD] is completely worn out.	done	
+T443	dialog		dialogue	[D8]に[n]逃げられた。[n]エサが盗られてしまった。	[D8] got away with your[n]bait.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T444	dialog		dialogue	[D8]の[n]若魚を 釣り上げた。[n]大きさは [DA]㎝。	You landed a young [D8]![n]It's [DA] cm.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T445	dialog		dialogue	[D8]は[n]元気良く 泳いで行った。	[D8] swam off in good[n]spirits.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T446	dialog		dialogue	[D8]を[n]釣り上げた。[n]大きさは [DA]㎝。[n][D8]の[n]最高記録だ。	You landed the [D8]! At[n][DA] cm, it's your best one ever!	done	full4: ok:tokens bỏ lần nhắc tên thứ hai cho gọn khung
+T447	dialog		dialogue	磯アミがいっぱいに[n]なってしまった。	Your keep net is now full.	done	
+T448	dialog		dialogue	クーラーがいっぱいに[n]なってしまった。	Your cooler is now full.	done	
+T449	dialog		dialogue	ルアーが盗られた。[n][D8]に[n]逃げられた。[n][DA]ポイントの[n]ダメージを受けた。	It took your lure! [D8] got[n]away. You took [DA] damage.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T450	dialog		dialogue	ギジバリが盗られた。[n][D8]に[n]逃げられた。[n][DA]ポイントの[n]ダメージを受けた。	It took your fly! [D8] got[n]away. You took [DA] damage.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T451	dialog		dialogue	シカケが盗られた。[n][D8]に[n]逃げられた。[n][DA]ポイントの[n]ダメージを受けた。	It took your rig! [D8] got[n]away. You took [DA] damage.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T452	dialog		dialogue	[D8]に[n]逃げられた。	[D8] got away.	done	fluency: gộp câu bị ngắt quanh tên; bỏ mạo từ sai a/an
+T453	dialog		dialogue	[D8]を釣り上げた。[n]経験値 [DA] 獲得。	You landed the [D8]! You[n]gained [DA] experience.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T454	dialog		dialogue	[D8]を釣り上げた。[n]経験値 [DA] 獲得。[n]最大体力が 一つふえて[n][D4]になった。	You landed the [D8]! You[n]gained [DA] experience.[n]Your maximum stamina rose to [D4]!	done	full2: audit toàn văn lượt 2
+T455	dialog		dialogue	生きエサが[n]死んでしまった。	Your live bait died.	done	
+T456	dialog		dialogue	生きエサに 逃げられた。[n][DA]ポイントの[n]ダメージを受けた。	Your live bait got away! You took [DA][n]damage.	done	full1: audit toàn văn lượt 1
+T457	dialog		dialogue	シカケが こわれて[n]しまった。	Your rig broke.	done	
+T458	dialog		dialogue	ルアーが こわれて[n]しまった。	Your lure broke.	done	
+T459	dialog		dialogue	ギジバリが こわれて[n]しまった。	Your fly broke.	done	
+T460	dialog		dialogue	ハリが だめになって[n]しまった。	Your hook is ruined.	done	
+T461	dialog		dialogue	手に けがをした。[n][DA]ポイントの[n]ダメージを受けた。	You hurt your hand and took [DA][n]damage.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T462	dialog		dialogue	[CE]	[CE]	done	
+T463	dialog		dialogue	[CF]	[CF]	done	
+T464	dialog		dialogue	[D1]	[D1]	done	
+T465	dialog		dialogue	[D2]	[D2]	done	
+T466	dialog		dialogue	[D3]	[D3]	done	
+T467	dialog		dialogue	[D5]	[D5]	done	
+T468	dialog		dialogue	[D8]	[D8]	done	
+T469	dialog		dialogue	朝、太陽が 水平線の[n]向こうから 顔を出し[n]海面に 黄金色の[n]光の絨毯を しきつめる。[n]潮が 夜のうちに 砂浜の[n]足跡を 洗い流している。[n]波が 体当たりをして[n]砕け散り すべてを[n]飲み込もうとする。[n]一方 海の中では多くの[n]種類の魚が 元気よく[n]泳ぎまわっている。	Morning. The sun peeks over the horizon[n]and spreads a carpet of golden light[n]across the sea. The tide has washed the[n]footprints from the sand overnight.[n]Waves hurl themselves ashore and[n]shatter, trying to swallow everything up.[n]Meanwhile, beneath the waves, countless[n]kinds of fish swim merrily about.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T470	dialog		dialogue	ある日のこと[n][CD]の家に 友達の[n]弘樹くんがやって来て・・	One day, [CD]'s friend Hiroki[n]came by.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T471	dialog		dialogue	おーい [CD]!	Heeey, [CD]!	done	
+T472	dialog		dialogue	よう 弘樹![n]釣りのさそいに来たのか?	Yo, Hiroki! Come to take me fishing?	done	full1: audit toàn văn lượt 1
+T473	dialog		dialogue	俺らぁこれから 海のぬし[n]を釣りに 出かけるんだ。	I'm off to catch the Lord of the Sea!	done	
+T474	dialog		dialogue	海のぬし?	The Lord of the Sea?	done	
+T475	dialog		dialogue	海のぬしは[n]体長4メートル もある[n]クロカジキ という魚で[n]誰も 釣り上げる事が[n]できないんだ。[n]俺らぁ 絶対釣り上げる[n]つもりなんだ。[n]じゃあな。	The Lord of the Sea is a blue marlin, four[n]meters long! Nobody's ever been able to[n]land it. But I'm gonna catch it, no matter[n]what! See ya!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T476	dialog		dialogue	・・・・・・・・	........	done	
+T477	dialog		dialogue	・・・・・ム、ム、ム。	.....Hm, hm, hmmm.	done	
+T478	dialog		dialogue	ようし 海のぬしは俺らが[n]釣り上げるぞ!	All right! I'm gonna be the one who catches[n]the Lord of the Sea!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T479	dialog		dialogue	話を聞いた [CD]も[n]海のぬしを 釣りに[n]出かけることにしました。	After hearing that, [CD] decided[n]to set out and catch the Lord of the[n]Sea, too.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T480	dialog		dialogue	あんたは 負けず嫌い[n]だから 弘樹ちゃんに[n]負けるのが くやしいんで[n]しょう。	You're such a sore loser. You just can't[n]stand little Hiroki beating you, can you?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T481	dialog		dialogue	まったく 男の子は[n]すぐこれだから・・・[n]4メートルの クロカジキ[n]をどうやって[n]釣り上げる つもり?	Boys are always like this... Just how do[n]you plan to land a four-meter blue marlin?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T482	dialog		dialogue	クロカジキを 釣るなら[n]外洋で トローリングだ。[n]弘樹なんかに 負けんじゃ[n]ないぞ。	If you want a blue marlin, go trolling in the[n]open sea. Don't you dare lose to Hiroki!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T483	dialog		dialogue	ある日のこと [CD]は[n]「優しい海のぬし」という[n]本を 読んでいました。	One day, [CD] was reading a[n]book called "The Gentle Lord of the Sea."	done	
+T484	dialog		dialogue	・・・サメに 襲われて[n]尾ビレを 噛み切られた[n]友達のために[n]マンボウは 尾ビレを[n]分けて あげました。	...To help a friend whose tail fin had been[n]bitten off by a shark, the ocean sunfish[n]gave away its own tail fin.	done	
+T485	dialog		dialogue	それ以来 マンボウは[n]優しい海のぬし と呼ばれ[n]マンボウに 出会うと[n]願い事が かなうという[n]伝説に なりました。	Ever since, the ocean sunfish has been[n]called the gentle Lord of the Sea.[n]Legend says that if you meet one, your[n]wish is sure to come true.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T486	dialog		dialogue	話を読んだ [CD]は[n]海のぬしの マンボウに[n]逢うために 出かける[n]ことにしました。	After reading the story, [CD][n]decided to set out and meet the ocean[n]sunfish, the Lord of the Sea.	done	
+T487	dialog		dialogue	マンボウは 珍しい魚[n]なんだぞ。[n]逢えるわけ ないじゃん。	Ocean sunfish are super rare, you know.[n]No way you'll ever meet one!	done	
+T488	dialog		dialogue	私の願い事は [CD]が[n]無事に帰って来ることよ[n]気を付けて 行って[n]くるのよ。	My wish is for you to come home safe,[n][CD]. Take care out there,[n]dear.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T489	dialog		dialogue	父さんの願い事は[n]こづかいが 1000円に[n]上がる ことだ。[n]おまえからも 母ちゃんに[n]言ってくれよ。	Dad's wish is for his allowance to go up to[n]1000 yen. Put in a word with your[n]mother for me, will you?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T490	dialog		dialogue	ある日のこと[n]ものしり婆さんが[n]突然たずねて きて・・・	One day, a wise old woman came to call...	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T491	dialog		dialogue	わたしが 100才でも[n]元気で ものしりなのは[n]頭の良くなる料理を[n]食べているからなんじゃ。[n][CD]さん その料理を[n]作ってもらえんじゃろか?	I'm a hundred years old, and still so lively[n]and wise because I eat a dish that's[n]good for the brain. [CD], dear,[n]won't you make it for me?	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T492	dialog		dialogue	料理なら私に まかせて[n]ちょうだい。[n]頭の良くなる料理って[n]どんな料理なの?	Cooking? Leave it to me! What kind of dish[n]makes you smarter?	done	full4: audit toàn văn lượt 4
+T493	dialog		dialogue	海のぬし と呼ばれる[n]でっかいクロマグロの[n]頭を焼いた 兜焼き[n]という料理なんじゃ。	You take a huge bluefin tuna, the one they[n]call the Lord of the Sea, and roast its[n]head. It's called kabuto-yaki.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T494	dialog		dialogue	・・・・・・・・	........	done	
+T495	dialog		dialogue	・・・・・作るわ。	.....I'll make it.	done	
+T496	dialog		dialogue	話を聞いた [CD]は[n]海のぬし と呼ばれる[n]でっかい クロマグロの[n]カブト焼きを[n]作ることにしました。	After hearing that, [CD] decided[n]to roast the head of the huge bluefin[n]tuna known as the Lord of the Sea.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T497	dialog		dialogue	マグロの 目玉を[n]食ってみてえだ。[n]頭が良くなるって[n]婆ちゃんが 言ってただ。	I wanna try eating a tuna's eyeball! The old[n]lady said it makes you smart.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T498	dialog		dialogue	かあさんが 出かけたら[n]炊事掃除洗濯を 誰が[n]やるのよ。[n]私 やんないわよ。	If Mom goes away, who'll do the cooking,[n]the cleaning and the laundry? Not me!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T499	dialog		dialogue	でっかい クロマグロを[n]釣ってこいよ。[n]上トロの 刺し身で[n]一杯 飲みたいな。	Bring home a real whopper of a bluefin! I'd[n]love a drink with some fatty tuna sashimi.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T500	dialog		dialogue	ある日のこと[n]ダイレクトメールが届いた。	One day, a piece of direct mail arrived.	done	
+T501	dialog		dialogue	こんちは、手紙です。	Hello! You've got mail.	done	
+T502	dialog		dialogue	ごくろうさまです。	Thanks for the delivery!	done	full1: audit toàn văn lượt 1
+T503	dialog		dialogue	外洋  南の離島	Southern Far Isle, Open Sea	done	ui: thư, phong bì: vừa khung
+T504	dialog		dialogue	モロコ	Giant Grouper	done	
+T505	dialog		letter	「海のぬしを求めて」[n]拝啓 釣り人は、だれしも大物[n]を夢見ます。私「海のぬし」が[n]夢をかなえます。貴方の挑戦を[n]お待ちしています。    敬具	"In Search of the Lord of the Sea"[n]Dear Sir, every angler dreams of the big one. I,[n]the Lord of the Sea, will make your dream come[n]true. I await your challenge.[n]Sincerely yours	done	ui: thư, phong bì: vừa khung
+T506	dialog		dialogue	・・・・・・・・[n]・・・・・・・・釣るぞ	........ ........I'm gonna catch it.	done	full3: audit toàn văn lượt 3
+T507	dialog		dialogue	手紙を読んだ [CD]は[n]海のぬしを 釣りに[n]出かけることにしました。	After reading the letter, [CD][n]decided to go and catch the Lord of the[n]Sea.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T508	dialog		dialogue	背丈ほどの モロコが[n]いるって うわさだよ。[n]父ちゃんなら[n]簡単に釣り上げられるよ。	They say there's a giant grouper as big as[n]a grown-up! It'll be easy for you, Dad!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T509	dialog		dialogue	私 しっている。[n]モロコのことを クエとも[n]いうんでしょ。	I know about those. A giant grouper is also[n]called a longtooth grouper, right?	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T510	dialog		dialogue	そんな手紙に すぐ[n]だまされるんだから。[n]だいたい 最近釣りなんて[n]やってないじゃない。	You fall for letters like that every time.[n]Besides, you haven't even fished lately.	done	full4b: audit toàn văn lượt 4b
+T511	dialog		dialogue	ただいま。	I'm home!	done	
+T512	dialog		dialogue	おかえりなさい	Welcome back!	done	
+T513	dialog		dialogue	[CD]は、[n]海のぬしの クロカジキを[n]釣り上げた話をしました。	[CD] told everyone about landing[n]the blue marlin, the Lord of the Sea.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T514	dialog		dialogue	クロカジキは すごい[n]ファイターで 力が強く[n]でかい魚で[n]・・・・・	Blue marlin are amazing fighters. They're[n]strong, and they're huge, and...	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T515	dialog		dialogue	話を聞いて、よろこびの[n]声がわき上がりました。	Everyone cheered with joy at the story.	done	
+T516	dialog		dialogue	   バンザーイ。	Hooray!	done	
+T517	dialog		dialogue	よくやった。[n]さすが 俺の息子だ。	Well done! That's my boy!	done	
+T518	dialog		dialogue	遊んでばかりいないで[n]勉強しなさい。[n]釣りノートも まだ[n]完成していないんでしょ。	Stop playing around and do your homework.[n]Your Fishing Notes still aren't done.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T519	dialog		dialogue	本当に釣り上げたの。[n]釣りノートが 完成したら[n]信じてあげる。	Did you really catch it? I'll believe you[n]when your Fishing Notes are complete.	done	
+T520	dialog		dialogue	ただいま。	I'm home!	done	
+T521	dialog		dialogue	おかえりなさい	Welcome back!	done	
+T522	dialog		dialogue	[CD]は、[n]伝説の 海のぬしに[n]出会った 話をしました。	[CD] told everyone about meeting[n]the legendary Lord of the Sea.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T523	dialog		dialogue	海のぬしの マンボウは[n]ひらべったくて 大きくて[n]尾ビレのない 優しい魚ね。[n]わたし たくさん願い事[n]したのよ。	The ocean sunfish, the Lord of the Sea,[n]was flat and huge. A gentle fish with no[n]tail fin. I made lots and lots of wishes!	done	
+T524	dialog		dialogue	話を聞いて、よろこびの[n]声がわき上がりました。	Everyone cheered with joy at the story.	done	
+T525	dialog		dialogue	   バンザーイ。	Hooray!	done	
+T526	dialog		dialogue	こづかいが 1000円に[n]ならないぞ。[n]遊んでばかりいないで[n]釣りノートを 完成[n]させなさい。	My allowance still isn't 1000 yen! Stop[n]playing and get your Fishing Notes done!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T527	dialog		dialogue	父さんがまじめに働くよう[n]お願いすればよかったわ。[n][CD]は、何を[n]お願いしたの?	I should have wished for your father to[n]work harder. And what did you wish for[n]out there, [CD]?	done	full3: audit toàn văn lượt 3
+T528	dialog		dialogue	姉ちゃんの お願いって[n]弘樹の事だろ。[n]おいら 知ってんだぜ。	Your wish was about Hiroki, wasn't it, Sis?[n]I know all about it!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T529	dialog		dialogue	ただいま。	I'm home!	done	
+T530	dialog		dialogue	おかえりなさい	Welcome back!	done	
+T531	dialog		dialogue	さっそく[CD]は、[n]海のぬしの クロマグロを[n]料理して みんなで[n]食べました。	[CD] cooked the bluefin tuna,[n]the Lord of the Sea, right away, and the[n]whole family dug right in together.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T532	dialog		dialogue	パクパク[n]むしゃむしゃ[n]バリバリ[n]・・・・・	Munch, munch! Chomp, chomp! .....	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T533	dialog		dialogue	美味しくて、よろこびの[n]歓声がわき上がりました。	It was so good, everyone cheered.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T534	dialog		dialogue	   バンザーイ。	Hooray!	done	
+T535	dialog		dialogue	よくやった。[n]やっぱり、おまえの料理は[n]うまい。	Well done. Nobody cooks like you do.	done	
+T536	dialog		dialogue	かあさんの料理には[n]かなわないわ。[n]お手伝いするから[n]作り方おしえて。	I can't match your cooking, Mom. I'll help[n]out, so teach me how to make it!	done	
+T537	dialog		dialogue	お母さん、おいしかったよ[n]ぼくの誕生日に[n]また作ってね。[n]早く、釣りノートが[n]完成するといいね。	Yummy, Mom! Make it again on my birthday![n]And do finish your Fishing Notes soon.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T538	dialog		dialogue	ただいま。	I'm home!	done	
+T539	dialog		dialogue	おかえりなさい	Welcome back!	done	
+T540	dialog		dialogue	[CD]は、[n]海のぬしを釣り上げた[n]話をしました。	[CD] told everyone about landing[n]the Lord of the Sea.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T541	dialog		dialogue	海のぬしの モロコ[n]という魚は でかくて[n]重たくて、獰猛で[n]・・・・・	The giant grouper, Lord of the Sea, was[n]huge, and heavy, and ferocious, and...	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T542	dialog		dialogue	話を聞いて、よろこびの[n]歓声がわき上がりました。	Everyone cheered with joy at the story.	done	
+T543	dialog		dialogue	   バンザーイ。	Hooray!	done	
+T544	dialog		dialogue	見直したわ。素敵。[n]あなたなら[n]きっと 釣りノートを[n]完成できるわ。[n]がんばってね。	I see you in a new light. You're wonderful,[n]dear! I'm sure you can complete your[n]Fishing Notes, too. Good luck!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T545	dialog		dialogue	お父ちゃん![n]仕事も しなさいよね。[n]お母ちゃんは[n]父ちゃんに 甘すぎるわ。	Dad! You need to do your job, too! And[n]Mom, you're way too soft on him.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T546	dialog		dialogue	父ちゃんは、[n]すごいや。	Dad, you're awesome!	done	
+T547	dialog		dialogue	   めでたし めでたし	And they all lived happily ever after.	done	
+T548	dialog		dialogue	アンコウは すごく[n]深いところに 住んで[n]居るんだよ。	Monkfish live way down deep in the sea.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T549	dialog		dialogue	アンコウは とっても[n]みにくいのよ。でも[n]とってもおいしいのよ。	Monkfish are really ugly, you know. But[n]they're really delicious, too!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T550	dialog		dialogue	アンコウは 肉食だから[n]生きエサで 釣るんだぞ。	Monkfish are meat eaters, so use live bait[n]to catch one.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T551	dialog		dialogue	アンコウを 食べれば[n]病気もせずに スクスク[n]育つのよ。	Eat monkfish and you'll grow up big and[n]strong, and never get sick.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T552	dialog		dialogue	弘樹の家で 赤ちゃんが[n]産まれるんだって。[n]おいらが お祝いに[n]アンコウを 釣って来るぞ。	They're having a baby at Hiroki's house! I'm[n]gonna catch a monkfish to celebrate!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T553	dialog		dialogue	弘樹君の家の 出産祝いに[n]わたしが アンコウを[n]釣って来るわ。	I'm going to catch a monkfish to celebrate[n]the baby at Hiroki's house.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T554	dialog		dialogue	弘樹家の 出産祝いに[n]わしが アンコウを[n]釣って来るぞ。	I'm off to catch a monkfish to celebrate[n]the baby at Hiroki's place!	done	
+T555	dialog		dialogue	弘樹さん家の 出産祝いに[n]わたしが アンコウを[n]釣って来るわ。	I'm going to catch a monkfish to celebrate[n]the baby at Hiroki's house.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T556	dialog		dialogue	どうしょう どうしょう[n]おいらは 妹がほしいな。	What do I do, what do I do? I sure hope[n]it's a little sister.	done	
+T557	dialog		dialogue	大丈夫 大丈夫[n]無事 産まれるよね。	It'll be all right, it'll be all right. The baby[n]will be born safely, won't it?	done	
+T558	dialog		dialogue	フウ フウ・・・[n]・・・・・・[n]フウ[n]産まれそうよ。	Hff, hff... ...... Hff! I think it's coming!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T559	dialog		dialogue	ハイハイ 大丈夫ですよ。[n]無事に 産まれますから。[n]心配いらないですよ。	There, there, you're doing fine. The baby[n]will be born safely, don't you worry.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T560	dialog		dialogue	ハイ 頭が出てきたわ。[n]もう少しよ がんばって。	Yes, I can see the head! Just a little[n]more. You can do it!	done	
+T561	dialog		dialogue	ウウーン・・・・・[n]・・・・・・・・[n]ポコ	Nnngh..... ........ Pop!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T562	dialog		dialogue	・・・・・[n]オギャ・・・・・・・[n]オギャー オギャー	..... Wah..... Waaah! Waaah!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T563	dialog		dialogue	よくがんばったわね。[n]かわいい 女の子ですよ。[n]おめでとう ございます。	You did so well. Congratulations! It's a[n]lovely little girl.	done	full4: audit toàn văn lượt 4
+T564	dialog		dialogue	  バンザーイ[n]  バンザーイ[n]  バンザーイ[n]よろこびの歓声が[n]わき上がりました。	Hooray! Hooray! Everyone cheered with joy.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T565	dialog		dialogue	おいらが お祝いに[n]料理を 作るぞ。	I'm gonna cook something to celebrate!	done	
+T566	dialog		dialogue	わたしが お祝いに[n]母さんに負けないくらい[n]おいしい料理を作るわ!	I'll cook something to celebrate, and it'll be[n]every bit as good as Mom's!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T567	dialog		dialogue	お祝いに アンコウ鍋だ。[n]実は料理も得意なんだ[n]うまいの作るぞ	Monkfish hot pot, to celebrate! I'm a[n]pretty good cook, so it'll be tasty!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T568	dialog		dialogue	お祝いに アンコウ鍋よ。[n]私の十八番[n]おいしいの作るわ。	Monkfish hot pot, to celebrate! It's my[n]specialty, so it'll be delicious.	done	
+T569	dialog		dialogue	釣って来た アンコウを[n]鍋にして みんなで[n]食べました。[n] [n]    おしまい	The family cooked the monkfish in a hot[n]pot and shared it together.[n] [n]The End	done	
+T570	dialog		dialogue	おいらも 負けずに[n]がんばるぞ。	I won't be outdone! I'll do my best, too!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T571	dialog		dialogue	アンコウさんって[n]本当においしいわね。	Monkfish really is delicious, isn't it?	done	
+T572	dialog		dialogue	父さんも 海のぬしを[n]釣りにいくぞ。	I'm off to catch the Lord of the Sea, too!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T573	dialog		dialogue	釣りばっかり していて[n]こまった ものね。	Fishing, fishing, all the time. What am I to[n]do with you?	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T574	dialog		dialogue	妹が 産まれたってことは[n]おいらは 兄ちゃんだ。	I've got a little sister! I'm a big brother!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T575	dialog		dialogue	産まれた 産まれた。[n]おっかあに 似ていて[n]よかった よかった。	She's here, she's here! Thank goodness[n]she takes after her mother!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T576	dialog		dialogue	ねえ 見て見て[n]かわいい 女の子でしょ。	Look, look! Isn't she a lovely little girl?	done	
+T577	dialog		dialogue	ハイハイ 大丈夫ですよ。[n]無事に 産まれましたよ。	There, there, everything is fine. The baby[n]was born safely.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T578	dialog		dialogue	オギャ オギャ。[n]オギャーーー。	Wah! Wah! Waaaaah!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T579	dialog		letter	拝啓 おいらの 母ちゃんが[n]もうすぐ 赤ちゃんを産みま[n]す。母ちゃんに かわいい妹を[n]産むように いっしょに頼んで[n]ください。おねがいします。敬具	Dear Jizo, my mom is going to have a baby soon.[n]Please pray with me for a cute little sister. I'm[n]counting on you![n]Yours truly	done	ui: thư, phong bì: vừa khung
+T580	dialog		dialogue	海野町  波野港	Namino Port, Unno Town	done	
+T581	dialog		dialogue	弘樹	Hiroki	done	
+T582	dialog		dialogue	やったーっ! ついに[n]海のぬしの クロカジキを[n]釣り上げた。[n]大きさは [DA]㎝。[n]さっそく 家に帰って[n]クロカジキを 釣り上げた[n]話を してあげましょう。	You did it! At long last, you landed the[n]blue marlin, the Lord of the Sea, a full[n][DA] cm long! Now hurry home and tell[n]everyone how you landed it!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T583	dialog		dialogue	やったーっ! ついに[n]海のぬしの マンボウに[n]出会えた。[n]さあ! 願い事を[n]唱えましょう。[n]・・・・・・・・[n]・・・・・・[n]願いが かなうと[n]いいですね。[n]さっそく 家に帰って[n]マンボウに 出会えた[n]話を してあげましょう。	You did it! At long last, you met the ocean[n]sunfish, the gentle Lord of the Sea![n]Now, make your wish! ........ ...... I hope[n]your wish comes true. Now hurry home[n]and tell everyone all about it!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T584	dialog		dialogue	やったーっ! ついに[n]海のぬしの[n]でっかい クロマグロを[n]釣り上げた。[n]大きさは [DA]㎝。[n]さあ! すぐに家へ帰って[n]家族に クロマグロの[n]カブト焼きを[n]食べさせてあげて下さい。	You did it! At long last, you landed the[n]huge bluefin tuna, the Lord of the Sea![n]It is [DA] cm long. Now hurry home and[n]treat your family to its roast head!	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T585	dialog		dialogue	やったーっ! ついに[n]海のぬしの でっかい[n]モロコを 釣り上げた。[n]大きさは [DA]㎝。[n]さあ! これで家族に[n]自慢できるぞ。	You did it! At long last, you landed the[n]huge giant grouper, the Lord of the Sea![n]It is [DA] cm long. Now you have[n]something to brag about to your family!	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T586	dialog		dialogue	やったーっ! ついに[n][D8]を釣り上げた。[n]大きさは [DA]㎝。[n]出産の お祝いに[n]まにあうかな?[n]さあ! いそいで村に[n]帰りましょう。	You did it! At long last, you landed the[n][D8]! It is [DA] cm long.[n]Will you make it in time for the birth?[n]Hurry back to the village!	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T587	dialog		dialogue	ちっちゃい魚を 釣ったら[n]逃がしてあげてね。	If you catch a tiny fish, let it go, okay?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T588	dialog		dialogue	散らかさないでーっ![n]エッサ、ホイサ	Don't make a mess! Heave, ho!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T589	dialog		dialogue	魚がたくさん取れるように[n]網の穴を 繕ってるの。	I'm mending the holes in the net so we can[n]catch lots of fish.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T590	dialog		dialogue	カヌー作りの じいとは[n]わしのことじゃ![n]じつは クロダイの魚拓を[n]作りたいが 釣って来て[n]もらえんじゃろうか?	Old Man Canoe, that's what they call me![n]Say, I'd love to make a fish print of a[n]black sea bream. Won't you catch one and[n]bring it to me?	done	full1: audit toàn văn lượt 1
+T591	dialog		dialogue	おうっ! やりおったな。[n]わしにも釣れんかった魚を[n]とうとう 釣り上げたか![n]わしが たんねんに作った[n]カヌーじゃが持っていけ。	Oho, you've done it! You caught a fish that[n]even I never could! Here, take this[n]canoe. I built it with loving care.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T592	dialog		dialogue	カヌーに 乗っているか![n]速い潮に 流されるなよ。	How do you like the canoe? Don't let the[n]fast currents carry you off!	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T593	dialog		dialogue	ニャン 魚をちょうだい。	Meow! Gimme a fish!	done	
+T594	dialog		dialogue	ニャン 僕の魚たちを[n]見てちょうだい。	Meow! Come and look at my fish!	done	
+T595	dialog		dialogue	ありがとう。ニャンニャン	Thank you! Meow, meow!	done	
+T596	dialog		dialogue	残念だニャー。	That's a shame, meow.	done	
+T597	dialog		dialogue	ウキが ピクピク動いても[n]エサが合ってないと 魚は[n]絶対 に食べないからね。[n]クロダイって スイカを[n]食べるのよ。変な魚。	Even if your float bobs up and down, a[n]fish will never eat the wrong bait.[n]Black sea bream eat watermelon, did you[n]know? Such strange fish!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T598	dialog		dialogue	虫メガネを使って、[n]砂浜や岩場を見れば[n]エサなんか いくらでも[n]めっかるぞ。	Use a magnifying glass to look around the[n]beach and the rocks, and you'll find all[n]the bait you want.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T599	dialog		dialogue	磁石があれば、秘密の方角[n]が分かるのよ。[n]画面の 北が上、南が下[n]えっと 東が右 西が左よ。[n]方角のとおりに 進むと[n]きっと いい事があるわよ。	With a compass you can find the secret[n]direction! On the screen, north is up and[n]south is down. Um, and east is right and[n]west is left. Go the way it points, and I'm[n]sure something good will happen!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T600	dialog		dialogue	カレイが 釣れるんだ。[n]みんなに ないしょだよ。	Flounder are biting here. Don't tell anyone!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T601	dialog		dialogue	サビキ釣りが 大好き。[n]たくさん 泳いでいるよ。	I love sabiki fishing. There are so many[n]fish swimming around!	done	
+T602	dialog		dialogue	ほらほらっ カサゴが![n]こんな おばあちゃんでも[n]釣れるのよ。	Look, look, a marbled rockfish! Even an old[n]lady like me can catch them!	done	full2: audit toàn văn lượt 2
+T603	dialog		dialogue	わたし 大会のお手伝い[n]しているの。えらいでしょ。	I'm helping out with the tournament. Aren't[n]I a good girl?	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T604	dialog		dialogue	お地蔵さんに[n]お供えを するんじゃよ。[n]きっといい事があるから。	Leave an offering for Jizo, dear. I'm sure[n]something good will come of it.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T605	dialog		dialogue	ほう[n]海のぬしを釣りたいのか。[n]ザトウクジラのヒゲを[n]取ってきたら わしの[n]宝物をあげよう。	Ho! So you want to catch the Lord of the[n]Sea? Bring me a humpback whale's[n]whisker, and I'll give you my treasure.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T606	dialog		dialogue	それは![n]ザトウクジラのヒゲじゃな[n]宝物の地図 をあげよう。	Why, that's a humpback whale's whisker![n]Here, take this treasure map.	done	
+T607	dialog		dialogue	わしは昔 悪い海賊[n]だったんだ。[n]村人には ないしょだぞ。	I was a wicked pirate once, long ago. Don't[n]tell the villagers!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T608	dialog		dialogue	ついに モロコザオを[n]手に入れたのか。[n]大切に 使うのだぞ。	So you finally got the grouper rod! Take[n]good care of it.	done	ui14: không dồn khoảng trống vào một dòng
+T609	dialog		letter	      海賊の秘密の地図[n]地図の場所に秘密の入口がある[n]この入口で呪文を唱えるべし。[n]      アブラ カタブラ[n]        ヒラケ ゴマ	The Pirate's Secret Map[n]A secret entrance lies at the place on this map.[n]Chant this spell at the entrance:[n]Abracadabra,[n]Open Sesame!	done	ui: thư, phong bì: vừa khung
+T610	dialog		dialogue	今日のお味噌汁に[n]ハマグリを入れるのよ。	I'm putting clams in today's miso soup.	done	
+T611	dialog		dialogue	気持ちがいーよーっ。	Aaah, this feels great!	done	
+T612	dialog		dialogue	砂のお城を 作ったの。[n]すごいでしょ。	I made a sand castle! Isn't it cool?	done	
+T613	dialog		dialogue	バブ バブ。[n]お兄ちゃんもお姉ちゃんも[n]僕の子守りをしてくれない[n]つまんないなー バブバブ。	Goo, goo! My big brother and sister won't[n]play with me. It's so boring! Goo, goo.	done	
+T614	dialog		dialogue	ワンワン この先の砂浜で[n]動けない ウミガメさんを[n]見つけたよ。[n]助けてあげて ワンワン。	Woof, woof! There's a sea turtle on the[n]beach ahead. It can't move! Help it! Woof!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T615	dialog		dialogue	ワンワン わたしも[n]砂のお城を作るワン。	Woof, woof! I'm making a sand castle, too!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T616	dialog		dialogue	私の 投げ釣りのフォーム[n]きまっているだろ。[n]これぞ[n]投げ釣りの醍醐味よ。	My casting form is perfect, isn't it? This is[n]what surf casting is all about!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T617	dialog		dialogue	おいらでも シロギスを[n]釣れるんだぜ。[n]ほらほらっ シロギスが[n]入れぐいだぞっ!	Even I can catch whiting! Look, look,[n]they're biting like crazy!	done	
+T618	dialog		dialogue	わたしは 学校に行くより[n]釣りが好きで 今日もまた[n]釣りに来てしまった。[n]わたしは 釣りが好きだー	I like fishing better than going to school,[n]so here I am again. I looove fishing!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T619	dialog		dialogue	ウミガメは 産まれた[n]砂浜に戻ってきて[n]産卵するんじゃよ。	Sea turtles come back to the beach where[n]they were born to lay their eggs.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T620	dialog		dialogue	どっしり かまえて[n]アタリを待つ。[n]これが釣りの王道よお!	Sit tight and wait for a bite. Now that's the[n]true way to fish!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T621	dialog		dialogue	スズキを 釣り上げるには[n]ルアーフィッシングが[n]面白いよ。	If you want to land a sea bass, lure[n]fishing is great fun.	done	
+T622	dialog		dialogue	今日の晩飯は ハゼの[n]テンプラにするのよ。	We're having goby tempura tonight.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T623	dialog		dialogue	漁業組合 大会事務員です。	I run the fishing co-op's tournaments.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T624	dialog		dialogue	ウ・・・・ ポト[n]いつも 私はここで産卵を[n]することに しているの。[n]ウ・・・・ ポト[n]これで全部。あいたた・・[n]疲れちゃって 動けない。[n]波打ち際まで 押して[n]もらえませんか?	Unnh... Plop! I always lay my eggs here.[n]Unnh... Plop! That's all of them. Ow, ow...[n]I'm so tired I can't move. Won't you push[n]me down to the water's edge?	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T625	dialog		dialogue	あいたた・・[n]産卵で疲れちゃって[n]動けないの。[n]波打ち際まで 押して[n]もらえませんか?	Ow, ow... I'm so tired from laying my eggs[n]that I can't move. Won't you push me[n]down to the water's edge?	done	
+T626	dialog		dialogue	ファー 海は気持ちいいわ[n]海に入れば もう大丈夫。[n]押してくれて ありがとう。	Aaah, the sea feels wonderful! I'll be fine[n]in the water. Thanks for pushing me!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T627	dialog		dialogue	今年も 海が荒れず[n]豊漁で 家族円満[n]交通安全 安産安産[n]ブツブツブツ・・・	May the sea be calm again this year, may[n]we have big catches, a happy family,[n]safe travels, easy births, easy births...[n]Mumble, mumble...	done	ui14: không dồn khoảng trống vào một dòng
+T628	dialog		dialogue	ワーイ ワーイ[n]きれいな お花。	Yay, yay! Pretty flowers!	done	
+T629	dialog		dialogue	ふいーっ 疲れたべー。[n]草むしりは[n]腰が疲れるのよ。	Phew, I'm beat! Weeding kills my back.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T630	dialog		dialogue	大きな岩が ゴロゴロして[n]歩きにくいわ。[n]すべって 転ばないでね。	These big rocks make it hard to walk. Don't[n]slip and fall!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T631	dialog		dialogue	まさか クロダイの私が[n]釣られるとは。くやしー。	I'm a black sea bream, and I let myself get[n]caught! How humiliating!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T632	dialog		dialogue	あんたの竿じゃあ 魚に[n]逃げられちゃうねぇ。[n]このさきの 釣具屋さんで[n]いい竿を 売ってるよ。	The fish will get away with a rod like that.[n]The tackle shop up ahead has good ones.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T633	dialog		dialogue	足をすべらして[n]潮に 流されるなよ。	Don't lose your footing and get swept away[n]by the current.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T634	dialog		dialogue	フグには 毒があるんだぞ。[n]食べたらいけないんだぞー	Puffers are poisonous! Don't eat them!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T635	dialog		dialogue	チクショー!50㎝もある[n]クロダイに逃げられたっ。	Dang it! A black sea bream got away from[n]me, a good 50 cm long!	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T636	dialog		dialogue	ぬし釣りの 旅をしている[n]だか? かっこいいなー。[n]がんばれよ!	You're on a journey to catch the Lord of[n]the Sea? That's so cool! Good luck!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T637	dialog		dialogue	エサだけ とられると[n]くやしいわね。	Isn't it annoying when they just steal bait?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T638	dialog		dialogue	おいらに 海釣りを教えて[n]くれないか。[n]おいらは 川釣りなら[n]得意なんだぞ。	Won't you teach me sea fishing? I'm pretty[n]good at river fishing, you know.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T639	dialog		dialogue	磯タビを はかないと[n]磯は あぶないから[n]立ち入り 禁止だよ。[n]帰った 帰った。ブーブー	The rocky shore is dangerous. No entry[n]without rock boots! Go home! Oink, oink!	done	full4b: audit toàn văn lượt 4b
+T640	dialog		dialogue	おいらも 磯タビが[n]ほしいなー。ブーブー	I want some rock boots, too. Oink, oink!	done	full1: audit toàn văn lượt 1
+T641	dialog		dialogue	とうろうを きれいに[n]お掃除 しましょ。	Let's get this stone lantern nice and clean.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T642	dialog		dialogue	この灯を目印に夜でも船が[n]安全に 航行できるのよ。	Ships use this light as a guide, so they[n]can sail safely even at night.	done	
+T643	dialog		dialogue	アワビ、サザエ、イセエビ[n]海の中に おいしい物が[n]いっぱいあるけど[n]勝手に取ると だめなのよ。	Abalone, turban shells, spiny lobsters...[n]The sea is full of good things to eat, but[n]you mustn't just help yourself!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T644	dialog		dialogue	岩海苔取りは大変だけんど[n]いい汗かくべなあ。[n]おめえも やるべか?	Gathering rock seaweed is hard work, but a[n]great way to sweat. Wanna give it a try?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T645	dialog		dialogue	ヨイショ ドッコラショ[n]海賊の埋蔵金が[n]埋まってるらしい。[n]絶対ないしょだよ。	Heave, ho! They say there's pirate[n]treasure buried nearby. Don't tell anyone!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T646	dialog		dialogue	毎日アザラシに エサを[n]あげてるんだ。	I feed the seals every day.	done	
+T647	dialog		dialogue	今日は 大物が釣れる[n]予感がするんだ![n]ヒラマサの引きは凄いぞ。	I've got a feeling I'll land a big one today![n]Those kingfish pull like crazy!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T648	dialog		dialogue	海はよー 海はよー[n]海はでっかいなー。	Ohhh, the sea, the sea! It sure is big!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T649	dialog		dialogue	イサキなら[n]そこらに いるぞ。	Looking for grunts? They're all over here.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T650	dialog		dialogue	クチグロ釣り名人とは[n]俺様のことよ。	You're looking at the Blackmouth master!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T651	dialog		dialogue	おぬしも ぬし釣りの[n]旅をしているだか?[n]ウム がんばれよ!	So you're on a journey to catch the Lord[n]of the Sea, too? Mm, good luck to you!	done	
+T652	dialog		dialogue	アザラシといっしょに[n]泳いだり。釣りをしたり。[n]この島で遊ぶの大好き。	I swim with the seals, and I go fishing. I[n]love playing on this island!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T653	dialog		dialogue	ブダイって色がきれいね。[n]わたし きれいな魚[n]大好き。	I love parrotfish. They're such pretty fish!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T654	dialog		dialogue	大会やってますよーー。	The tournament is on, everybody!	done	
+T655	dialog		dialogue	変な 岩があるなー。[n]ちょっと 押してみよう。[n]ヨイショ ヨイショ[n]びくとも しないや。	What a strange rock. Let's try pushing it.[n]Heave, ho! It won't budge.	done	
+T656	dialog		dialogue	海賊の秘密の地図にあった[n]秘密の入口だ。[n]呪文を唱えてみよう。[n]    アブラ カタブラ[n]      ヒラケ ゴマ[n]・・・・・・・[n]何にもおきないや。	This is the secret entrance on the pirate's[n]map. Let's chant the spell: Abracadabra,[n]Open Sesame! ....... Nothing happened.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T657	dialog		dialogue	ガラ ガラ ガラ[n]秘密の入口が開いた。[n]本当だったんだ。	Rumble, rumble, rumble! The secret[n]entrance opened. So it was true!	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T658	dialog		dialogue	磯タビがないと 危険です。[n]島に上陸できません。	It's dangerous without rock boots. You[n]can't land on the island.	done	ui14: không dồn khoảng trống vào một dòng
+T659	dialog		dialogue	この船では 外洋は[n]危険です。戻りましょう。	The open sea is too dangerous for this[n]boat. Let's go back.	done	
+T660	dialog		dialogue	船が 強い潮に流されて[n]遭難しました。	The boat was swept away by the strong[n]current and lost at sea.	done	
+T661	dialog		dialogue	船では 危険なので[n]西の離島に近づけません。	It's too dangerous to go near the West Far[n]Isle by boat.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T662	dialog		dialogue	カジキ大会 やっています。[n]おおきなの 釣ったら[n]計量に来てください。	The marlin tournament is on. If you catch a[n]big one, bring it in to be measured!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T663	dialog		dialogue	だめだわ 私の力では[n]この離島では 大きな魚[n]ばかりで 大変よ。	It's no use. I'm not strong enough. The[n]fish around this far isle are all so big,[n]it's too much for me.	done	ui14: không dồn khoảng trống vào một dòng
+T664	dialog		dialogue	見てごらん ウミガメが[n]泳いでいるよ。	Look, a sea turtle is swimming by!	done	
+T665	dialog		dialogue	わたし ウニ大好き。[n]おいしいから。[n]でも 踏んづけると痛い[n]から 注意してね。	I love sea urchins! They're delicious. But it[n]hurts if you step on one, so watch out.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T666	dialog		dialogue	おねがいです。お地蔵さん[n]水が無いと 暮らせません。[n]西の離島の タコを[n]追い出してください。[n]おねがいします。	Please, Jizo. We can't live without water.[n]Please drive the octopus away from the[n]West Far Isle. I beg of you!	done	
+T667	dialog		dialogue	タコを退治してくれて[n]ありがとう。お地蔵さんも[n]ありがとう。	Thank you for getting rid of the octopus![n]And thank you, too, Jizo!	done	
+T668	dialog		dialogue	引きが凄いんだ。[n]とてつもない大物が[n]生きエサにかかったんだ。[n]ヨイショ ウンショ[n]サメとかエイだとやだなー	What a pull! Something unbelievably big took[n]my live bait! Heave, ho! I sure hope it's[n]not a shark or a ray!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T669	dialog		dialogue	くやしー[n]・・・・・・・[n]今度こそ 巨大クエを[n]釣り上げるぞ。	Dang it! ....... Next time I'm gonna land that[n]monster grouper!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T670	dialog		dialogue	ここには[n]大物が潜んで いるような[n]気がするのだが・・・・	I have a feeling there's a big one lurking[n]around here...	done	
+T671	dialog		dialogue	昔はこの離島はあまり人が[n]来れなくて 魚の天国[n]だったんだ。[n]でも最近は 船がいいから[n]人が来すぎるんだよな。	Hardly anyone could reach this far isle in[n]the old days, so it was a paradise for[n]fish. But the boats are so good now that[n]too many people come.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T672	dialog		dialogue	わしは じっくり深場を[n]探るんだ。大物を釣るぞ。	I take my time and probe the depths. I'll[n]get a big one!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T673	dialog		dialogue	イシダイが大きくなると[n]クチグロになるんだぞ。[n]しってた?	When a striped knifejaw grows big, it turns[n]into a Blackmouth. Did you know?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T674	dialog		dialogue	イシガキダイが[n]大きくなると[n]クチジロになるんだぞ。[n]しってた?	When a spotted knifejaw grows big, it[n]turns into a Whitemouth. Did you know?	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T675	dialog		dialogue	モロコを釣ったことが[n]あるかい? 釣って来たら[n]名人と 言ってやるぜっ!	Ever caught a giant grouper? Bring me[n]one, and I'll call you a master!	done	
+T676	dialog		dialogue	いよっ![n]モロコ釣り名人。	Hey there, grouper master!	done	
+T677	dialog		dialogue	この西の離島は 波が高い[n]から注意するんだぞ。	The waves are high around this West Far[n]Isle, so be careful.	done	
+T678	dialog		dialogue	このあたりは 私の庭[n]みたいな ものよ。[n]この先の 西の離島は[n]絶好の 釣り場ね。	This area is my own backyard. The West[n]Far Isle up ahead is a great fishing spot.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T679	dialog		dialogue	先日は 産卵のとき[n]どうも ありがとう。	Thank you so much for your help when I[n]was laying my eggs.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T680	dialog		dialogue	この先の 西の離島に[n]つれていって あげるわ。[n]背中に 乗って	I'll take you to the West Far Isle up ahead.[n]Climb on my back!	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T681	dialog		dialogue	東の離島に 戻りましょう。[n]背中に 乗って	Climb on! Back to the East Far Isle we go!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T682	dialog		dialogue	しっかり つかまって。	Hold on tight!	done	
+T683	dialog		dialogue	それじゃ また今度ね。	Well then, see you again soon!	done	
+T684	dialog		dialogue	水がほしければ おいらの[n]攻撃を のがれてみな。[n]おいらの正面にきたら[n]スミを かけるぞ。[n]タコ壺を 持ってきたら[n]タコ壺に 入ってあげる。[n]タコ壺は 一個だけ[n]押して 運べるよ。[n]やってみな。	If you want the water, try and get past[n]my attacks! Come in front of me, and I'll[n]squirt you with ink. Bring me an octopus[n]pot, and I'll climb inside. You can push[n]just one pot at a time. Go ahead and try!	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+T685	dialog		dialogue	ペッ[n]残念でした。	Ptooey! Too bad!	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+T686	dialog		dialogue	ありがとう。[n]これで タコ壺の中で[n]安心して くらせるよ。[n]水は 好きなだけ[n]持っていきな。	Thank you! Now I can live safely inside my[n]octopus pot. Take all the water you like.	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+T708	dialog		dialogue	ついに[n]海のぬしを 見つけた。	At last, you found the Lord of the Sea!	done	
+T709	dialog		dialogue	ついに[n]アンコウを 見つけた。	At last, you found the monkfish!	done	
+T710	dialog		dialogue	汗かくべなあ。[n]おめえも やるべか?	It sure works up a good sweat. Wanna give[n]it a try?	done	full4: kiểm lại: dòng đầu rộng 192 px, vừa khung
+I_BAIT_00	bait		item	ゴカイ・カット	Ragworm Piece	done	
+I_BAIT_01	bait		item	ゴカイ	Ragworm	done	
+I_BAIT_02	bait		item	ゴカイ房掛け	Ragworm Bunch	done	
+I_BAIT_03	bait		item	アオイソメ・カット	Lugworm Piece	done	
+I_BAIT_04	bait		item	アオイソメ	Lugworm	done	
+I_BAIT_05	bait		item	アオイソメ房掛け	Lugworm Bunch	done	
+I_BAIT_06	bait		item	イワイソメ・カット	Rockworm Piece	done	
+I_BAIT_07	bait		item	イワイソメ	Rockworm	done	
+I_BAIT_08	bait		item	イワイソメ房掛け	Rockworm Bunch	done	
+I_BAIT_09	bait		item	ジャリメ・カット	Sandworm Piece	done	
+I_BAIT_10	bait		item	ジャリメ	Sandworm	done	
+I_BAIT_11	bait		item	ジャリメ房掛け	Sandworm Bunch	done	
+I_BAIT_12	bait		item	フクロイソメ・カット	Tubeworm Piece	done	
+I_BAIT_13	bait		item	フクロイソメ	Tubeworm	done	
+I_BAIT_14	bait		item	フクロイソメ房掛け	Tubeworm Bunch	done	
+I_BAIT_15	bait		item	エラコ・カット	Fanworm Piece	done	
+I_BAIT_16	bait		item	エラコ	Fanworm	done	
+I_BAIT_17	bait		item	エラコ房掛け	Fanworm Bunch	done	
+I_BAIT_18	bait		item	イガイ	Mussel	done	
+I_BAIT_19	bait		item	イガイ・ムキ身	Shelled Mussel	done	
+I_BAIT_20	bait		item	サザエ	Turban Shell	done	
+I_BAIT_21	bait		item	アサリ	Clam	done	
+I_BAIT_22	bait		item	クロアワビ	Black Abalone	done	
+I_BAIT_23	bait		item	トコブシ	Tokobushi Abalone	done	
+I_BAIT_24	bait		item	ネリエサ	Dough Bait	done	
+I_BAIT_25	bait		item	人工ワーム・カット	Fake Worm Piece	done	
+I_BAIT_26	bait		item	人工ワーム	Fake Worm	done	
+I_BAIT_27	bait		item	人工ワーム房掛け	Fake Worm Bunch	done	
+I_BAIT_28	bait		item	モエビ	Shrimp	done	
+I_BAIT_29	bait		item	ザリガニ	Crayfish	done	
+I_BAIT_30	bait		item	オキアミ	Krill	done	
+I_BAIT_31	bait		item	オキアミ2尾掛け	Krill x2	done	
+I_BAIT_32	bait		item	大粒アカアミ	Red Shrimp	done	
+I_BAIT_33	bait		item	大粒アカアミ房掛け	Red Shrimp Bunch	done	
+I_BAIT_34	bait		item	サイマキ	Prawn	done	
+I_BAIT_35	bait		item	サイマキ尾掛け	Tail-hooked Prawn	done	
+I_BAIT_36	bait		item	イセエビ	Spiny Lobster	done	
+I_BAIT_37	bait		item	豆ガニ	Pea Crab	done	
+I_BAIT_38	bait		item	タンクガニ	Tank Crab	done	
+I_BAIT_39	bait		item	カニのツメ	Crab Claw	done	
+I_BAIT_40	bait		item	イソガニ	Shore Crab	done	
+I_BAIT_41	bait		item	シャコ	Mantis Shrimp	done	
+I_BAIT_42	bait		item	フナムシ	Wharf Roach	done	full1: audit toàn văn lượt 1
+I_BAIT_43	bait		item	青ノリ	Green Seaweed	done	
+I_BAIT_44	bait		item	ハバノリ	Haba Seaweed	done	
+I_BAIT_45	bait		item	ホンダワラ	Gulfweed	done	
+I_BAIT_46	bait		item	イワシ	Sardine	done	
+I_BAIT_47	bait		item	イワシの切り身	Sardine Strip	done	
+I_BAIT_48	bait		item	アジ	Horse Mackerel	done	
+I_BAIT_49	bait		item	アジの切り身	H. Mackerel Strip	done	
+I_BAIT_50	bait		item	ムロアジ	Mackerel Scad	done	
+I_BAIT_51	bait		item	ムロアジの切り身	Scad Strip	done	
+I_BAIT_52	bait		item	タカベ	Butterfish	done	
+I_BAIT_53	bait		item	タカベの切り身	Butterfish Strip	done	
+I_BAIT_54	bait		item	イカ	Squid	done	
+I_BAIT_55	bait		item	イカの切り身	Squid Strip	done	
+I_BAIT_56	bait		item	サバ	Mackerel	done	
+I_BAIT_57	bait		item	サバの切り身	Mackerel Strip	done	
+I_BAIT_58	bait		item	サナギ	Silkworm Pupa	done	
+I_BAIT_59	bait		item	ウニ	Sea Urchin	done	
+I_BAIT_60	bait		item	ヤドカリ	Hermit Crab	done	
+I_BAIT_61	bait		item	スイカ	Watermelon	done	
+I_HOOK_00	hook		item	チヌ	Black Bream Hook	done	
+I_HOOK_01	hook		item	メバル	Rockfish Hook	done	
+I_HOOK_02	hook		item	グレ	Blackfish Hook	done	
+I_HOOK_03	hook		item	イシダイ	Knifejaw Hook	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+I_HOOK_04	hook		item	伊勢尼	Iseama Hook	done	
+I_HOOK_05	hook		item	袖	Sode Hook	done	
+I_HOOK_06	hook		item	カレイ	Flounder Hook	done	
+I_HOOK_07	hook		item	ハゼ	Goby Hook	done	
+I_HOOK_08	hook		item	キス	Whiting Hook	done	
+I_HOOK_09	hook		item	流線	Streamline Hook	done	
+I_HOOK_10	hook		item	スズキ	Sea Bass Hook	done	
+I_HOOK_11	hook		item	カイズ	Kaizu Hook	done	
+I_HOOK_12	hook		item	ムツ	Gnomefish Hook	done	
+I_HOOK_13	hook		item	丸セイゴ	Round Seigo Hook	done	
+I_HOOK_14	hook		item	胴突き深海	Deep-sea Dropper	done	
+I_HOOK_15	hook		item	マダイ	Red Bream Hook	done	
+I_HOOK_16	hook		item	サヨリ	Halfbeak Hook	done	
+I_HOOK_17	hook		item	海タナゴ	Surfperch Hook	done	
+I_HOOK_18	hook		item	ムロアジ	Scad Hook	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+I_HOOK_19	hook		item	大型ムツ	Large Gnomefish Hook	done	
+I_HOOK_20	hook		item	クエ	Grouper Hook	done	
+I_HOOK_21	hook		item	ブラクリ型	Brakuri Rig	done	
+I_HOOK_22	hook		item	タコ掛カニ付き	Octopus Hook with Crab	done	
+I_HOOK_23	hook		item	2本バリ	Double Hook	done	
+I_HOOK_24	hook		item	松葉テンビン	Pine-needle Rig	done	
+I_HOOK_25	hook		item	胴つき仕掛け	Dropper Rig	done	
+I_HOOK_26	hook		item	イカ仕掛け・串角	Squid Rig (Horn)	done	
+I_HOOK_27	hook		item	イカ仕掛け・スッテ	Squid Rig (Sutte)	done	
+I_HOOK_28	hook		item	胴つき仕掛け	Dropper Rig	done	
+I_HOOK_29	hook		item	サビキ仕掛け	Sabiki Rig	done	
+I_HOOK_30	hook		item	4本バリ	Quad Hook	done	
+I_LURE_00	lure		item	ミノー・フローティング	Floating Minnow	done	
+I_LURE_01	lure		item	ミノー・シンキング	Sinking Minnow	done	
+I_LURE_02	lure		item	ミノー・フローティング	Floating Minnow	done	
+I_LURE_03	lure		item	ミノー・フローティング	Floating Minnow	done	
+I_LURE_04	lure		item	ミノー・シンキング	Sinking Minnow	done	
+I_LURE_05	lure		item	ミノー・シンキング	Sinking Minnow	done	
+I_LURE_06	lure		item	ミノー・フローティング	Floating Minnow	done	
+I_LURE_07	lure		item	ミノー・シンキング	Sinking Minnow	done	
+I_LURE_08	lure		item	ミノー・フローティング	Floating Minnow	done	
+I_LURE_09	lure		item	ミノー・フローティング	Floating Minnow	done	
+I_LURE_10	lure		item	ミノー・フローティング	Floating Minnow	done	
+I_LURE_11	lure		item	ジグ	Jig	done	
+I_LURE_12	lure		item	ジグ	Jig	done	
+I_LURE_13	lure		item	ワーム	Worm Lure	done	
+I_LURE_14	lure		item	餌木	Squid Jig	done	
+I_LURE_15	lure		item	カグラ・イナダ	Kagura Fly (Inada)	done	
+I_LURE_16	lure		item	カグラ・カツオ	Kagura Fly (Skipjack)	done	
+I_LURE_17	lure		item	カグラ・メジ	Kagura Fly (Tuna)	done	
+I_LURE_18	lure		item	カグラ・シイラ	Kagura Fly (Mahi-Mahi)	done	
+I_LURE_19	lure		item	カグラ・サワラ	Kagura Fly (Mackerel)	done	
+I_LURE_20	lure		item	カグラ・マカジキ	Kagura Fly (Marlin)	done	
+I_LURE_21	lure		item	カグラ・クロカジキ	Kagura Fly (Blue Marlin)	done	
+I_LURE_22	lure		item	ツノバリ	Horn Hook	done	
+I_LURE_23	lure		item	イカ	Squid Lure	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+I_LURE_24	lure		item	トビウオ	Flying Fish Lure	done	
+I_ROD_00	rod		item	小物ザオ5ｍ	Light Rod 5 m	done	
+I_ROD_01	rod		item	磯ザオ1号5.3ｍ	Shore Rod No. 1 5.3 m	done	
+I_ROD_02	rod		item	磯ザオ3号5.3ｍ	Shore Rod No. 3 5.3 m	done	
+I_ROD_03	rod		item	磯ザオ5号5.3ｍ	Shore Rod No. 5 5.3 m	done	
+I_ROD_04	rod		item	イシダイザオ5.2ｍ	Knifejaw Rod 5.2 m	done	
+I_ROD_05	rod		item	モロコザオ5ｍ	Grouper Rod 5 m	done	
+I_ROD_06	rod		item	落とし込みザオ3ｍ	Drop Rod 3 m	done	
+I_ROD_07	rod		item	前打ちザオ5ｍ	Wall Rod 5 m	done	
+I_ROD_08	rod		item	船先調子2.5ｍ	Boat Tip-Action 2.5 m	done	
+I_ROD_09	rod		item	船中小物用2.5ｍ	Boat Light Rod 2.5 m	done	
+I_ROD_10	rod		item	船中型リール2.5ｍ	Boat Medium Reel 2.5 m	done	
+I_ROD_11	rod		item	船電動リール2.5ｍ	Boat Power Reel 2.5 m	done	
+I_ROD_12	rod		item	船大物用2.7ｍ	Boat Big-Game 2.7 m	done	
+I_ROD_13	rod		item	船深海用2.3ｍ	Boat Deep-Sea 2.3 m	done	
+I_ROD_14	rod		item	船泳がせ2.4ｍ	Boat Live-Bait 2.4 m	done	
+I_ROD_15	rod		item	船コマセ釣り用3.6ｍ	Boat Chum Rod 3.6 m	done	
+I_ROD_16	rod		item	船イカ釣り用2.4ｍ	Boat Squid Rod 2.4 m	done	
+I_ROD_17	rod		item	投げザオ4ｍ	Casting Rod 4 m	done	
+I_ROD_18	rod		item	ルアーロッド8フィート	Lure Rod 8 ft	done	
+I_ROD_19	rod		item	ルアーロッド10フィート	Lure Rod 10 ft	done	
+I_ROD_20	rod		item	ルアーロッド14フィート	Lure Rod 14 ft	done	
+I_ROD_21	rod		item	軽量級30ポンド	Light Rod 30 lb	done	
+I_ROD_22	rod		item	中量級50ポンド	Medium Rod 50 lb	done	
+I_ROD_23	rod		item	重量級80ポンド	Heavy Rod 80 lb	done	
+I_ROD_24	rod		item	超重量級130ポンド	Super-Heavy Rod 130 lb	done	
+I_FOOD_00	food		item	ジュース	Juice	done	
+I_FOOD_01	food		item	ミカン	Mandarin	done	
+I_FOOD_02	food		item	牛乳	Milk	done	
+I_FOOD_03	food		item	パン	Bread	done	
+I_FOOD_04	food		item	おむすび	Rice Ball	done	
+I_FOOD_05	food		item	日の丸弁当	Pickled Plum Lunch	done	
+I_FOOD_06	food		item	シャケ弁当	Salmon Lunch	done	
+I_FOOD_07	food		item	きのこ	Mushroom	done	
+I_FOOD_08	food		item	トコブシ	Tokobushi Abalone	done	
+I_FOOD_09	food		item	サザエ	Turban Shell	done	
+I_FOOD_10	food		item	水筒	Canteen	done	
+I_FOOD_11	food		item	空の水筒	Empty Canteen	done	
+I_TOOL_00	tool		item	カヌー	Canoe	done	
+I_TOOL_01	tool		item	虫メガネ	Magnifying Glass	done	
+I_TOOL_02	tool		item	釣りノート	Fishing Notes	done	
+I_TOOL_03	tool		item	届いた絵はがき	Postcard	done	
+I_TOOL_04	tool		item	コマセ、一杯	Chum, Full	done	
+I_TOOL_05	tool		item	コマセ、半分	Chum, Half	done	
+I_TOOL_06	tool		item	コマセ、少し	Chum, A Little	done	
+I_TOOL_07	tool		item	磯アミ容量10	Keep Net (holds 10)	done	
+I_TOOL_08	tool		item	クーラー容量20	Cooler (holds 20)	done	
+I_TOOL_09	tool		item	大型クーラー容量40	Large Cooler (holds 40)	done	
+I_TOOL_10	tool		item	磁石	Compass	done	
+I_TOOL_11	tool		item	ステレオ	Stereo	done	
+I_TOOL_12	tool		item	モノラル	Mono	done	
+I_TOOL_13	tool		item	カギ	Key	done	
+I_TOOL_14	tool		item	救命胴衣	Life Jacket	done	
+I_TOOL_15	tool		item	磯タビ	Rock Boots	done	
+I_TOOL_16	tool		item	デッキブーツ	Deck Boots	done	
+I_TOOL_17	tool		item	皮手袋	Leather Gloves	done	
+I_TOOL_18	tool		item	サングラス	Sunglasses	done	
+I_TOOL_19	tool		item	ヘッドライト	Headlight	done	
+I_TOOL_20	tool		item	タモ	Landing Net	done	
+I_TOOL_21	tool		item	ギャフ	Gaff	done	
+I_TOOL_22	tool		item	釣り新聞	Fishing News	done	
+I_TOOL_23	tool		item	海賊の地図	Pirate's Map	done	
+I_TOOL_24	tool		item	クジラのヒゲ	Whale's Whisker	done	
+I_TOOL_25	tool		item	イベント3	Event 3	done	
+I_TOOL_26	tool		item	イベント4	Event 4	done	
+I_TOOL_27	tool		item	イベント5	Event 5	done	
+I_RIG_00	rig		item	玉ウキ	Ball Float	done	
+I_RIG_01	rig		item	棒ウキ	Stick Float	done	
+I_RIG_02	rig		item	トウガラシウキ	Chili Pepper Float	done	
+I_RIG_03	rig		item	立ちウキ	Standing Float	done	
+I_RIG_04	rig		item	環付き立ウキ	Ringed Standing Float	done	
+I_RIG_05	rig		item	ブダイウキ	Parrotfish Float	done	
+I_RIG_06	rig		item	円錐ウキ	Cone Float	done	
+I_RIG_07	rig		item	発泡円錐ウキ	Foam Cone Float	done	
+I_RIG_08	rig		item	水中円錐ウキ	Underwater Cone Float	done	
+I_RIG_09	rig		item	電気ウキ	Electric Float	done	
+I_RIG_10	rig		item	ケミホタル用発泡ウキ	Glow Stick Foam Float	done	
+I_RIG_11	rig		item	飛ばしウキ	Casting Float	done	
+I_RIG_12	rig		item	シモリウキ	Shimori Float	done	
+I_RIG_13	rig		item	カミツブシ	Split Shot	done	
+I_RIG_14	rig		item	ナス型小	Small Teardrop Sinker	done	
+I_RIG_15	rig		item	スパイクテンビン	Spike Tenbin Sinker	done	
+I_RIG_16	rig		item	ジェットテンビン	Jet Tenbin Sinker	done	
+I_RIG_17	rig		item	小田原型	Odawara Sinker	done	
+I_RIG_18	rig		item	ナツメ型	Date Sinker	done	
+I_RIG_19	rig		item	ナス型大	Large Teardrop Sinker	done	
+I_RIG_20	rig		item	テンビンオモリ	Tenbin Sinker	done	
+I_RIG_21	rig		item	胴突き型+片テンビン	Dropper + Tenbin Rig	done	
+I_RIG_22	rig		item	アミカゴ	Chum Net Basket	done	
+I_RIG_23	rig		item	反転カゴ	Flip Basket	done	
+I_RIG_24	rig		item	金網カゴ	Wire Basket	done	
+I_RIG_25	rig		item	プラスチックカゴ	Plastic Basket	done	
+I_RIG_26	rig		item	金網ビシ	Wire Bishi	done	
+I_RIG_27	rig		item	プラスチックビシ	Plastic Bishi	done	
+I_RIG_28	rig		item	ステンレス缶	Stainless Can	done	
+I_RIG_29	rig		item	ケミホタル	Glow Stick	done	
+I_FOE_00	foe		enemy	フナムシ	Wharf Roach	done	full1: audit toàn văn lượt 1
+I_FOE_01	foe		enemy	ヒライソガニ	Shore Crab	done	
+I_FOE_02	foe		enemy	カラス	Crow	done	
+I_FOE_03	foe		enemy	カモメ	Seagull	done	
+I_FOE_04	foe		enemy	ミケネコ	Calico Cat	done	
+I_FOE_05	foe		enemy	ヒトデ	Starfish	done	
+I_FOE_06	foe		enemy	ナマコ	Sea Cucumber	done	
+I_FOE_07	foe		enemy	アジサシ	Tern	done	
+I_FOE_08	foe		enemy	シギ	Sandpiper	done	
+I_FOE_09	foe		enemy	ウミガメ	Sea Turtle	done	
+I_FOE_10	foe		enemy	ヤドカリ	Hermit Crab	done	
+I_FOE_11	foe		enemy	ウミウシ	Sea Slug	done	
+I_FOE_12	foe		enemy	トビ	Kite	done	
+I_FOE_13	foe		enemy	ウミウ	Cormorant	done	
+I_FOE_14	foe		enemy	カワウソ	Otter	done	
+I_FOE_15	foe		enemy	ウミネコ	Black-tailed Gull	done	
+I_FOE_16	foe		enemy	オジロワシ	White-tailed Eagle	done	
+I_FOE_17	foe		enemy	イルカ	Dolphin	done	
+I_FOE_18	foe		enemy	シュモクザメ	Hammerhead Shark	done	
+I_FOE_19	foe		enemy	ザトウクジラ	Humpback Whale	done	
+I_FOE_20	foe		enemy	イソギンチャク	Sea Anemone	done	
+I_FOE_21	foe		enemy	ヤツデヒトデ	Eight-armed Starfish	done	
+I_FOE_22	foe		enemy	イワガニ	Rock Crab	done	
+I_FOE_23	foe		enemy	ウミスズメ	Murrelet	done	
+I_FOE_24	foe		enemy	アザラシ	Seal	done	
+I_FOE_25	foe		enemy	クラゲ	Jellyfish	done	
+I_FOE_26	foe		enemy	アホウドリ	Albatross	done	
+I_FOE_27	foe		enemy	オットセイ	Fur Seal	done	
+I_FOE_28	foe		enemy	ホオジロザメ	Great White Shark	done	
+I_FOE_29	foe		enemy	マッコウクジラ	Sperm Whale	done	
+I_FOE_30	foe		enemy	ウニ	Sea Urchin	done	
+I_FOE_31	foe		enemy	カツオドリ	Booby	done	
+I_FOE_32	foe		enemy	ミズナギドリ	Shearwater	done	
+I_FOE_33	foe		enemy	ウミヘビ	Sea Snake	done	
+I_FOE_34	foe		enemy	オオナミ	Giant Wave	done	
+F000_N	fish		fish	アイゴ	Rabbitfish	done	
+F000_D	fish		fish_desc	海藻やエビ、ゴカイなどの小動物を食べる。ヒレにある棘には毒腺があるので刺されると痛い大きさのわりに引きが強い。	Eats small creatures such as shrimp[n]and ragworms, as well as seaweed. The venomous[n]spines on its fins give a painful sting. It pulls hard[n]for its size.	done	full1: audit toàn văn lượt 1
+F000_C	fish		cooking	味噌漬け・から揚げ	Miso-pickled, deep-fried	done	
+F001_N	fish		fish	アイナメ	Greenling	done	
+F001_D	fish		fish_desc	穴の中から顔を出すようにして上から落ちてくるエサを待ち構える。自分以外の卵を食べてしまうので、雄は卵を保護する。	Peeks out of its hole and waits for food[n]to fall from above. It eats the eggs of its own kind,[n]so the males stand guard over theirs.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F001_C	fish		cooking	釣りたてを刺し身	Sashimi, freshly caught	done	
+F002_N	fish		fish	アカイサキ	Sunrise Perch	done	
+F002_D	fish		fish_desc	沿岸のやや深い岩礁底に、群れをなしてすむ。沖釣りで、キンメダイに混じって釣れる。甲殻類や小魚を食べる肉食性。	Lives in schools over fairly deep coastal[n]reefs. Offshore anglers catch it along with alfonsino.[n]A meat eater that feeds on crustaceans[n]and small fish.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F002_C	fish		cooking	塩焼き・煮付け	Salt-grilled, simmered	done	
+F003_N	fish		fish	アカカマス	Red Barracuda	done	
+F003_D	fish		fish_desc	沖合いの表層、中層に群れをつくって遊泳する。イワシ、アジサバのような小魚を食べる。よく鋭い歯でハリスを切られる。	Swims in schools near the surface[n]and in midwater offshore. Eats small fish such[n]as sardines and mackerel. Often cuts your leader[n]with its sharp teeth.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F003_C	fish		cooking	塩焼き・一夜干し	Salt-grilled, half-dried	done	
+F004_N	fish		fish	アコウダイ	Red Rockfish	done	
+F004_D	fish		fish_desc	深海のタチに群れている。エビ・イカ・魚類を食べる。釣り上げる途中で水圧の変化で大きな目が飛び出すのでメヌケと呼ぶ。	Gathers at deep-sea drop-offs and eats[n]shrimp, squid and fish. Its big eyes pop out from[n]the pressure change on the way up, so it's[n]nicknamed "Menuke."	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F004_C	fish		cooking	煮付け・水炊き	Simmered, hot pot	done	
+F005_N	fish		fish	アジ	Horse Mackerel	done	
+F005_A	fish		fish	マアジ	Japanese Jack Mackerel	done	
+F005_D	fish		fish_desc	日本全土の沿岸域の中・底層域を群れをなして回游する魚。ゼンゴという棘のある鱗が側線に並んでいる。夏が旬。	Roams in schools through the middle[n]and lower waters off all of Japan's coasts. A row[n]of spiny scales called zengo runs along its side.[n]Best in summer.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F005_C	fish		cooking	たたき・刺し身	Minced raw, sashimi	done	
+F006_N	fish		fish	アナゴ	Conger Eel	done	
+F006_D	fish		fish_desc	ウナギと同様に卵からレプトケファルス幼生が育つ。鱗が無くヌルヌルしている。日中は砂中から頭を出し夜間エサを取る。	Like the freshwater eel, it hatches[n]into a leaf-shaped larva. It is slimy and has no[n]scales. Pokes its head out of the sand by day and[n]feeds at night.	done	ui14: không dồn khoảng trống vào một dòng
+F006_C	fish		cooking	テンプラ・寿司種	Tempura, sushi	done	
+F007_N	fish		fish	アカアマダイ	Red Tilefish	done	
+F007_A	fish		fish	アマダイ	Tilefish	done	
+F007_D	fish		fish_desc	砂泥地にすむ底魚で、穴を掘って隠れ家を作る。口が小さいので、エサを小さく切って付け、エサを踊らせて誘いをかける。	A bottom fish that digs its burrow in[n]sand and mud. Its mouth is small, so use small[n]pieces of bait and make them dance to tempt it.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F007_C	fish		cooking	味噌漬け・粕漬け	Pickled in miso or sake lees	done	
+F008_N	fish		fish	キアマダイ	Yellow Tilefish	done	
+F008_A	fish		fish	アマダイ	Tilefish	done	
+F008_D	fish		fish_desc	アカアマダイよりヒレなどに黄色が強い。目の下縁から口にかけて銀白色の帯が走る。あまり大きくならず、味も落ちる。	Its fins and body are yellower than[n]the red tilefish's. A silver band runs from eye[n]to mouth. It doesn't grow very big, and its flavor[n]is a step below.	done	ui14: không dồn khoảng trống vào một dòng
+F008_C	fish		cooking	味噌漬け・粕漬け	Pickled in miso or sake lees	done	
+F009_N	fish		fish	シロアマダイ	White Tilefish	done	
+F009_A	fish		fish	アマダイ	Tilefish	done	
+F009_D	fish		fish_desc	浅いところにいるのがシロアマダイ、次いでアカアマダイ、キアマダイと深くなる。アマダイの中で最も大きくなりうまい。	The white tilefish lives in the shallows,[n]the red one deeper, and the yellow one deepest.[n]This is the biggest and tastiest of the three.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F009_C	fish		cooking	味噌漬け・粕漬け	Pickled in miso or sake lees	done	
+F010_N	fish		fish	イイダコ	Webfoot Octopus	done	
+F010_D	fish		fish_desc	茹でると雌の体の中の卵が米粒に似ているので飯(イイ)ダコの名がある。おもに内湾の浅い砂地で貝殻などの巣穴にすむ。	When boiled, the eggs inside[n]the female look like grains of rice, so it's called[n]iidako, "rice octopus." Hides in shells on shallow[n]sand inside bays.	done	ui14: không dồn khoảng trống vào một dòng
+F010_C	fish		cooking	おでん種	Oden stew	done	
+F011_N	fish		fish	イサキ	Threeline Grunt	done	
+F011_D	fish		fish_desc	幼魚は3本の褐色の縦縞があるのでウリンボウ(イノシシの子供)と呼ばれる。昼間は海底近くに群れ、夜に浮上する。	The young have three brown stripes,[n]so they're called "uribo," like striped boar piglets.[n]Schools stay near the bottom by day and[n]rise at night.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F011_C	fish		cooking	塩焼き・から揚げ	Salt-grilled, deep-fried	done	
+F012_N	fish		fish	イシガキダイ	Spotted Knifejaw	done	
+F012_D	fish		fish_desc	沿岸の岩礁にすみ、くちばし状の口で、サザエ、フジツボ、ウニ、カニなどを、殻ごと噛み砕いて食べる。	Lives on coastal reefs. Its beak-like[n]mouth crunches up turban shells, barnacles, sea[n]urchins and crabs, shell and all.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F012_C	fish		cooking	刺し身・塩焼き	Sashimi, salt-grilled	done	
+F013_N	fish		fish	クチジロ	Whitemouth	done	
+F013_A	fish		fish	イシガキダイ	Spotted Knifejaw	done	
+F013_D	fish		fish_desc	イシガキダイの老成魚は石垣模様が消え、口のあたりが白くなるので、クチジロと呼ばれる。イシダイより引きが強い。	In old age, the spotted knifejaw loses[n]its pattern and turns white around the mouth,[n]hence the name. Pulls even harder than[n]the striped knifejaw.	done	ui14: không dồn khoảng trống vào một dòng
+F013_C	fish		cooking	刺し身・塩焼き	Sashimi, salt-grilled	done	
+F014_N	fish		fish	イシガレイ	Stone Flounder	done	
+F014_D	fish		fish_desc	泥よりも砂底を好む。石のような骨板が並び、表面はツルツル。雄は小さい。旬は夏、やや匂いがあるので嫌う人もいる。	Prefers sand to mud. It has rows[n]of stone-like bony plates and a smooth skin.[n]Males are small. Best in summer, but some dislike[n]its slight smell.	done	ui14: không dồn khoảng trống vào một dòng
+F014_C	fish		cooking	刺し身・煮付け	Sashimi, simmered	done	
+F015_N	fish		fish	イシダイ	Striped Knifejaw	done	
+F015_D	fish		fish_desc	くちばし状の強固な歯で、ウニや貝類などを噛み砕いて食べる。潮のぶつかる潮表、岩礁帯の底近くがポイントになる。	Its strong, beak-like teeth crush sea[n]urchins and shellfish. Look for it near the bottom of[n]reefs where currents meet.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F015_C	fish		cooking	洗・刺し身	Chilled sashimi, sashimi	done	
+F016_N	fish		fish	クチグロ	Blackmouth	done	
+F016_A	fish		fish	イシダイ	Striped Knifejaw	done	
+F016_D	fish		fish_desc	引きが強く、磯の王者。イシダイの老成魚は縞模様が消え、口のあたりが黒くなるので、クチグロと呼ばれる。	The hard-pulling king of the shore. In old[n]age, the striped knifejaw loses its stripes and turns[n]black around the mouth, hence the name.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F016_C	fish		cooking	刺し身・塩焼き	Sashimi, salt-grilled	done	
+F017_N	fish		fish	イシナギ	Striped Wreckfish	done	
+F017_A	fish		fish	オオクチイシナギ	Bigmouth Wreckfish	done	
+F017_D	fish		fish_desc	深海の岩礁帯にすむ。エサを食べた途端、根に潜ろうとする肝臓にビタミンＡを多量に含み、中毒をおこすことがある。	Lives on deep reefs and dives for the[n]rocks as soon as it bites. Its liver is so rich in[n]vitamin A that eating it can poison you.	done	ui14: không dồn khoảng trống vào một dòng
+F017_C	fish		cooking	刺し身・塩焼き	Sashimi, salt-grilled	done	
+F018_N	fish		fish	イシモチ	Croaker	done	
+F018_A	fish		fish	ニベ	Nibe Croaker	done	
+F018_D	fish		fish_desc	ウキブクロをグウグウと鳴らす。耳石が大きいのでイシモチの名がある。夜や、日中でも潮が濁っているとよく釣れる。	Makes a croaking sound with its air[n]bladder. Its Japanese name, "stone holder," comes[n]from its big ear stones. Bites at night or in murky[n]water by day.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F018_C	fish		cooking	カマボコ・さつま揚げ	Fish cake, fried fish cake	done	
+F019_N	fish		fish	イズスミ	Brassy Chub	done	
+F019_D	fish		fish_desc	沿岸に面した荒磯や、離島などに群れている、冬の磯釣りの人気魚。エビ、カニ、ハバノリ、海藻を食べる雑食性。	Gathers around rough coasts[n]and far-off islands. A popular catch for winter[n]shore fishing. Eats shrimp, crabs, haba seaweed[n]and other seaweeds.	done	ui14: không dồn khoảng trống vào một dòng
+F019_C	fish		cooking	塩焼き・味噌漬け	Salt-grilled, miso-pickled	done	
+F020_N	fish		fish	イソマグロ	Dogtooth Tuna	done	
+F020_D	fish		fish_desc	沿岸の表層を小さな群れをつくり回游する。イワシ、サバ、イカ、トビウオなどを食べる。あまりおいしくない。	Roams near the surface along the coast[n]in small schools, eating sardines, mackerel, squid[n]and flying fish. Not very tasty.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F020_C	fish		cooking	照り焼き	Teriyaki	done	
+F021_N	fish		fish	イトヨリダイ	Threadfin Bream	done	
+F021_D	fish		fish_desc	尾ビレの上が長く伸びて泳ぐとき黄色い糸を撚っているように見える。泥質の海底に生息。底生小動物を食べる肉食性。	The top of its tail fin is long, and as it[n]swims it looks like it's spinning yellow thread. Lives[n]on muddy bottoms and eats small bottom creatures.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F021_C	fish		cooking	照り焼き	Teriyaki	done	
+F022_N	fish		fish	イワシ	Sardine	done	
+F022_A	fish		fish	カタクチイワシ	Japanese Anchovy	done	
+F022_D	fish		fish_desc	沿岸の表層を回游している漁獲高が日本の漁業で最大であったこともある。潮通しがよい防波堤の先端がポイント。	Roams near the surface along the coast.[n]It was once the biggest catch in all of Japan's[n]fisheries. Try breakwater tips where the tide flows[n]well.	done	ui14: không dồn khoảng trống vào một dòng
+F022_C	fish		cooking	塩焼き・つみれ	Salt-grilled, fish balls	done	
+F023_N	fish		fish	ウマヅラハギ	Horseface Filefish	done	
+F023_D	fish		fish_desc	口が小さくエサをかじるエサ取りの名人。顔が長く、馬の面に似ていることから名付けられた。マダイの外道によく掛かる。	A master bait thief that nibbles with its[n]small mouth. Named for its long, horse-like face.[n]Often hooked by anglers after red sea bream.	done	ui14: không dồn khoảng trống vào một dòng
+F023_C	fish		cooking	干物・薄造り・鍋物	Dried, thin sashimi, hot pot	done	
+F024_N	fish		fish	ウミタナゴ	Surfperch	done	
+F024_D	fish		fish_desc	胎生なので、卵では産まず秋ごろ交尾して、翌春に仔魚を産む。海底が岩礁で海藻が生えているところがポイント。	Bears live young instead of laying eggs.[n]Mates around fall and gives birth the next spring.[n]Look for it over rocky bottoms with seaweed.	done	audit2: F2: tên, thuật ngữ, từ vựng thống nhất
+F024_C	fish		cooking	煮付け・塩焼き	Simmered, salt-grilled	done	
+F025_N	fish		fish	ウメイロ	False Fusilier	done	
+F025_D	fish		fish_desc	深場の岩礁帯に生息する。引きが強く、味もよい。小魚、イカエビなどを食べる肉食性。背面が梅の実のような色。	Lives on deep reefs. It pulls hard and[n]tastes good, too. A meat eater that feeds on small[n]fish, squid and shrimp. Its back is the color of a[n]ripe plum.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F025_C	fish		cooking	煮付け・塩焼き	Simmered, salt-grilled	done	
+F026_N	fish		fish	オキザワラ	Snake Mackerel	done	
+F026_A	fish		fish	クロシビカマス	Roudi Escolar	done	
+F026_D	fish		fish_desc	大陸棚の海底にすみ、夜間浮上してくる。アコウダイの外道でハリに掛かる。エビ、カニ、イカを食べる肉食性。	Lives on the continental shelf floor and[n]rises at night. Sometimes hooked by red rockfish[n]anglers. A meat eater that feeds on shrimp, crab[n]and squid.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F026_C	fish		cooking	カマボコ	Fish cake	done	
+F027_N	fish		fish	オニオコゼ	Devil Stinger	done	
+F027_D	fish		fish_desc	背ビレの棘は鋭く、毒腺があり、刺されるとひどく痛む。鱗が無く、皮膚は柔らかい。砂泥地にすみ、底生動物を食べる。	The sharp spines on its back[n]are venomous and hurt terribly. It has soft[n]skin and no scales. Lives in sand and mud and[n]eats bottom creatures.	done	ui14: không dồn khoảng trống vào một dòng
+F027_C	fish		cooking	刺し身・椀種	Sashimi, clear soup	done	
+F028_N	fish		fish	カイワリ	Whitefin Trevally	done	
+F028_D	fish		fish_desc	背ビレと尻ビレに黒縦帯がある。砂泥底のゴカイ類やエビ貝類を掘り出して食べる。沿岸の浅場からやや深い砂泥底に生息。	Has a black band on its dorsal[n]and anal fins. Digs worms, shrimp and shellfish[n]out of the sand and mud, from the shallows to[n]fairly deep water.	done	ui14: không dồn khoảng trống vào một dòng
+F028_C	fish		cooking	造り・塩焼き	Sashimi, salt-grilled	done	
+F029_N	fish		fish	カサゴ	Marbled Rockfish	done	
+F029_D	fish		fish_desc	目の前にエサがあると見境なしに飛びつく。鋭い背ビレに注意。冬から早春にかけて交尾をして仔魚を産む卵胎生。	Pounces on any food it sees without[n]a second thought. Watch out for its sharp[n]dorsal fin. Mates from winter to early spring and[n]bears live young.	done	ui14: không dồn khoảng trống vào một dòng
+F029_C	fish		cooking	煮付け・塩焼き	Simmered, salt-grilled	done	
+F030_N	fish		fish	カツオ	Skipjack Tuna	done	
+F030_D	fish		fish_desc	大群で沿岸から外洋の表層を時速40キロ以上で泳ぐ。春夏に北上し、秋冬に南下して適水温を回游する。イワシ類を食べる。	Huge schools swim near the surface[n]at over 40 km/h. Goes north in spring and summer[n]and south in fall and winter to stay in warm[n]water. Eats sardines.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F030_C	fish		cooking	たたき・かつお節	Seared, dried flakes	done	
+F031_N	fish		fish	カッポレ	Black Trevally	done	
+F031_D	fish		fish_desc	側線の尾ビレ近くに黒色のゼンゴがある。磯やサンゴ礁の潮通しのよい斜面に生息する。魚を好んで食べる肉食性。	Has black, spiny scales on its side[n]near the tail. Lives on the slopes of reefs[n]and coral where the tide flows well. A meat eater[n]that loves fish.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F031_C	fish		cooking	刺し身・塩焼き	Sashimi, salt-grilled	done	
+F032_A	fish		fish	欠番	---	done	
+F033_N	fish		fish	カレイ	Flounder	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+F033_A	fish		fish	マガレイ	Littlemouth Flounder	done	
+F033_D	fish		fish_desc	体の色を周りにあわせて変えたり、模様をまねしたりする。日本海でよく釣れ、「クチボソ」といわれ、ほっそりしている。	Changes its color and even its pattern[n]to match its surroundings. Often caught[n]in the Sea of Japan, where the slender ones[n]are called "kuchiboso."	done	ui14: không dồn khoảng trống vào một dòng
+F033_C	fish		cooking	煮付け・から揚げ	Simmered, deep-fried	done	
+F034_N	fish		fish	カワハギ	Filefish	done	
+F034_D	fish		fish_desc	ザラザラしてヤスリのような固い皮に覆われている。エサ取りの名手。雑食性で、小魚、甲殻類貝類、海藻なども食べる。	Covered in tough skin as rough as a file.[n]A master bait thief that eats anything: small fish,[n]crustaceans, shellfish and seaweed.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F034_C	fish		cooking	肝がうまい	The liver is delicious	done	
+F035_N	fish		fish	ガンギエイ	Skate	done	
+F035_D	fish		fish_desc	浅場からやや深い海底に生息する。尾部に雄は1列、雌は3列の棘が並ぶ。底引網で漁獲され、練製品の原料となる。	Lives on the bottom, from the shallows[n]to fairly deep water. The male has one row of[n]thorns on its tail; the female has three. Made into[n]fish paste.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F035_C	fish		cooking	カマボコ	Fish cake	done	
+F036_N	fish		fish	カンダイ	Bulgehead Wrasse	done	
+F036_A	fish		fish	コブダイ	Asian Sheepshead	done	
+F036_D	fish		fish_desc	雄は額がこぶ状にふくれる貝類、甲殻類などを大きなアゴでもぎ取り、頑丈な歯で砕く。夫婦で海藻の多い岩礁にすむ。	The male has a big bump on its forehead.[n]Tears off shellfish and crabs with its huge[n]jaws and crushes them. Pairs live on reefs[n]thick with seaweed.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F036_C	fish		cooking	から揚げ	Deep-fried	done	
+F037_N	fish		fish	カンパチ	Amberjack	done	
+F037_D	fish		fish_desc	目に黒褐色の斜走帯があり背から見ると「八」の字に見えるので、カンパチの名が付いた。大きいものは味がよくない。	From above, the dark bands by its eyes[n]look like the character for "eight" (hachi), hence its[n]name, kanpachi. The big ones don't taste as good.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F037_C	fish		cooking	高級魚・刺し身	A prized fish, sashimi	done	
+F038_N	fish		fish	キダイ	Yellow Sea Bream	done	
+F038_D	fish		fish_desc	マダイ、チダイに比べやや黄みを帯びる。やや深場の大陸棚の泥底にいる。エビ、カニ、イカ、小型魚を食べる。	A little yellower than the red[n]and crimson sea bream. Lives on the muddy floor[n]of the continental shelf. Eats shrimp, crab, squid[n]and small fish.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F038_C	fish		cooking	マダイの代用品	A stand-in for red sea bream	done	audit1: F1: đúng nghĩa JP, trật tự tiêu đề báo
+F039_N	fish		fish	キタマクラ	Sharpnose Puffer	done	
+F039_D	fish		fish_desc	磯釣りで外道で掛かる、有毒の小型のフグ。沿岸の岩礁域で釣れる。倉欲な肉食性で小動物を食べる。エサ取りの名手。	A small, poisonous puffer often hooked[n]by shore anglers. Found around coastal reefs. A[n]greedy meat eater and a master bait thief.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F039_C	fish		cooking	食べない	Not eaten	done	
+F040_N	fish		fish	キツネダイ	Foxfish	done	
+F040_D	fish		fish_desc	やや深い岩礁域に生息。底生動物を主食にする。吻の先端がとがり、長い。背ビレ中央に大きな黒斑がある。	Lives on fairly deep reefs and feeds[n]mainly on bottom creatures. Has a long, pointed[n]snout and a big black spot in the middle of its[n]dorsal fin.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F040_C	fish		cooking	から揚げ	Deep-fried	done	
+F041_N	fish		fish	キワダマグロ	Yellowfin Tuna	done	
+F041_A	fish		fish	キハダ	Kihada	done	
+F041_D	fish		fish_desc	第2背ビレと尻ビレは黄色で高く鎌状に伸びている。薄いピンク色の身は、脂肪が少なくよく締まっている。	Its second dorsal and anal fins are[n]yellow, tall and curved like sickles. Its light pink[n]meat is firm and has little fat.	done	ui14: không dồn khoảng trống vào một dòng
+F041_C	fish		cooking	刺し身・寿司	Sashimi, sushi	done	
+F042_N	fish		fish	キンメダイ	Alfonsino	done	
+F042_D	fish		fish_desc	体は紅色で目は大きく黄金色。昼間は深海にすむが、夜になると表層に浮いてくる。小魚、イカ、エビなどを食べる。	Has a crimson body and big golden eyes.[n]Stays in the deep sea by day, but rises to the[n]surface at night. Eats small fish, squid and shrimp.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F042_C	fish		cooking	刺し身・煮付け	Sashimi, simmered	done	
+F043_N	fish		fish	クサフグ	Grass Puffer	done	
+F043_D	fish		fish_desc	汽水域を含む沿岸から内湾の浅いところ、岩礁、藻場に生息。怒ると体を大きくふくらませる。猛毒。	Lives in brackish and shallow coastal[n]waters, bays, reefs and seaweed beds. Swells up[n]big when it's angry. Deadly poisonous.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F043_C	fish		cooking	あまり食べない	Rarely eaten	done	
+F044_N	fish		fish	クロカジキ	Blue Marlin	done	
+F044_A	fish		fish	ブルーマーリン	Kurokajiki	done	
+F044_D	fish		fish_desc	生きているときにコバルト色が見られるのでブルーマーリンと呼ばれる。ハリに掛かってからのファイトが最高。	It shines cobalt blue while it's alive,[n]hence the name blue marlin. Once hooked, it puts up[n]the greatest fight of all.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F044_C	fish		cooking	刺し身・味噌漬け	Sashimi, miso-pickled	done	
+F045_N	fish		fish	クロダイ	Black Sea Bream	done	
+F045_D	fish		fish_desc	幼魚は釣り上げたとたん糞をするので「ババタレ」と呼んだりする。雄から雌へ性転換をする悪食でなんでも食べる。	The young poop the moment they're[n]caught, so some call them "babatare." Changes[n]from male to female as it grows, and will eat[n]just about anything.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F045_C	fish		cooking	造り・塩焼き	Sashimi, salt-grilled	done	
+F046_N	fish		fish	クロマグロ	Bluefin Tuna	done	
+F046_D	fish		fish_desc	一般にマグロといえば、クロマグロ。日本からアメリカ西海岸まで回游して帰ってくる。成魚は時速150キロで泳ぐ。	When people say "tuna," they mean this[n]one. Swims from Japan to America's west coast and[n]back. Adults can swim at up to 150 km/h.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F046_C	fish		cooking	刺し身・寿司	Sashimi, sushi	done	
+F047_N	fish		fish	メジマグロ	Young Bluefin	done	
+F047_A	fish		fish	クロマグロ	Bluefin Tuna	done	
+F047_D	fish		fish_desc	クロマグロの若魚、2ー3歳魚のこと。クロマグロの旬は冬だが、メジマグロは春夏がおいしいといわれる。	A young bluefin two or three years old,[n]known as "meji." Bluefin are best in winter, but meji[n]are said to taste better in spring and summer.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F047_C	fish		cooking	刺し身・寿司	Sashimi, sushi	done	
+F048_N	fish		fish	コウイカ	Cuttlefish	done	
+F048_A	fish		fish	スミイカ	Ink Squid	done	
+F048_D	fish		fish_desc	腹に楕円形の貝殻(イカの甲)が入っているのでコウイカ。取り込むとき、強烈なスミを出すので注意。	Named for the oval shell inside its belly.[n]Be careful when you land it, because it squirts a[n]powerful blast of ink.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F048_C	fish		cooking	刺し身・スルメ	Sashimi, dried squid	done	
+F049_N	fish		fish	コチ	Flathead	done	
+F049_A	fish		fish	マゴチ	Bartail Flathead	done	
+F049_D	fish		fish_desc	砂泥底にすみ、エサは生きたエビやハゼなどを使う。早アワセは禁物である。夏が旬で肉量が多くやわらかくクセのない白身。	Lives on sand and mud. Use live shrimp[n]or goby for bait, and don't strike too early. Best in[n]summer, with plenty of soft, mild white meat.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F049_C	fish		cooking	味噌汁美味	Delicious in miso soup	done	
+F050_N	fish		fish	コノシロ	Gizzard Shad	done	
+F050_D	fish		fish_desc	若魚はコハダという。肩部に黒い斑があり、夏は沿岸域に多く冬には内湾にいて、小型のプランクトン、小動物などを食べる。	The young are called kohada. Has a black[n]spot on its shoulder. Common along the coast in[n]summer and in bays in winter. Eats plankton and[n]small creatures.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F050_C	fish		cooking	塩焼き・あわ漬け	Salt-grilled, millet-pickled	done	
+F051_N	fish		fish	サッパ	Sardinella	done	
+F051_D	fish		fish_desc	内湾や、河口汽水域の砂泥底域に多い。瀬戸内ではママカリ(とても美味しいので飯を借りにいく)と呼ばれ酢漬けが名産。	Common over sand and mud in bays[n]and river mouths. Called "mamakari," "rice[n]borrower," because you'll run out and borrow more[n]rice. Famous pickled.	done	ui14: không dồn khoảng trống vào một dòng
+F051_C	fish		cooking	酢漬け	Pickled in vinegar	done	
+F052_N	fish		fish	サバ	Mackerel	done	
+F052_D	fish		fish_desc	沿岸を大群で回游する。主として小魚、大形プランクトンを食べる。「サバの生き腐れ」といわれ、鮮度が落ちやすい。	Roams the coast in huge schools, eating[n]mainly small fish and large plankton. "Mackerel rots[n]alive," they say, because it spoils so quickly.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F052_C	fish		cooking	しめサバ・カン詰	Cured in vinegar, canned	done	
+F053_N	fish		fish	サヨリ	Halfbeak	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+F053_D	fish		fish_desc	沿岸を小さな群れで表層を泳ぐ。下アゴの先端が赤い口紅のように見える。動物性プランクトンやエビ類をすくって食べる。	Swims in small schools near the surface[n]along the coast. The tip of its lower jaw looks like[n]red lipstick. Scoops up plankton and tiny shrimp.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F053_C	fish		cooking	糸造り・干物	Thin-sliced sashimi, dried	done	
+F054_N	fish		fish	サワラ	Spanish Mackerel	done	
+F054_D	fish		fish_desc	サゴシ・ナギ・サワラと名前を変える出世魚。沿岸の表層を泳ぐ回游魚。冬は沖合の深いところに移動する。	Its name changes as it grows: sagoshi,[n]nagi, then sawara. Swims near the surface[n]along the coast, and moves to deeper water[n]offshore in winter.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F054_C	fish		cooking	刺し身・照り焼き	Sashimi, teriyaki	done	
+F055_N	fish		fish	シイラ	Mahi-Mahi	done	
+F055_D	fish		fish_desc	黒潮流域の外洋の表層近くを群泳して、おもに魚を食べる。流木など海上の浮遊物に集まる性質がある。	Swims in schools near the surface of the[n]open sea along the Black Current. Eats mostly fish.[n]Likes to gather around driftwood and other floating[n]things.	done	ui14: không dồn khoảng trống vào một dòng
+F055_C	fish		cooking	刺し身・照り焼き	Sashimi, teriyaki	done	
+F056_N	fish		fish	シマアジ	Striped Jack	done	
+F056_D	fish		fish_desc	近海魚で回游してくるが、湾内までは入ってこない。大型を東京では「オオカミ」という。馬力のあるファイターです。	Roams near the coast but doesn't come[n]into bays. In Tokyo, the big ones are called[n]"wolves." A fighter with real horsepower.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F056_C	fish		cooking	高級魚・刺し身	A prized fish, sashimi	done	
+F057_N	fish		fish	シマガツオ	Pomfret	done	
+F057_D	fish		fish_desc	頭を押しつぶしたような形をしている。生きているときは銀白色で死ぬと黒褐色になる。沖合の深場で群れをなして遊泳する。	Its head looks squashed flat. Silvery[n]white when alive, it turns blackish brown when it[n]dies. Swims in schools in deep water offshore.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F057_C	fish		cooking	フライ・ムニエル	Fried, meuniere	done	
+F058_N	fish		fish	シャコ	Mantis Shrimp	done	
+F058_D	fish		fish_desc	内湾の砂泥底にすむ。夜間に穴から出て鎌状の脚で小甲殻類や小魚をとらえて食べる。雌は卵を口もとにかかえて孵化させる。	Lives in the sand and mud of bays.[n]Leaves its burrow at night to catch small[n]crustaceans and fish with its scythe-like legs.[n]Females brood eggs at the mouth.	done	full1b: audit toàn văn lượt 1b
+F058_C	fish		cooking	酢の物・寿司種	Vinegared, sushi	done	
+F059_N	fish		fish	シロギス	Whiting	done	
+F059_D	fish		fish_desc	警戒心が強く、驚くと砂中に潜りこむ習性がある。沿岸の砂底や岩礁の様な変化に富んだ場所がポイント。	Very wary, it dives into the sand when[n]startled. Look for it on sandy bottoms and in varied[n]places such as around reefs.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F059_C	fish		cooking	テンプラ・焼き魚	Tempura, grilled	done	
+F060_N	fish		fish	スケトウダラ	Walleye Pollock	done	
+F060_D	fish		fish_desc	冷たい北の海の大陸棚の深場の釣り。中層に大きな群れをつくり回游する。卵巣を塩漬けにしたのがタラコである。	Caught deep on the continental shelf in[n]cold northern seas. Roams midwater in huge schools.[n]Its salted roe is known as tarako.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F060_C	fish		cooking	カマボコ・タラコ	Fish cake, salted roe	done	
+F061_N	fish		fish	スズキ	Sea Bass	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+F061_D	fish		fish_desc	幼魚をセイゴ、やや大きいものをフッコ、成魚をスズキと呼ぶ出世魚。海のルアー釣りで人気が高い。夜間が活発。	Called seigo when young, fukko when a[n]bit bigger, and suzuki when full grown. A favorite of[n]lure anglers. Most active at night.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F061_C	fish		cooking	洗・刺し身	Chilled sashimi, sashimi	done	
+F062_N	fish		fish	スルメイカ	Flying Squid	done	
+F062_D	fish		fish_desc	黒潮と対馬海流に流されながら成長し、成熟すると南下する雌は若いうちに雄から精子を受け取り、単独で産卵する。	Grows as it drifts on the Black[n]and Tsushima Currents, then heads south.[n]Females take sperm from males while young and lay[n]their eggs alone.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F062_C	fish		cooking	スルメ・塩辛	Dried squid, salted squid	done	
+F063_N	fish		fish	ソイ	Soi Rockfish	done	
+F063_A	fish		fish	キツネメバル	Fox Jacopever	done	
+F063_D	fish		fish_desc	卵胎生で冬から春に仔魚を産む。日中岩陰にじっとしていて夜間活発に小甲殻類やゴカイ類を食べる。	Bears live young from winter to spring.[n]Stays still in the shade of rocks by day, and hunts[n]small crustaceans and worms at night.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F063_C	fish		cooking	塩焼き・から揚げ	Salt-grilled, deep-fried	done	
+F064_N	fish		fish	タカベ	Butterfish	done	
+F064_D	fish		fish_desc	沿岸の岩礁の多い場所にすみ深場で大群をつくる。背が青緑で幅広い黄色の縦帯が1本、尾ビレまで延びている。	Lives along rocky coasts and forms huge[n]schools in deep water. Its back is blue-green, with[n]one wide yellow band running all the way to its tail.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F064_C	fish		cooking	焼き魚	Grilled	done	
+F065_N	fish		fish	タチウオ	Cutlassfish	done	
+F065_D	fish		fish_desc	「太刀魚」まさしく太刀のような長い魚。体表の銀粉状のグアニンは模造真珠の原料になる。夜に小魚を追って浮上してくる。	A long fish that really does look like a[n]sword. The silver dust on its skin is used to make[n]fake pearls. Rises at night to chase small fish.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F065_C	fish		cooking	造り・塩焼き	Sashimi, salt-grilled	done	
+F066_N	fish		fish	チカメキントキ	Longfin Bigeye	done	
+F066_D	fish		fish_desc	卵型で目も口も大きい。深場の岩礁のある海底にすみ、群れをつくる。肉食性で小魚、甲殻類、ゴカイ類を食べる。	Egg-shaped, with a big mouth and big[n]eyes. Lives in schools over deep, rocky bottoms.[n]Eats small fish, crustaceans and worms.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F066_C	fish		cooking	薄造り・煮付け	Thin sashimi, simmered	done	
+F067_N	fish		fish	チダイ	Crimson Sea Bream	done	
+F067_A	fish		fish	ハナダイ	Flower Bream	done	
+F067_D	fish		fish_desc	岩礁帯のある海底のやや深いところに単独ですみ、小魚、甲殻類、ウニ、ゴカイ類などを食べる。マダイの代用品。	Lives alone over fairly deep reefs. Eats[n]small fish, crustaceans, sea urchins and worms. A[n]substitute for red sea bream.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F067_C	fish		cooking	刺し身・潮汁	Sashimi, clear soup	done	
+F068_N	fish		fish	ツムブリ	Rainbow Runner	done	
+F068_D	fish		fish_desc	外洋性の表層回游魚で磯に近づいてくることが多い。ハリ掛かりすると一気に走り出すので、磯のスプリンターと呼ばれる。	An open-sea fish that roams near the[n]surface and often comes close to shore. Takes off[n]like a shot when hooked, so it's called the sprinter[n]of the shore.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F068_C	fish		cooking	刺し身・塩焼き	Sashimi, salt-grilled	done	
+F069_N	fish		fish	ハオコゼ	Velvetfish	done	
+F069_D	fish		fish_desc	背ビレに毒があり、刺されると非常に痛い。ハリをはずす時は注意する。藻の多い磯場や、防波堤周りに群れている。	The venom in its dorsal fin gives a very[n]painful sting, so be careful when you unhook it.[n]Gathers around weedy shores and breakwaters.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F069_C	fish		cooking	食べない	Not eaten	done	
+F070_N	fish		fish	ハコフグ	Boxfish	done	
+F070_D	fish		fish_desc	堅い甲で覆われた、箱型のフグ。無毒で堅い甲を取りのぞくと食べられる。沿岸の磯や珊瑚礁に生息する。	A box-shaped puffer covered in a hard[n]shell. It isn't poisonous, and you can eat it once[n]the shell is removed. Lives on rocky shores and[n]coral reefs.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F070_C	fish		cooking	あまり食べない	Rarely eaten	done	
+F071_N	fish		fish	バショウカジキ	Sailfish	done	
+F071_A	fish		fish	セイルフィッシュ	Basho-kajiki	done	
+F071_D	fish		fish_desc	背ビレが芭蕉の葉に似ているのでこの名が付いた。ヨットのセイルのように大きく広がるのでセイルフィッシュともいう。	Its dorsal fin looks like a banana leaf[n](basho), hence its Japanese name. The fin spreads[n]like a yacht's sail, so it's also called sailfish.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F071_C	fish		cooking	塩焼き・照り焼き	Salt-grilled, teriyaki	done	
+F072_N	fish		fish	ハゼ	Goby	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+F072_D	fish		fish_desc	ゴカイ類や藻類を食べる。産卵期は冬で、泥底に出口が数個ある穴を掘って産卵。寿命が短く1年で死んでしまう。	Eats worms and algae. In winter it digs a[n]burrow with several exits in the mud and lays its[n]eggs there. It lives for only one year.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F072_C	fish		cooking	テンプラ	Tempura	done	
+F073_A	fish		fish	欠番	---	done	
+F074_N	fish		fish	ハマダイ	Ruby Snapper	done	
+F074_D	fish		fish_desc	深海の岩礁底で落ち込む斜面に群れている。肉食性で小魚、エビ、カニ、イカ類を食べる。大きな目が特徴。	Gathers on slopes that drop away from[n]deep-sea reefs. A meat eater that feeds on small[n]fish, shrimp, crab and squid. Known for its big eyes.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F074_C	fish		cooking	刺し身・焼き物	Sashimi, grilled	done	
+F075_N	fish		fish	ハリセンボン	Porcupinefish	done	
+F075_D	fish		fish_desc	体が強い長い棘で覆われ、水を飲み込み体を球形にふくらませることができる。浅い岩礁、珊瑚礁にすむ。	Its body is covered in long, strong[n]spines. It can swallow water and puff itself up into[n]a ball. Lives on shallow reefs and coral.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F075_C	fish		cooking	食べない	Not eaten	done	
+F076_N	fish		fish	ヒメダイ	Lavender Snapper	done	
+F076_D	fish		fish_desc	沿岸のやや深い岩礁底にすむ。肉食性で小魚、エビ、カニを食べる。舌の上に細かい歯がある。尾ビレが深く切れ込んでいる。	Lives over fairly deep coastal reefs and[n]eats small fish, shrimp and crab. Has tiny teeth on[n]its tongue and a deeply forked tail fin.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F076_C	fish		cooking	刺し身	Sashimi	done	
+F077_N	fish		fish	ワタリガニ	Swimming Crab	done	
+F077_D	fish		fish_desc	4本めの後ろ脚の先がうちわ状になっていて泳ぐのに使う。シロギスの投げ釣りで釣れる時もある。外洋の砂浜や湾内にすむ。	The tips of its fourth pair of legs[n]are shaped like paddles, for swimming. Sometimes[n]caught when casting for whiting. Lives on beaches[n]and in bays.	done	ui14: không dồn khoảng trống vào một dòng
+F077_C	fish		cooking	味噌汁・塩ゆで	Miso soup, salt-boiled	done	
+F078_N	fish		fish	ヒラマサ	Kingfish	done	
+F078_D	fish		fish_desc	ハリに掛かると最後までこちらを向かずに泳ぎまわる。スピード、パワーとも最高のファイター。夏から秋に回游してくる。	Once hooked, it runs to the very end and[n]never turns toward you. The ultimate fighter in both[n]speed and power. Comes around from summer to fall.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F078_C	fish		cooking	刺し身美味	Delicious as sashimi	done	
+F079_N	fish		fish	ヒラメ	Halibut	done	
+F079_D	fish		fish_desc	「左ヒラメの右カレイ」といわれるように眼は左側。ポイントは岩礁帯、根の周辺で生きた魚を追いかけ捕食する。旬は冬。	"Halibut left, flounder right," the saying[n]goes, and its eyes are on the left. Chases live fish[n]around reefs and rocks. Best in winter.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F079_C	fish		cooking	刺し身	Sashimi	done	
+F080_N	fish		fish	ビンナガ	Albacore	done	
+F080_D	fish		fish_desc	温暖な海を回游している。胸ビレが長いのが特徴。マグロには珍しく赤身が少ないので、刺し身や寿司種には向かない。	Roams warm seas. Known for its long[n]pectoral fins. Unusually for a tuna, it has little red[n]meat, so it isn't suited to sashimi or sushi.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F080_C	fish		cooking	シーチキン	Canned tuna	done	
+F081_N	fish		fish	ブダイ	Parrotfish	done	
+F081_D	fish		fish_desc	雄は青みが強く、雌は赤みが強い。熱帯魚のようだが北の方までいる。大きな顔に小さな口で歯が沢山生えている。冬が旬。	Males are bluish and females reddish. It[n]looks tropical, but it lives fairly far north. Has a big[n]face and a small mouth full of teeth. Best in winter.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F081_C	fish		cooking	刺し身	Sashimi	done	
+F082_N	fish		fish	ワカシ	Wakashi	done	
+F082_A	fish		fish	ブリ	Yellowtail	done	
+F082_D	fish		fish_desc	出世魚で名前が変わる。ワカシ・イナダ・ワラサ・ブリとなる。ワカシ級で30㎝以上。幼魚はモジャコと呼ばれる。	Its name changes as it grows: wakashi,[n]inada, warasa, then buri (yellowtail). A wakashi is[n]over 30 cm. The tiny young are called mojako.	done	full1: audit toàn văn lượt 1
+F082_C	fish		cooking	刺し身・照り焼き	Sashimi, teriyaki	done	
+F083_N	fish		fish	イナダ	Inada	done	
+F083_A	fish		fish	ブリ	Yellowtail	done	
+F083_D	fish		fish_desc	出世魚で名前が変わる。ワカシ・イナダ・ワラサ・ブリとなる。イナダ級で40㎝。タナは中層から底層20ー50ｍ。	Its name changes as it grows: wakashi,[n]inada, warasa, then buri (yellowtail). An inada is[n]about 40 cm. Fish for it at a depth of 20 to[n]50 m.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F083_C	fish		cooking	刺し身・照り焼き	Sashimi, teriyaki	done	
+F084_N	fish		fish	ワラサ	Warasa	done	
+F084_A	fish		fish	ブリ	Yellowtail	done	
+F084_D	fish		fish_desc	出世魚で名前が変わる。ワカシ・イナダ・ワラサ・ブリとなる。ワラサ級で70㎝。秋になると沿岸の岩礁周りを回游する。	Its name changes as it grows: wakashi,[n]inada, warasa, then buri (yellowtail). A warasa is[n]about 70 cm. Roams coastal reefs in the fall.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F084_C	fish		cooking	刺し身・照り焼き	Sashimi, teriyaki	done	
+F085_N	fish		fish	ブリ	Yellowtail	done	
+F085_D	fish		fish_desc	出世魚で名前が変わる。10キロ以上をブリと呼ぶ。トローリングやルアーでも狙える。寒ブリが脂ものってうまい。	Its name changes as it grows. Over 10[n]kg, it's called buri, or yellowtail. Try trolling or[n]lures. Winter yellowtail is rich with fat and delicious.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F085_C	fish		cooking	照り焼き・塩焼き	Teriyaki, salt-grilled	done	
+F086_N	fish		fish	ベラ	Wrasse	done	
+F086_A	fish		fish	キュウセン	Kyusen Wrasse	done	
+F086_D	fish		fish_desc	岩礁がある砂地を好み、雑食性。雄は青みが強くアオベラ雌は赤みが強くアカベラと呼ぶ。夜間は砂に潜り睡眠をとる。	Eats anything and likes sand near rocks.[n]Males are bluish and called blue wrasse; females[n]are reddish and called red wrasse. Sleeps in the[n]sand at night.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F086_C	fish		cooking	煮付け・南蛮漬け	Simmered, spicy marinade	done	
+F087_N	fish		fish	ホウボウ	Gurnard	done	
+F087_D	fish		fish_desc	胸ビレ下部の3本の軟条が分離していて、海底を歩ける。夕方にウキブクロでポーッ、ポーッと音を出して鳴く。	The three lowest rays of its pectoral fins[n]are separate, so it can walk on the sea floor. At[n]dusk it hoots with its air bladder.	done	full1: audit toàn văn lượt 1
+F087_C	fish		cooking	塩焼き・から揚げ	Salt-grilled, deep-fried	done	
+F088_N	fish		fish	イナ	Ina Mullet	done	
+F088_A	fish		fish	ボラ	Mullet	done	
+F088_D	fish		fish_desc	イナ、ボラ、トドと成長につれて名前が変わる。雑魚は河口域や淡水域にすみ、秋に沖の深みに移動する。	Its name changes as it grows: ina, bora,[n]then todo. The young live in river mouths and fresh[n]water, and move to the deep offshore in fall.	done	audit2: F2: tên, thuật ngữ, từ vựng thống nhất
+F088_C	fish		cooking	カラスミ	Dried roe	done	
+F089_N	fish		fish	ボラ	Mullet	done	
+F089_A	fish		fish	ボラ	Mullet	done	
+F089_D	fish		fish_desc	ボラが成長につれて名前が変わり、最後にトドになることから「とどのつまり」という。結局のところと言う意味。	The mullet's name keeps changing until[n]it's finally called todo. That's where the phrase[n]"todo no tsumari," meaning "in the end," comes[n]from.	done	ui14: không dồn khoảng trống vào một dòng
+F089_C	fish		cooking	カラスミ	Dried roe	done	
+F090_N	fish		fish	マコガレイ	Marbled Flounder	done	
+F090_D	fish		fish_desc	泥砂底を好み、眼は体の右側にある。雌は雄の倍ぐらい大きくなる。旬は冬、カレイの中で、もっとも美味。	Prefers mud and sand. Its eyes[n]are on its right side. Females grow about twice[n]as big as males. Best in winter, and the tastiest[n]flounder of all.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F090_C	fish		cooking	刺し身・洗	Sashimi, chilled sashimi	done	
+F091_N	fish		fish	マダイ	Red Sea Bream	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+F091_D	fish		fish_desc	「海魚の王者」赤色に青緑色の斑点のある魚。岩礁帯に群れている。貝類・甲殻類を丈夫な歯で噛み砕いて食べる。	The "king of sea fish," red with[n]blue-green spots. Gathers around reefs. Crushes[n]shellfish and crustaceans with its strong teeth.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F091_C	fish		cooking	刺し身・兜焼き	Sashimi, roasted head	done	
+F092_N	fish		fish	マダコ	Octopus	done	
+F092_D	fish		fish_desc	沿岸の岩礁帯の岩穴やくぼみにすむ。日中はじっとしていて夜間、エビ、カニ、貝類、ウニ類などを食べる。	Lives in holes and hollows on coastal[n]reefs. Stays still by day, then comes out at night[n]to eat shrimp, crabs, shellfish and sea urchins.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F092_C	fish		cooking	刺し身・酢だこ	Sashimi, vinegared	done	
+F093_N	fish		fish	マハタ	Sevenband Grouper	done	
+F093_D	fish		fish_desc	岩礁の多い沿岸のやや深いところにすむ。夜行性が強く、エビイカ、カニ、小魚などを食べる雑食性。	Lives in fairly deep, rocky coastal[n]waters. Very active at night. Eats shrimp, squid,[n]crab, small fish and more.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F093_C	fish		cooking	鍋物・粕漬け	Hot pot, sake lees pickle	done	
+F094_N	fish		fish	マフグ	Purple Puffer	done	
+F094_A	fish		fish	ショウサイフグ	Shosai Puffer	done	
+F094_D	fish		fish_desc	危険を感じると水や空気を吸い込んで、腹をふくらませる。卵巣肝臓に猛毒があるので、素人は調理できない。	Gulps water or air to swell its belly when[n]it senses danger. Its ovaries and liver are deadly[n]poisonous, so amateurs must never cook it.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F094_C	fish		cooking	食べない	Not eaten	done	
+F095_N	fish		fish	マンボウ	Ocean Sunfish	done	
+F095_D	fish		fish_desc	尾ビレが無いので、活発に泳げない。クラゲ類を食べている3億粒の卵を産み、孵化後はフグの形をしているが変態をする。	With no tail fin, it can't swim very[n]actively. Eats jellyfish. Lays 300 million eggs. The[n]young look like puffers at first, then change shape.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F095_C	fish		cooking	酢の物	Vinegared	done	
+F096_N	fish		fish	ミノカサゴ	Lionfish	done	
+F096_D	fish		fish_desc	沿岸の岩礁底近くにすむ。毒腺のある背ビレにうっかり刺されると激しい痛みに襲われる。翼のような胸ビレが優雅。	Lives near the bottom of coastal reefs.[n]Touch the venomous spines on its back and you'll[n]feel terrible pain. Its wing-like fins are elegant.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F096_C	fish		cooking	食べない	Not eaten	done	
+F097_N	fish		fish	ムツ	Gnomefish	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+F097_D	fish		fish_desc	水深300ー500ｍの海山などの斜面に群れている。両あごに鋭い犬歯を持っていて、小魚、イカ、甲殻類を食べる。	Gathers on the slopes of undersea[n]mountains at 300 to 500 m. Has sharp fangs in[n]both jaws. Eats small fish, squid and crustaceans.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F097_C	fish		cooking	鍋物・塩焼き	Hot pot, salt-grilled	done	
+F098_N	fish		fish	ムロアジ	Mackerel Scad	done	
+F098_D	fish		fish_desc	やや沖合いの中層に大きな群れをつくる。生きエサにしてヒラマサ、シマアジ、カンパチ、マグロ、モロコを釣る。	Forms huge schools in midwater a little[n]way offshore. Use it as live bait for kingfish,[n]striped jack, amberjack, tuna and giant grouper.	done	ui14: không dồn khoảng trống vào một dòng
+F098_C	fish		cooking	刺し身・たたき	Sashimi, minced raw	done	
+F099_N	fish		fish	メイチダイ	Large-eye Bream	done	
+F099_D	fish		fish_desc	眼を通る1本の暗色の横帯が名前の由来。沖合のやや深い岩礁帯にすみ、甲殻類、底生の小動物を食べる。	Named for the single dark band that runs[n]through its eye. Lives on fairly deep reefs offshore.[n]Eats crustaceans and small bottom creatures.	done	audit1: F1: đúng nghĩa JP, trật tự tiêu đề báo
+F099_C	fish		cooking	刺し身・塩焼き	Sashimi, salt-grilled	done	
+F100_N	fish		fish	メゴチ	Dragonet	done	
+F100_D	fish		fish_desc	東京と新潟以南の浅場から水深100ｍまでの砂泥底にすむ。ヌルヌルしていて嫌われるが、味は美味。	Lives on sand and mud from the shallows[n]to 100 m, south of Tokyo and Niigata. People[n]dislike it because it's slimy, but it tastes delicious.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F100_C	fish		cooking	テンプラ美味	Delicious as tempura	done	
+F101_N	fish		fish	メジナ	Blackfish	done	
+F101_D	fish		fish_desc	沿岸の岩礁帯にすむ魚で、海藻や小動物を食べる。本来は、根につく魚だが、コマセで浮かせて釣る。	Lives on coastal reefs and eats seaweed[n]and small creatures. It normally stays near the[n]rocks, but anglers use chum to lure it up.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F101_C	fish		cooking	やや磯臭い	A little weedy in flavor	done	
+F102_N	fish		fish	メダイ	Barrelfish	done	
+F102_D	fish		fish_desc	深海中層の岩礁底周辺にすみ、甲殻類やイカなどを食べる。眼が大きいことが名前の由来。頭部がまるい。	Lives in deep midwater around rocky[n]bottoms. Eats crustaceans, squid and the like. Its[n]Japanese name means "eye bream," for its big eyes.[n]Has a round head.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F102_C	fish		cooking	刺し身・照り焼き	Sashimi, teriyaki	done	
+F103_N	fish		fish	メバチ	Bigeye Tuna	done	
+F103_D	fish		fish_desc	眼が大きいのが名前の由来外洋性の回游魚でやや深いところまで潜る。身はピンク色でやわらかい。	Named for its big eyes. It roams the open[n]sea and dives fairly deep. Its meat is pink and soft.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F103_C	fish		cooking	刺し身・寿司種	Sashimi, sushi	done	
+F104_N	fish		fish	メバル	Black Rockfish	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+F104_D	fish		fish_desc	「目張」目の大きな魚。卵胎生で2月ごろ仔魚が産まれる。海が荒れていると岩陰でおとなしくしている。	A fish with big eyes, known as mebaru,[n]"wide eyes." Bears live young around February.[n]When the sea is rough, it stays quietly in the[n]shade of rocks.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F104_C	fish		cooking	甘酢あんかけ	Sweet-and-sour sauce	done	
+F105_N	fish		fish	モロコ	Giant Grouper	done	
+F105_A	fish		fish	クエ	Longtooth Grouper	done	voice: tên cùng chữ Nhật, khác loại đồ/cá
+F105_D	fish		fish_desc	磯で釣れる大型の魚。水深50ｍまでの岩礁帯にすみ、夜になると泳ぎまわりエサを取る。肉食性で小魚、イカ類を食べる。	A huge fish you can catch from the[n]shore. Lives on reefs down to 50 m, and swims[n]around at night to feed. Eats small fish and squid.	done	ui14: không dồn khoảng trống vào một dòng
+F105_C	fish		cooking	刺し身・ちり鍋	Sashimi, hot pot	done	
+F106_N	fish		fish	ヤリイカ	Spear Squid	done	
+F106_D	fish		fish_desc	ヒレの先端が尖り、槍先のように見える。沿岸のやや深いところを群れる。動きが敏捷で時速50キロで泳ぐ。	The tip of its fins is pointed like the[n]head of a spear. Gathers in fairly deep coastal[n]waters. Moves quickly, at up to 50 km/h.	done	ui15: ui15: lấp đầy khung thoại, câu lẻ chữ viết lại
+F106_C	fish		cooking	塩辛・刺し身	Salted squid, sashimi	done	
+F107_N	fish		fish	ネコザメ	Bullhead Shark	done	
+F107_D	fish		fish_desc	お腹のまわりが赤い。尾に1ー3本の大きい棘があり、有毒で刺されると危険。肉食性でゴカイ類、エビ、カニを食べる。	Its belly is reddish. It has one to three[n]big spines on its tail. They're venomous, so beware[n]of being stung. Eats worms, shrimp and crab.	done	textfit: ngắt dòng cân, bỏ từ mồ côi
+F107_C	fish		cooking	カマボコ・煮物	Fish cake, stew	done	
+F108_N	fish		fish	ウツボ	Moray Eel	done	
+F108_D	fish		fish_desc	気が荒く歯が鋭いので、噛まれると非常に痛い。胸ビレや腹ビレが無い。夜行性で昼間は岩の穴や裂け目にひそむ。	Has a nasty temper and sharp teeth,[n]so its bite is very painful. Has no pectoral[n]or pelvic fins. By day it lurks in holes and cracks[n]in the rocks.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F108_C	fish		cooking	蒲焼き・テンプラ	Broiled in sauce, tempura	done	
+F109_N	fish		fish	ウミノシタ	Tonguefish	done	
+F109_D	fish		fish_desc	沿岸の砂泥地にすむ。昼は砂に潜りじっとしていて、夜になると体を波立たせ海底を泳ぐ。ゴカイ類エビ貝などを食べる。	Lives on coastal sand and mud.[n]Hides in the sand all day, then ripples its body[n]and swims along the bottom at night. Eats worms,[n]shrimp and shellfish.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F109_C	fish		cooking	バター焼き・ムニエル	Fried in butter, meuniere	done	
+F110_N	fish		fish	アンコウ	Monkfish	done	
+F110_D	fish		fish_desc	頭が巨大で、胴体と尾ビレは小さい。砂の中に潜り、背ビレについた擬餌で魚をおびき寄せ、ガブリと食いつく。深海のドン。	Has a giant head, but a small body[n]and tail. Hides in the sand, lures fish with the fake[n]bait on its back, and gulps them down. The boss[n]of the deep.	done	ui12: lấp đầy dòng hộp thoại, bỏ ngắt dòng sớm
+F110_C	fish		cooking	鍋物・あん肝	Hot pot, steamed liver	done	
+F111_N	fish		fish	予備	Spare	done	
+F112_N	fish		fish	予備	Spare	done	

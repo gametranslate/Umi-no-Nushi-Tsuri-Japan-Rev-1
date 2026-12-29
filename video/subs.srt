@@ -1,0 +1,803 @@
+1
+00:00:00,350 --> 00:00:05,010
+Somewhere off the coast of Japan there is a blue marlin more than four meters long.
+
+2
+00:00:05,330 --> 00:00:13,142
+Nobody has ever landed it. And a small boy, with a hundred yen in his pocket and an empty net, has just decided that he will.
+
+3
+00:00:15,483 --> 00:00:25,637
+This is Umi no Nushi Tsuri. It's a Super Famicom role-playing game where the battles are fishing, the monsters are seagulls, and the final boss is a fish.
+
+4
+00:00:25,957 --> 00:00:31,456
+It came out in Japan on July 19th, 1996, and it never left.
+
+5
+00:00:31,776 --> 00:00:33,957
+Today, you can play all of it in English.
+
+6
+00:00:34,916 --> 00:00:45,943
+In this video we'll look at what the game is, meet the family, catch some fish, fight some wildlife, sail to the edge of the map, and put the Japanese original and the English patch
+
+7
+00:00:45,943 --> 00:00:46,735
+side by side.
+
+8
+00:00:47,055 --> 00:00:48,165
+Let's go fishing.
+
+9
+00:00:52,716 --> 00:00:57,786
+If the name sounds a little familiar, that's because this is part of a long-running series.
+
+10
+00:00:58,106 --> 00:01:06,965
+Pack-In-Video started it on the Famicom in 1990 with Kawa no Nushi Tsuri, which roughly means, fishing for the Lord of the River.
+
+11
+00:01:07,285 --> 00:01:10,727
+In the West, later entries became Legend of the River King.
+
+12
+00:01:11,683 --> 00:01:14,280
+The idea was simple, and a little bit crazy.
+
+13
+00:01:14,600 --> 00:01:16,622
+Take a Japanese role-playing game.
+
+14
+00:01:16,942 --> 00:01:20,045
+Keep the towns, the items and the experience points.
+
+15
+00:01:20,365 --> 00:01:22,793
+Then hand the job of the monsters to the fish.
+
+16
+00:01:23,113 --> 00:01:27,215
+Umi no Nushi Tsuri takes that idea from the river to the ocean.
+
+17
+00:01:27,535 --> 00:01:33,899
+Umi means the sea. Nushi is the lord, the old and enormous creature that rules a stretch of water.
+
+18
+00:01:34,219 --> 00:01:35,489
+And tsuri is fishing.
+
+19
+00:01:36,449 --> 00:01:38,101
+And the sea changes everything.
+
+20
+00:01:38,421 --> 00:01:45,344
+There are breakwaters and beaches, rocky shores, boats, remote islands, and currents that will happily carry you away.
+
+21
+00:01:45,663 --> 00:01:50,014
+The notebook in this game has room for a hundred and nine different species.
+
+22
+00:01:55,050 --> 00:01:56,928
+You start by picking who goes fishing.
+
+23
+00:01:57,247 --> 00:01:59,099
+There are four members of one family.
+
+24
+00:01:59,419 --> 00:02:02,422
+The little brother, Ichiro. His big sister, Mari.
+
+25
+00:02:02,741 --> 00:02:05,731
+Their father, Katsuhiro. And their mother, Yoshie.
+
+26
+00:02:06,051 --> 00:02:10,774
+Each of them is chasing a different Lord of the Sea, for a completely different reason.
+
+27
+00:02:11,916 --> 00:02:15,249
+Every one of these stories opens on the same quiet morning.
+
+28
+00:02:15,569 --> 00:02:20,253
+It's a lovely little piece of writing, so let's stop talking and enjoy it for a moment.
+
+29
+00:02:44,616 --> 00:02:53,015
+Ichiro's story starts with his friend Hiroki, who shows up and announces that he's off to catch the Lord of the Sea, a four-meter blue marlin.
+
+30
+00:02:53,335 --> 00:02:56,034
+Ichiro can't stand the idea of losing to him.
+
+31
+00:02:56,354 --> 00:02:59,373
+So that's the whole quest. Pure playground rivalry.
+
+32
+00:03:10,716 --> 00:03:19,785
+Mari has been reading a book about an ocean sunfish so kind that it gave away its own tail fin, to help a friend who had been bitten by a shark.
+
+33
+00:03:20,105 --> 00:03:23,013
+Legend says that if you meet it, your wish comes true.
+
+34
+00:03:23,333 --> 00:03:25,898
+So she isn't trying to eat her Lord, or sell it.
+
+35
+00:03:26,218 --> 00:03:27,547
+She just wants to meet it.
+
+36
+00:03:37,883 --> 00:03:45,003
+Yoshie gets a visit from a wise old woman, who says she's a hundred years old and still sharp because of one special dish.
+
+37
+00:03:45,323 --> 00:03:47,961
+The roasted head of a giant bluefin tuna.
+
+38
+00:03:48,281 --> 00:03:51,098
+Mom thinks about it for a moment, and simply says:
+
+39
+00:03:51,418 --> 00:03:52,249
+I'll make it.
+
+40
+00:04:02,583 --> 00:04:04,976
+And Katsuhiro, the father, gets a letter.
+
+41
+00:04:05,296 --> 00:04:09,575
+It's signed by the Lord of the Sea itself, challenging him to come and try.
+
+42
+00:04:09,895 --> 00:04:14,139
+His daughter points out that he falls for letters like that every single time.
+
+43
+00:04:14,459 --> 00:04:15,527
+He goes anyway.
+
+44
+00:04:26,883 --> 00:04:29,941
+What I love here is how everyone else at home reacts.
+
+45
+00:04:30,261 --> 00:04:33,595
+The daughter wants to know who'll do the laundry while Mom is away.
+
+46
+00:04:33,915 --> 00:04:35,735
+Dad wishes for a bigger allowance.
+
+47
+00:04:36,055 --> 00:04:42,424
+It's a warm, funny, very ordinary family, and all of that charm used to be locked behind the language.
+
+48
+00:04:48,983 --> 00:04:52,266
+The adventure begins at home, in a little port called Namino.
+
+49
+00:04:52,586 --> 00:04:58,264
+You have a hundred yen, a light rod, some bread, some rice balls, and a net that holds ten fish.
+
+50
+00:04:58,584 --> 00:05:00,975
+That's it. Everything else, you'll have to earn.
+
+51
+00:05:02,316 --> 00:05:06,524
+So talk to people, because nearly everyone has something useful to say.
+
+52
+00:05:06,844 --> 00:05:11,374
+This old man builds canoes, and he'd love to make a print of a black sea bream.
+
+53
+00:05:11,694 --> 00:05:17,300
+Bring him one and the canoe is yours, which means you can paddle out and fish well beyond the pier.
+
+54
+00:05:19,149 --> 00:05:22,963
+The main menu keeps an eye on your stamina, and on everything you own.
+
+55
+00:05:23,283 --> 00:05:26,574
+Stamina is your health. Swimming and paddling wear you out.
+
+56
+00:05:26,894 --> 00:05:30,829
+A bad fight wears you out. Food and a good night's sleep bring it back.
+
+57
+00:05:32,183 --> 00:05:35,453
+Then there's the tackle screen, which is the heart of the game.
+
+58
+00:05:35,773 --> 00:05:41,202
+Rod, float, sinker and hook are all separate, and the combination decides how you fish.
+
+59
+00:05:41,522 --> 00:05:46,949
+Float fishing, fishing by feel, surf casting, squid jigging, deep-sea fishing, trolling.
+
+60
+00:05:47,269 --> 00:05:49,051
+There are twenty-five rods alone.
+
+61
+00:05:54,116 --> 00:05:58,537
+So let's catch something. Walk to the edge of the water, choose Fish, and cast.
+
+62
+00:05:58,857 --> 00:06:00,830
+The shapes under the surface are real.
+
+63
+00:06:01,150 --> 00:06:08,124
+The fish in this game have their own spots on the map, and if the right bait lands near the right one, it comes over to have a look.
+
+64
+00:06:09,983 --> 00:06:13,495
+When it bites, the camera drops under the water and the fight begins.
+
+65
+00:06:13,815 --> 00:06:17,348
+Hold the button to pull, and ease off when the fish starts to run.
+
+66
+00:06:17,668 --> 00:06:22,144
+Get it wrong and it will get away, sometimes with your bait, sometimes with your hook.
+
+67
+00:06:34,483 --> 00:06:37,630
+And here's the one our canoe maker wants, a black sea bream.
+
+68
+00:06:37,950 --> 00:06:42,940
+They'll take worms, they'll take wharf roaches, and believe it or not, they'll take watermelon.
+
+69
+00:06:43,260 --> 00:06:45,369
+That's not a joke by the translators.
+
+70
+00:06:45,689 --> 00:06:47,625
+Anglers in Japan really do that.
+
+71
+00:07:03,983 --> 00:07:06,464
+Everything you catch goes into the Fishing Notes.
+
+72
+00:07:06,784 --> 00:07:14,649
+It's a proper field guide. Where you found it, your personal record, how the locals like to cook it, and a short description of how it lives.
+
+73
+00:07:14,969 --> 00:07:17,805
+A hundred and nine species, all translated.
+
+74
+00:07:18,125 --> 00:07:22,589
+You can genuinely learn a lot about the fish of Japan from this little cartridge.
+
+75
+00:07:29,149 --> 00:07:31,576
+Now for the other half of the role-playing game.
+
+76
+00:07:31,896 --> 00:07:35,989
+The shoreline is full of animals, and plenty of them are not happy to see you.
+
+77
+00:07:36,309 --> 00:07:38,917
+Walk into one and you get a turn-based battle.
+
+78
+00:07:52,283 --> 00:07:55,380
+You can fight, eat something, feed the animal, or run.
+
+79
+00:07:55,700 --> 00:08:02,235
+When you fight, you aim. Every animal has its own weak points, so where you strike decides how much damage you do.
+
+80
+00:08:17,583 --> 00:08:19,434
+And some of these animals are thieves.
+
+81
+00:08:19,754 --> 00:08:27,353
+Cats and birds will steal a fish straight out of your net, and there are few things sadder than watching a seagull fly away with your dinner.
+
+82
+00:08:42,716 --> 00:08:44,429
+Or, you can skip the violence.
+
+83
+00:08:44,749 --> 00:08:47,991
+Give an animal food it likes, and your friendship with it grows.
+
+84
+00:08:48,311 --> 00:08:50,796
+Keep going, and it stops picking fights with you.
+
+85
+00:08:51,116 --> 00:08:53,809
+There's even a letter of thanks from the Animals' Union.
+
+86
+00:09:05,149 --> 00:09:07,498
+The further out you go, the bigger they get.
+
+87
+00:09:07,818 --> 00:09:11,392
+Seals. Dolphins. And then you meet your first hammerhead shark.
+
+88
+00:09:26,749 --> 00:09:29,533
+There are great white sharks and sperm whales out there.
+
+89
+00:09:29,853 --> 00:09:37,234
+And there's a humpback whale that you'll actually want to beat, because a certain old man on the breakwater is looking for a whale's whisker.
+
+90
+00:09:55,583 --> 00:09:59,203
+But the toughest opponent in the whole game isn't an animal at all.
+
+91
+00:09:59,523 --> 00:10:01,299
+It's a wave. You can't feed it.
+
+92
+00:10:01,619 --> 00:10:04,526
+You can't befriend it. You just stand your ground, and hope.
+
+93
+00:10:23,083 --> 00:10:32,640
+Fishing is also your job. The fish shop buys your catch by size, from ten yen for something tiny, to two hundred for a fish longer than a meter and a half.
+
+94
+00:10:32,960 --> 00:10:36,204
+And there's always one species they want more than the rest.
+
+95
+00:10:40,550 --> 00:10:43,175
+And that money goes straight back into the tackle shop.
+
+96
+00:10:43,496 --> 00:10:49,275
+Rods, sinkers, hooks, floats, baskets, lures, flies, and a very decent salmon lunch.
+
+97
+00:10:52,616 --> 00:10:54,991
+If you need cash quickly, enter a tournament.
+
+98
+00:10:55,311 --> 00:10:59,071
+Here on the breakwater they add up the length of five black sea bream.
+
+99
+00:10:59,392 --> 00:11:01,539
+On the beach they simply count your whiting.
+
+100
+00:11:01,859 --> 00:11:04,182
+And out at sea, it's all about the marlin.
+
+101
+00:11:04,502 --> 00:11:08,691
+First prize is two or three thousand yen, which is a fortune in this town.
+
+102
+00:11:15,050 --> 00:11:18,688
+And when you set a record, you make the front page of the Fishing News.
+
+103
+00:11:27,250 --> 00:11:29,281
+The world is split into seven areas.
+
+104
+00:11:29,601 --> 00:11:33,762
+West of the port is the beach, home to whiting, flatfish and sea bass.
+
+105
+00:11:34,082 --> 00:11:38,491
+To the east is the rocky shore, and you won't get in without proper rock boots.
+
+106
+00:11:38,811 --> 00:11:42,545
+The guard there is, for reasons nobody ever explains, a pig.
+
+107
+00:11:44,383 --> 00:11:46,780
+Let's take the tour. The breakwater is home.
+
+108
+00:11:47,099 --> 00:11:53,714
+Thirty-one species live around these piers, from sardines and horse mackerel to that famous black sea bream.
+
+109
+00:11:54,034 --> 00:11:57,065
+The shops are here, the captain is here, and so is your bed.
+
+110
+00:11:59,416 --> 00:12:01,882
+The beach is wide, sandy and generous.
+
+111
+00:12:02,202 --> 00:12:09,952
+Whiting, goby and croaker are everywhere, sea bass patrol the deeper water, and there are even a couple of halibut, if you're patient.
+
+112
+00:12:12,316 --> 00:12:14,854
+The rocky shore is where the hard pullers live.
+
+113
+00:12:15,174 --> 00:12:22,398
+Striped knifejaw, spotted knifejaw, and their old and grizzled elders, which the locals call Blackmouth and Whitemouth.
+
+114
+00:12:24,749 --> 00:12:27,313
+Buy a life jacket, and you can take the boat.
+
+115
+00:12:27,633 --> 00:12:30,704
+It's a hundred yen a trip, and here's a lovely detail.
+
+116
+00:12:31,024 --> 00:12:33,710
+The captain uses your fares to buy a better boat.
+
+117
+00:12:34,030 --> 00:12:39,055
+Keep riding, and the little tub becomes a proper fishing boat, and finally, a cruiser.
+
+118
+00:12:40,916 --> 00:12:45,469
+And that matters. The small boat is fine for the inshore waters and the near isle.
+
+119
+00:12:45,789 --> 00:12:49,348
+But take it into the open sea, and the current will sweep you away.
+
+120
+00:12:49,668 --> 00:12:54,291
+With the bigger boats you can go all the way, to the far isles, where the giants live.
+
+121
+00:12:56,649 --> 00:12:58,681
+Inshore is your first trip on the boat.
+
+122
+00:12:59,001 --> 00:13:01,801
+Flounder, tilefish, octopus and spear squid.
+
+123
+00:13:02,121 --> 00:13:04,393
+And somewhere out here, that humpback whale.
+
+124
+00:13:06,749 --> 00:13:13,982
+The Near Isle is a rocky hill with a hut, a handful of anglers, some very relaxed seals, and a cave that's shut tight.
+
+125
+00:13:14,302 --> 00:13:17,683
+Amberjack, kingfish and striped jack circle all around it.
+
+126
+00:13:20,049 --> 00:13:23,921
+The Open Sea has more species than any other place in the game.
+
+127
+00:13:24,241 --> 00:13:30,769
+Forty of them. Tuna, sailfish and marlin near the surface, alfonsino and red rockfish far below.
+
+128
+00:13:31,089 --> 00:13:33,480
+Three of the four Lords live somewhere in this blue.
+
+129
+00:13:35,816 --> 00:13:38,001
+And at the end of the world, the Far Isles.
+
+130
+00:13:38,321 --> 00:13:40,606
+Two groups of lonely rocks in deep water.
+
+131
+00:13:40,926 --> 00:13:42,906
+One of them, no boat will go near.
+
+132
+00:13:43,226 --> 00:13:46,061
+That's where a certain giant grouper is waiting for Dad.
+
+133
+00:13:49,416 --> 00:13:54,970
+By the way, on the beach there's a sea turtle who has just laid her eggs, and she's too tired to move.
+
+134
+00:13:55,291 --> 00:13:57,015
+Give her a push back to the water.
+
+135
+00:13:57,335 --> 00:14:02,562
+Much, much later, when you need to reach an island that no boat can get to, guess who turns up.
+
+136
+00:14:12,116 --> 00:14:16,701
+What really stayed with us while translating this game are small stories like that one.
+
+137
+00:14:17,021 --> 00:14:19,962
+To save, you leave an offering at a Jizo statue.
+
+138
+00:14:20,282 --> 00:14:26,273
+A slice of bread will do. And if you look around, you'll find other people have left their prayers there too.
+
+139
+00:14:28,116 --> 00:14:31,908
+On one island, the spring has been taken over by an octopus.
+
+140
+00:14:32,228 --> 00:14:38,833
+He squirts ink at anyone who walks in front of him, and he'll only settle down if you bring him a nice pot to live in.
+
+141
+00:14:39,153 --> 00:14:42,622
+So in the middle of a fishing game, you get a block-pushing puzzle.
+
+142
+00:14:48,983 --> 00:14:55,380
+At the inn there's a retired pirate, with a treasure map, a hidden cave, and a password you may have heard before.
+
+143
+00:15:02,716 --> 00:15:06,962
+And at home there's a blackboard, where the family leaves messages for each other.
+
+144
+00:15:07,282 --> 00:15:11,211
+You can write your own, and the English version has a full keyboard for it.
+
+145
+00:15:13,550 --> 00:15:15,389
+One more thing that's easy to miss.
+
+146
+00:15:15,709 --> 00:15:18,419
+All four family members live in the same world.
+
+147
+00:15:18,738 --> 00:15:24,074
+They share the boat and the tournament boards, and you can hand rods and lures from one to another.
+
+148
+00:15:24,394 --> 00:15:28,805
+So the rod that Dad buys today, can be the rod his daughter uses tomorrow.
+
+149
+00:15:32,150 --> 00:15:36,622
+Catch your Lord and head home, and the whole family gathers around to hear the story.
+
+150
+00:15:36,942 --> 00:15:38,329
+But that's not quite the end.
+
+151
+00:15:38,650 --> 00:15:41,050
+The real goal is to fill the Fishing Notes.
+
+152
+00:15:41,371 --> 00:15:48,877
+Do that, and there's one more story waiting, about a new baby, a bowl of hot pot, and a fish from the very bottom of the sea.
+
+153
+00:16:00,416 --> 00:16:02,617
+Here are five quick tips before you start.
+
+154
+00:16:02,937 --> 00:16:05,272
+Number one, buy the magnifying glass.
+
+155
+00:16:05,592 --> 00:16:12,419
+Use it on the rocks, on the pier, even inside the tackle shop, and you'll pick up free bait for the rest of the game.
+
+156
+00:16:14,783 --> 00:16:17,559
+Number two, always keep a hundred yen for a key.
+
+157
+00:16:17,879 --> 00:16:19,927
+There are four locked chests in this world.
+
+158
+00:16:20,247 --> 00:16:27,496
+One holds a canteen, one a casting rod, and the one in the pirate's cave holds a grouper rod that no shop sells.
+
+159
+00:16:29,850 --> 00:16:31,793
+Number three, let the little ones go.
+
+160
+00:16:32,113 --> 00:16:33,772
+Fish in this game keep growing.
+
+161
+00:16:34,092 --> 00:16:41,378
+Each spot remembers the size of its fish, and that fish gets bigger as time goes by, up to the limit of its species.
+
+162
+00:16:43,716 --> 00:16:45,371
+Number four, buy the headlight.
+
+163
+00:16:45,691 --> 00:16:53,516
+It turns day into night whenever you like, and some species, like conger eels and cutlassfish, only come out after dark.
+
+164
+00:16:55,883 --> 00:16:57,950
+And number five, pack the small tools.
+
+165
+00:16:58,270 --> 00:17:06,158
+A gaff, to lift anything longer than eighty centimeters, and leather gloves, because some of these fish have spines, and they will hurt you.
+
+166
+00:17:11,716 --> 00:17:14,215
+So, what does the English patch actually change?
+
+167
+00:17:14,535 --> 00:17:16,130
+Let's put them next to each other.
+
+168
+00:17:16,450 --> 00:17:18,875
+On the left, the original Japanese game.
+
+169
+00:17:19,195 --> 00:17:20,382
+On the right, the patch.
+
+170
+00:17:22,716 --> 00:17:27,407
+The story comes first. The Japanese text prints every letter at the same width.
+
+171
+00:17:27,727 --> 00:17:31,612
+Do that in English, and it looks stretched out and eats up the whole box.
+
+172
+00:17:31,932 --> 00:17:37,308
+So we wrote new text code with proportional letters, and we use the full width of every line.
+
+173
+00:17:46,650 --> 00:17:50,528
+The menus were built for words of three or four Japanese characters.
+
+174
+00:17:50,848 --> 00:17:58,133
+We rebuilt the frames, so that a name like Shore Rod Number One can be written out, instead of being cut down to a few letters.
+
+175
+00:18:06,483 --> 00:18:08,035
+The same goes for the shops.
+
+176
+00:18:08,355 --> 00:18:14,064
+Names, prices and numbers all sit on the same line, in the same font, with room to breathe.
+
+177
+00:18:22,416 --> 00:18:29,089
+In battle, every command and every message is in English, and the messages change with the animal you're facing.
+
+178
+00:18:39,450 --> 00:18:41,359
+The Fishing Notes needed the most care.
+
+179
+00:18:41,679 --> 00:18:50,608
+Every page has a name, a recipe and a description, and each description was rewritten so that it fits on one page, without losing what it says.
+
+180
+00:18:58,950 --> 00:19:02,427
+The newspaper, the letters, the treasure map, the tournament boards.
+
+181
+00:19:02,747 --> 00:19:04,270
+All of that was redone too.
+
+182
+00:19:14,616 --> 00:19:16,906
+Even the signs in town are in English now.
+
+183
+00:19:17,226 --> 00:19:19,255
+The inn, the bait shop, the fish shop.
+
+184
+00:19:19,575 --> 00:19:21,137
+Only the letters were changed.
+
+185
+00:19:21,457 --> 00:19:23,578
+The artwork behind them is untouched.
+
+186
+00:19:33,116 --> 00:19:37,359
+In total, that's one thousand, two hundred and forty-four lines of text.
+
+187
+00:19:37,679 --> 00:19:41,583
+Every conversation, item, fish, recipe, headline and letter.
+
+188
+00:19:41,903 --> 00:19:48,709
+We read through the whole script against the Japanese more than once, and checked the text boxes inside the running game.
+
+189
+00:19:50,050 --> 00:19:53,023
+We also kept one of the best secrets in the game alive.
+
+190
+00:19:53,343 --> 00:20:00,438
+In the Japanese version, if you name the little brother Funetaro, you start with nearly every rod, and a thousand yen.
+
+191
+00:20:00,758 --> 00:20:03,795
+The original only accepts it in Japanese letters.
+
+192
+00:20:04,115 --> 00:20:06,035
+In this patch, just type it like this.
+
+193
+00:20:06,355 --> 00:20:08,208
+F, U, N, E, T, A, R, O.
+
+194
+00:20:17,550 --> 00:20:22,965
+The patch is free. You'll need your own copy of the game, the Japanese Revision One version.
+
+195
+00:20:23,285 --> 00:20:30,608
+Go to gametranslate dot us, open the online ROM patcher, choose your game and the patch, and save the result.
+
+196
+00:20:30,928 --> 00:20:37,526
+That's all. There's a complete guide on the site as well, with maps of all seven areas, and the fish that live there.
+
+197
+00:20:38,883 --> 00:20:40,754
+Before we go, one last fight.
+
+198
+00:20:41,074 --> 00:20:46,533
+The open sea, a heavy trolling rod, and something very, very large on the end of the line.
+
+199
+00:21:26,883 --> 00:21:30,121
+If you try it, tell us who you picked, and what you caught first.
+
+200
+00:21:30,441 --> 00:21:38,081
+Our thanks go to the Lil' Manster team, whose font we used, and to Pack-In-Video, for making something this gentle and this strange.
+
+201
+00:21:38,401 --> 00:21:42,646
+Thank you for watching. Good luck out there, and mind your step on the rocks.

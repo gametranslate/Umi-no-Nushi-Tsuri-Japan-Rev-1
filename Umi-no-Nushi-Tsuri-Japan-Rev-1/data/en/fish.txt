@@ -1,0 +1,113 @@
+0|Rabbitfish||Eats small creatures such as shrimp and ragworms, as well as seaweed. The venomous spines on its fins give a painful sting. It pulls hard for its size.
+1|Greenling||Peeks out of its hole and waits for food to fall from above. It eats the eggs of its own kind, so the males stand guard over theirs.
+2|Sunrise Perch||Lives in schools over fairly deep coastal reefs. Offshore anglers catch it along with alfonsino. A meat eater that feeds on crustaceans and small fish.
+3|Red Barracuda||Swims in schools near the surface and in midwater offshore. Eats small fish such as sardines and mackerel. Often cuts your leader with its sharp teeth.
+4|Red Rockfish||Gathers at deep-sea drop-offs and eats shrimp, squid and fish. Its big eyes pop out from the pressure change on the way up, so it's nicknamed "Menuke."
+5|Horse Mackerel|Japanese Jack Mackerel|Roams in schools through the middle and lower waters off all of Japan's coasts. A row of spiny scales called zengo runs along its side. Best in summer.
+6|Conger Eel||Like the freshwater eel, it hatches into a leaf-shaped larva. It is slimy and has no scales. Pokes its head out of the sand by day and feeds at night.
+7|Red Tilefish|Tilefish|A bottom fish that digs its burrow in sand and mud. Its mouth is small, so use small pieces of bait and make them dance to tempt it.
+8|Yellow Tilefish|Tilefish|Its fins and body are yellower than the red tilefish's. A silver band runs from eye to mouth. It doesn't grow very big, and its flavor is a step below.
+9|White Tilefish|Tilefish|The white tilefish lives in the shallows, the red one deeper, and the yellow one deepest. This is the biggest and tastiest of the three.
+10|Webfoot Octopus||When boiled, the eggs inside the female look like grains of rice, so it's called iidako, "rice octopus." Hides in shells on shallow sand inside bays.
+11|Threeline Grunt||The young have three brown stripes, so they're called "uribo," like striped boar piglets. Schools stay near the bottom by day and rise at night.
+12|Spotted Knifejaw||Lives on coastal reefs. Its beak-like mouth crunches up turban shells, barnacles, sea urchins and crabs, shell and all.
+13|Whitemouth|Spotted Knifejaw|In old age, the spotted knifejaw loses its pattern and turns white around the mouth, hence the name. Pulls even harder than the striped knifejaw.
+14|Stone Flounder||Prefers sand to mud. It has rows of stone-like bony plates and a smooth skin. Males are small. Best in summer, but some dislike its slight smell.
+15|Striped Knifejaw||Its strong, beak-like teeth crush sea urchins and shellfish. Look for it near the bottom of reefs where currents meet.
+16|Blackmouth|Striped Knifejaw|The hard-pulling king of the shore. In old age, the striped knifejaw loses its stripes and turns black around the mouth, hence the name.
+17|Striped Wreckfish|Bigmouth Wreckfish|Lives on deep reefs and dives for the rocks as soon as it bites. Its liver is so rich in vitamin A that eating it can poison you.
+18|Croaker|Nibe Croaker|Makes a croaking sound with its air bladder. Its Japanese name, "stone holder," comes from its big ear stones. Bites at night or in murky water by day.
+19|Brassy Chub||Gathers around rough coasts and far-off islands. A popular catch for winter shore fishing. Eats shrimp, crabs, haba seaweed and other seaweeds.
+20|Dogtooth Tuna||Roams near the surface along the coast in small schools, eating sardines, mackerel, squid and flying fish. Not very tasty.
+21|Threadfin Bream||The top of its tail fin is long, and as it swims it looks like it's spinning yellow thread. Lives on muddy bottoms and eats small bottom creatures.
+22|Sardine|Japanese Anchovy|Roams near the surface along the coast. It was once the biggest catch in all of Japan's fisheries. Try breakwater tips where the tide flows well.
+23|Horseface Filefish||A master bait thief that nibbles with its small mouth. Named for its long, horse-like face. Often hooked by anglers after red sea bream.
+24|Surfperch||Bears live young instead of laying eggs. Mates around fall and gives birth the next spring. Look for it over rocky bottoms with seaweed.
+25|False Fusilier||Lives on deep reefs. It pulls hard and tastes good, too. A meat eater that feeds on small fish, squid and shrimp. Its back is the color of a ripe plum.
+26|Snake Mackerel|Roudi Escolar|Lives on the continental shelf floor and rises at night. Sometimes hooked by red rockfish anglers. A meat eater that feeds on shrimp, crab and squid.
+27|Devil Stinger||The sharp spines on its back are venomous and hurt terribly. It has soft skin and no scales. Lives in sand and mud and eats bottom creatures.
+28|Whitefin Trevally||Has a black band on its dorsal and anal fins. Digs worms, shrimp and shellfish out of the sand and mud, from the shallows to fairly deep water.
+29|Marbled Rockfish||Pounces on any food it sees without a second thought. Watch out for its sharp dorsal fin. Mates from winter to early spring and bears live young.
+30|Skipjack Tuna||Huge schools swim near the surface at over 40 km/h. Goes north in spring and summer and south in fall and winter to stay in warm water. Eats sardines.
+31|Black Trevally||Has black, spiny scales on its side near the tail. Lives on the slopes of reefs and coral where the tide flows well. A meat eater that loves fish.
+32| |---|
+33|Flounder|Littlemouth Flounder|Changes its color and even its pattern to match its surroundings. Often caught in the Sea of Japan, where the slender ones are called "kuchiboso."
+34|Filefish||Covered in tough skin as rough as a file. A master bait thief that eats anything: small fish, crustaceans, shellfish and seaweed.
+35|Skate||Lives on the bottom, from the shallows to fairly deep water. The male has one row of thorns on its tail; the female has three. Made into fish paste.
+36|Bulgehead Wrasse|Asian Sheepshead|The male has a big bump on its forehead. Tears off shellfish and crabs with its huge jaws and crushes them. Pairs live on reefs thick with seaweed.
+37|Amberjack||From above, the dark bands by its eyes look like the character for "eight" (hachi), hence its name, kanpachi. The big ones don't taste as good.
+38|Yellow Sea Bream||A little yellower than the red and crimson sea bream. Lives on the muddy floor of the continental shelf. Eats shrimp, crab, squid and small fish.
+39|Sharpnose Puffer||A small, poisonous puffer often hooked by shore anglers. Found around coastal reefs. A greedy meat eater and a master bait thief.
+40|Foxfish||Lives on fairly deep reefs and feeds mainly on bottom creatures. Has a long, pointed snout and a big black spot in the middle of its dorsal fin.
+41|Yellowfin Tuna|Kihada|Its second dorsal and anal fins are yellow, tall and curved like sickles. Its light pink meat is firm and has little fat.
+42|Alfonsino||Has a crimson body and big golden eyes. Stays in the deep sea by day, but rises to the surface at night. Eats small fish, squid and shrimp.
+43|Grass Puffer||Lives in brackish and shallow coastal waters, bays, reefs and seaweed beds. Swells up big when it's angry. Deadly poisonous.
+44|Blue Marlin|Kurokajiki|It shines cobalt blue while it's alive, hence the name blue marlin. Once hooked, it puts up the greatest fight of all.
+45|Black Sea Bream||The young poop the moment they're caught, so some call them "babatare." Changes from male to female as it grows, and will eat just about anything.
+46|Bluefin Tuna||When people say "tuna," they mean this one. Swims from Japan to America's west coast and back. Adults can swim at up to 150 km/h.
+47|Young Bluefin|Bluefin Tuna|A young bluefin two or three years old, known as "meji." Bluefin are best in winter, but meji are said to taste better in spring and summer.
+48|Cuttlefish|Ink Squid|Named for the oval shell inside its belly. Be careful when you land it, because it squirts a powerful blast of ink.
+49|Flathead|Bartail Flathead|Lives on sand and mud. Use live shrimp or goby for bait, and don't strike too early. Best in summer, with plenty of soft, mild white meat.
+50|Gizzard Shad||The young are called kohada. Has a black spot on its shoulder. Common along the coast in summer and in bays in winter. Eats plankton and small creatures.
+51|Sardinella||Common over sand and mud in bays and river mouths. Called "mamakari," "rice borrower," because you'll run out and borrow more rice. Famous pickled.
+52|Mackerel||Roams the coast in huge schools, eating mainly small fish and large plankton. "Mackerel rots alive," they say, because it spoils so quickly.
+53|Halfbeak||Swims in small schools near the surface along the coast. The tip of its lower jaw looks like red lipstick. Scoops up plankton and tiny shrimp.
+54|Spanish Mackerel||Its name changes as it grows: sagoshi, nagi, then sawara. Swims near the surface along the coast, and moves to deeper water offshore in winter.
+55|Mahi-Mahi||Swims in schools near the surface of the open sea along the Black Current. Eats mostly fish. Likes to gather around driftwood and other floating things.
+56|Striped Jack||Roams near the coast but doesn't come into bays. In Tokyo, the big ones are called "wolves." A fighter with real horsepower.
+57|Pomfret||Its head looks squashed flat. Silvery white when alive, it turns blackish brown when it dies. Swims in schools in deep water offshore.
+58|Mantis Shrimp||Lives in the sand and mud of bays. Leaves its burrow at night to catch small crustaceans and fish with its scythe-like legs. Females brood eggs at the mouth.
+59|Whiting||Very wary, it dives into the sand when startled. Look for it on sandy bottoms and in varied places such as around reefs.
+60|Walleye Pollock||Caught deep on the continental shelf in cold northern seas. Roams midwater in huge schools. Its salted roe is known as tarako.
+61|Sea Bass||Called seigo when young, fukko when a bit bigger, and suzuki when full grown. A favorite of lure anglers. Most active at night.
+62|Flying Squid||Grows as it drifts on the Black and Tsushima Currents, then heads south. Females take sperm from males while young and lay their eggs alone.
+63|Soi Rockfish|Fox Jacopever|Bears live young from winter to spring. Stays still in the shade of rocks by day, and hunts small crustaceans and worms at night.
+64|Butterfish||Lives along rocky coasts and forms huge schools in deep water. Its back is blue-green, with one wide yellow band running all the way to its tail.
+65|Cutlassfish||A long fish that really does look like a sword. The silver dust on its skin is used to make fake pearls. Rises at night to chase small fish.
+66|Longfin Bigeye||Egg-shaped, with a big mouth and big eyes. Lives in schools over deep, rocky bottoms. Eats small fish, crustaceans and worms.
+67|Crimson Sea Bream|Flower Bream|Lives alone over fairly deep reefs. Eats small fish, crustaceans, sea urchins and worms. A substitute for red sea bream.
+68|Rainbow Runner||An open-sea fish that roams near the surface and often comes close to shore. Takes off like a shot when hooked, so it's called the sprinter of the shore.
+69|Velvetfish||The venom in its dorsal fin gives a very painful sting, so be careful when you unhook it. Gathers around weedy shores and breakwaters.
+70|Boxfish||A box-shaped puffer covered in a hard shell. It isn't poisonous, and you can eat it once the shell is removed. Lives on rocky shores and coral reefs.
+71|Sailfish|Basho-kajiki|Its dorsal fin looks like a banana leaf (basho), hence its Japanese name. The fin spreads like a yacht's sail, so it's also called sailfish.
+72|Goby||Eats worms and algae. In winter it digs a burrow with several exits in the mud and lays its eggs there. It lives for only one year.
+73| |---|
+74|Ruby Snapper||Gathers on slopes that drop away from deep-sea reefs. A meat eater that feeds on small fish, shrimp, crab and squid. Known for its big eyes.
+75|Porcupinefish||Its body is covered in long, strong spines. It can swallow water and puff itself up into a ball. Lives on shallow reefs and coral.
+76|Lavender Snapper||Lives over fairly deep coastal reefs and eats small fish, shrimp and crab. Has tiny teeth on its tongue and a deeply forked tail fin.
+77|Swimming Crab||The tips of its fourth pair of legs are shaped like paddles, for swimming. Sometimes caught when casting for whiting. Lives on beaches and in bays.
+78|Kingfish||Once hooked, it runs to the very end and never turns toward you. The ultimate fighter in both speed and power. Comes around from summer to fall.
+79|Halibut||"Halibut left, flounder right," the saying goes, and its eyes are on the left. Chases live fish around reefs and rocks. Best in winter.
+80|Albacore||Roams warm seas. Known for its long pectoral fins. Unusually for a tuna, it has little red meat, so it isn't suited to sashimi or sushi.
+81|Parrotfish||Males are bluish and females reddish. It looks tropical, but it lives fairly far north. Has a big face and a small mouth full of teeth. Best in winter.
+82|Wakashi|Yellowtail|Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). A wakashi is over 30 cm. The tiny young are called mojako.
+83|Inada|Yellowtail|Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). An inada is about 40 cm. Fish for it at a depth of 20 to 50 m.
+84|Warasa|Yellowtail|Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). A warasa is about 70 cm. Roams coastal reefs in the fall.
+85|Yellowtail||Its name changes as it grows. Over 10 kg, it's called buri, or yellowtail. Try trolling or lures. Winter yellowtail is rich with fat and delicious.
+86|Wrasse|Kyusen Wrasse|Eats anything and likes sand near rocks. Males are bluish and called blue wrasse; females are reddish and called red wrasse. Sleeps in the sand at night.
+87|Gurnard||The three lowest rays of its pectoral fins are separate, so it can walk on the sea floor. At dusk it hoots with its air bladder.
+88|Ina Mullet|Mullet|Its name changes as it grows: ina, bora, then todo. The young live in river mouths and fresh water, and move to the deep offshore in fall.
+89|Mullet|Mullet|The mullet's name keeps changing until it's finally called todo. That's where the phrase "todo no tsumari," meaning "in the end," comes from.
+90|Marbled Flounder||Prefers mud and sand. Its eyes are on its right side. Females grow about twice as big as males. Best in winter, and the tastiest flounder of all.
+91|Red Sea Bream||The "king of sea fish," red with blue-green spots. Gathers around reefs. Crushes shellfish and crustaceans with its strong teeth.
+92|Octopus||Lives in holes and hollows on coastal reefs. Stays still by day, then comes out at night to eat shrimp, crabs, shellfish and sea urchins.
+93|Sevenband Grouper||Lives in fairly deep, rocky coastal waters. Very active at night. Eats shrimp, squid, crab, small fish and more.
+94|Purple Puffer|Shosai Puffer|Gulps water or air to swell its belly when it senses danger. Its ovaries and liver are deadly poisonous, so amateurs must never cook it.
+95|Ocean Sunfish||With no tail fin, it can't swim very actively. Eats jellyfish. Lays 300 million eggs. The young look like puffers at first, then change shape.
+96|Lionfish||Lives near the bottom of coastal reefs. Touch the venomous spines on its back and you'll feel terrible pain. Its wing-like fins are elegant.
+97|Gnomefish||Gathers on the slopes of undersea mountains at 300 to 500 m. Has sharp fangs in both jaws. Eats small fish, squid and crustaceans.
+98|Mackerel Scad||Forms huge schools in midwater a little way offshore. Use it as live bait for kingfish, striped jack, amberjack, tuna and giant grouper.
+99|Large-eye Bream||Named for the single dark band that runs through its eye. Lives on fairly deep reefs offshore. Eats crustaceans and small bottom creatures.
+100|Dragonet||Lives on sand and mud from the shallows to 100 m, south of Tokyo and Niigata. People dislike it because it's slimy, but it tastes delicious.
+101|Blackfish||Lives on coastal reefs and eats seaweed and small creatures. It normally stays near the rocks, but anglers use chum to lure it up.
+102|Barrelfish||Lives in deep midwater around rocky bottoms. Eats crustaceans, squid and the like. Its Japanese name means "eye bream," for its big eyes. Has a round head.
+103|Bigeye Tuna||Named for its big eyes. It roams the open sea and dives fairly deep. Its meat is pink and soft.
+104|Black Rockfish||A fish with big eyes, known as mebaru, "wide eyes." Bears live young around February. When the sea is rough, it stays quietly in the shade of rocks.
+105|Giant Grouper|Longtooth Grouper|A huge fish you can catch from the shore. Lives on reefs down to 50 m, and swims around at night to feed. Eats small fish and squid.
+106|Spear Squid||The tip of its fins is pointed like the head of a spear. Gathers in fairly deep coastal waters. Moves quickly, at up to 50 km/h.
+107|Bullhead Shark||Its belly is reddish. It has one to three big spines on its tail. They're venomous, so beware of being stung. Eats worms, shrimp and crab.
+108|Moray Eel||Has a nasty temper and sharp teeth, so its bite is very painful. Has no pectoral or pelvic fins. By day it lurks in holes and cracks in the rocks.
+109|Tonguefish||Lives on coastal sand and mud. Hides in the sand all day, then ripples its body and swims along the bottom at night. Eats worms, shrimp and shellfish.
+110|Monkfish||Has a giant head, but a small body and tail. Hides in the sand, lures fish with the fake bait on its back, and gulps them down. The boss of the deep.
+111|Spare| |
+112|Spare| |

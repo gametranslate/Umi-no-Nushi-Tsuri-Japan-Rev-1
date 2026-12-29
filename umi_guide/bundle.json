@@ -1,0 +1,163 @@
+{
+ "format": "gt-bundle/1",
+ "game": "Umi no Nushi Tsuri",
+ "platform": "SNES",
+ "existing_media": "replace",
+ "media": [
+  {
+   "path": "1_guide/maps"
+  },
+  {
+   "path": "1_guide/og"
+  },
+  {
+   "path": "2_patch_post/media",
+   "thumbs": true
+  }
+ ],
+ "patch": {
+  "file": "2_patch_post/media/Umi-no-Nushi-Tsuri-English-v1.0.zip",
+  "folder": "umi-no-nushi-tsuri",
+  "drive": true,
+  "shorten": true,
+  "alias": ""
+ },
+ "post": {
+  "title": "Umi no Nushi Tsuri English Patch (SNES) – Full Translation v1.0",
+  "slug": "umi-no-nushi-tsuri-english-patch",
+  "html": "2_patch_post/post.html",
+  "version": "1.0",
+  "release_kind": "translation",
+  "categories": [],
+  "tags": [
+   "Umi no Nushi Tsuri",
+   "Pack-In-Video",
+   "Super Famicom",
+   "Legend of the River King",
+   "Fishing RPG",
+   "English patch",
+   "fan translation"
+  ],
+  "featured": {
+   "file": "umi-english-patch-featured.png",
+   "alt": "Umi no Nushi Tsuri English patch for SNES – title screen, fishing and animal battle"
+  },
+  "excerpt": "Umi no Nushi Tsuri, the 1996 Super Famicom fishing RPG, is finally playable in English. Free patch with the full story, all 109 fish, wider text boxes and faster loading.",
+  "comments": true,
+  "announce": true,
+  "announce_when": "later",
+  "seo": {
+   "title": "Umi no Nushi Tsuri English Patch (SNES) – Free Download",
+   "description": "Play Umi no Nushi Tsuri (海のぬし釣り) in English. Free SNES patch for the fishing RPG: full story, 109 fish, wider text boxes and faster loading.",
+   "keywords": [
+    "Umi no Nushi Tsuri English patch",
+    "Umi no Nushi Tsuri translation",
+    "海のぬし釣り",
+    "Umi no Nushi Tsuri SNES",
+    "Legend of the River King SNES sea"
+   ],
+   "og_image": "umi-english-patch-featured.png"
+  },
+  "breadcrumb": true,
+  "translation_status": "complete"
+ },
+ "youtube": {
+  "title": "Umi no Nushi Tsuri (SNES) – 100% English Patch Released!",
+  "description": "🎣 *Umi no Nushi Tsuri (SNES) – 100% English Patch Released!*\n\nA forgotten Japanese fishing RPG from the Super Famicom era is now available in English!\n\nOriginally released exclusively in Japan on July 19, 1996, by Pack-In-Video, Umi no Nushi Tsuri (Fishing for the Lord of the Sea) is the ocean entry in the series known in the West as Legend of the River King.\n\nPick one of four family members and set out from a small harbor town: Ichiro wants a four-meter blue marlin, Mari hopes to meet the gentle ocean sunfish, their mother needs a giant bluefin tuna, and their father has been challenged by a giant grouper!\n\nCatch 109 species across seven areas, choose the right rod, hook and bait, win tournaments, make friends with animals (or fight them), upgrade the boat and sail to the far isles.\n\nThanks to the GameTranslate.us English fan translation, English-speaking players can finally explore this Japanese classic without the original language barrier!\n\n✨ *English Patch Highlights:*\n\n✅ 100% English fan translation (all 1,244 text entries)\n\n✅ English story, menus, battles, items and shops\n\n✅ All 109 pages of the Fishing Notes\n\n✅ New proportional text, wider boxes and faster loading\n\n✅ Fishing News, letters, maps and signs in English\n\n✅ Free English translation patch\n\n🎮 *Game Information:*\n \n\n* Title: Umi no Nushi Tsuri \n* Japanese Title: 海のぬし釣り \n* English Meaning: Fishing for the Lord of the Sea \n* Platform: SNES / Super Famicom (SFC) \n* Genre: Fishing RPG \n* Original Release: July 19, 1996 \n* Publisher: Pack-In-Video \n* Original Language: Japanese \n* Translation: English \n* English Patch: GameTranslate.us \n\n\n⏱️ *Chapters:*\n\n0:00 Introduction\n0:49 Fishing, but an RPG\n1:51 One family, four Lords\n4:45 First steps\n5:50 How fishing works\n7:25 The wildlife fights back\n10:19 Making a living\n11:23 Setting sail\n14:08 Small stories\n15:56 Five tips before you start\n17:08 Before and after\n19:29 The English patch\n\n📥 *Download the English Patch (FREE):*\n\n🌐 {patch_url}\n\nVisit GameTranslate.us for the latest patch, installation instructions, and more English translations of Japan-exclusive retro games.\n\n❤️ *Support GameTranslate.us*\n\nWe're dedicated to preserving forgotten Japanese classics and making them accessible to English-speaking players worldwide.\n\nAll our fan translation patches are completely FREE!\n\nYour feedback, bug reports, and support help us improve our projects and bring more hidden retro gaming gems to life.\n\n👍 *Like, Subscribe & Share!*\n\nHelp more retro RPG fans discover this overlooked Super Famicom adventure!\n\nThis is an unofficial fan-made translation. We do not distribute copyrighted game ROMs. Please use your own legally obtained copy of the game.",
+  "tags": [
+   "Umi no Nushi Tsuri",
+   "海のぬし釣り",
+   "Nushi Tsuri",
+   "Legend of the River King",
+   "Pack-In-Video",
+   "Super Famicom",
+   "Fishing RPG",
+   "SNES RPG"
+  ]
+ },
+ "pages": [
+  {
+   "key": "hub",
+   "title": "Umi no Nushi Tsuri",
+   "slug": "umi-no-nushi-tsuri",
+   "parent": "228",
+   "html": "1_guide/1-hub.html",
+   "seo": {
+    "title": "Umi no Nushi Tsuri English Patch & Guides",
+    "description": "Play Umi no Nushi Tsuri (SNES) in English. Get the fan translation patch, a full walkthrough, the complete fish list, an animal guide and secrets.",
+    "keywords": [
+     "umi no nushi tsuri"
+    ],
+    "og_image": "og-umi-hub.png"
+   }
+  },
+  {
+   "key": "walkthrough",
+   "title": "Umi no Nushi Tsuri Complete Walkthrough",
+   "slug": "complete-walkthrough",
+   "parent": "hub",
+   "html": "1_guide/2-complete-walkthrough.html",
+   "menu_order": 1,
+   "seo": {
+    "title": "Umi no Nushi Tsuri Walkthrough (SNES) – Complete Guide",
+    "description": "Umi no Nushi Tsuri walkthrough for the English patch: seven areas, four Lords, maps of every fishing spot, chests, tournaments and the octopus puzzle.",
+    "keywords": [
+     "umi no nushi tsuri walkthrough"
+    ],
+    "og_image": "og-umi-walkthrough.png"
+   }
+  },
+  {
+   "key": "fish-list",
+   "title": "Umi no Nushi Tsuri Fish List",
+   "slug": "fish-list",
+   "parent": "hub",
+   "html": "1_guide/3-fish-list.html",
+   "menu_order": 2,
+   "seo": {
+    "title": "Umi no Nushi Tsuri Fish List – All 109 Species",
+    "description": "All 109 fish in Umi no Nushi Tsuri with size, time of day, areas, number of spots and every bait that works, read from the game data.",
+    "keywords": [
+     "umi no nushi tsuri fish list"
+    ],
+    "og_image": "og-umi-fish.png"
+   }
+  },
+  {
+   "key": "animals",
+   "title": "Umi no Nushi Tsuri Animal Guide",
+   "slug": "animals",
+   "parent": "hub",
+   "html": "1_guide/4-animals.html",
+   "menu_order": 3,
+   "seo": {
+    "title": "Umi no Nushi Tsuri Animal Guide – Weak Points",
+    "description": "Weak points of all 35 animals in Umi no Nushi Tsuri, drawn on the battle screen, with HP, experience, taming food and escape odds.",
+    "keywords": [
+     "umi no nushi tsuri animals"
+    ],
+    "og_image": "og-umi-animals.png"
+   }
+  },
+  {
+   "key": "secrets",
+   "title": "Umi no Nushi Tsuri Secrets & Hidden Mechanics",
+   "slug": "secrets",
+   "parent": "hub",
+   "html": "1_guide/5-secrets.html",
+   "menu_order": 4,
+   "seo": {
+    "title": "Umi no Nushi Tsuri Secrets & Hidden Mechanics",
+    "description": "The secret name, the hidden tension meter, tackle bonuses, growing fish, boat ranks and unused items in Umi no Nushi Tsuri.",
+    "keywords": [
+     "umi no nushi tsuri secrets"
+    ],
+    "og_image": "og-umi-secrets.png"
+   }
+  }
+ ],
+ "guides_hub": {
+  "page": "228",
+  "card": "1_guide/hub-card.html"
+ }
+}

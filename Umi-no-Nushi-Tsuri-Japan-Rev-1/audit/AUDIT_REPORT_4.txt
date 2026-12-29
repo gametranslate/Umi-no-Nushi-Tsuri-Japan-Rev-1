@@ -1,0 +1,5 @@
+AUDIT 4 - tiếng Anh tự nhiên và bố cục chữ
+- Đọc bản tiếng Anh theo đúng dòng trên màn: báo, thư, từ điển cá, món ăn, tên đồ, tên quái và thoại nhiều dòng; thoại một dòng đọc bù ở cuối F5.
+- Đổi 141 dòng: 4 dòng đổi lời (T246, T620, F051_D, F090_D), 137 dòng chỉ dời chỗ ngắt dòng.
+- textfit: AWKWARD_BREAK 119 -> 69, ORPHAN_WORDS 28 -> 9, PREMATURE_BREAK 133 -> 191 (do ngắt theo cụm nghĩa), 0 BLOCK.
+- Không dùng textfit_fix.tsv: gợi ý đó nhồi đầy dòng, làm mất ngắt theo cụm.

@@ -1,0 +1,12 @@
+id	en_old	en_new	reason
+T257	You've got no money? It can't be helped!	You've got no money? Oh, all right, then!	audit toàn văn lượt 2
+T280	You've got no money? It can't be helped!	You've got no money? Oh, all right, then!	audit toàn văn lượt 2
+T308	You've got no money? It can't be helped![n]Get on, get on! We're leaving port.	You've got no money? Oh, all right, then![n]Get on, get on! We're leaving port.	audit toàn văn lượt 2
+T336	Your full stamina went up by one, to[n][DA]!	Your maximum stamina rose to [DA]!	audit toàn văn lượt 2
+T337	You gained [DA] points of strength.	You gained [DA] experience.	audit toàn văn lượt 2
+T345	[D9] took it happily and[n]left. You became [DA] points friendlier.	[D9] took it happily and[n]left. Your friendship grew by [DA].	audit toàn văn lượt 2
+T346	[D9] happily ate it up. You[n]became [DA] points friendlier.	[D9] happily ate it up. Your[n]friendship grew by [DA].	audit toàn văn lượt 2
+T362	You've got no money? It can't be helped!	You've got no money? Oh, all right, then!	audit toàn văn lượt 2
+T390	Bait is now [CE].	You're now using [CE].	audit toàn văn lượt 2
+T454	You landed the [D8]! You[n]gained [DA] experience.[n]Your full stamina went up by one! It is[n]now [D4].	You landed the [D8]! You[n]gained [DA] experience.[n]Your maximum stamina rose to [D4]!	audit toàn văn lượt 2
+T602	Look, look, a rockfish! Even an old lady[n]like me can catch them!	Look, look, a marbled rockfish! Even an old[n]lady like me can catch them!	audit toàn văn lượt 2

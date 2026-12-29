@@ -1,0 +1,6 @@
+id	en_old	en_new	reason
+T377	In this contest we compare the size[n]of marlin. The entry fee is [DA] yen,[n]and first prize is 3000 yen. We keep[n]the fish we measure. Do your best and[n]bring us your catch!	In this contest we compare the size[n]of marlin. The entry fee is [DA] yen,[n]and first prize is 3000 yen. We keep[n]the fish we measure.[n]Do your best and bring us your catch!	bỏ dòng cuối 1-2 chữ ở câu có tên người/tên cá
+T446	You landed the [D8]![n]It is [DA] cm long. That's your best[n][D8] ever!	You landed the [D8]![n]That's your best [D8][n]ever, at [DA] cm!	bỏ dòng cuối 1-2 chữ ở câu có tên người/tên cá
+T488	My wish is for you to come home safe[n]and sound, [CD]. Take care[n]out there, dear.	My wish is for you to come home safe and[n]sound, [CD].[n]Take care out there, dear.	bỏ dòng cuối 1-2 chữ ở câu có tên người/tên cá
+T507	After reading the letter, [CD][n]decided to set out and catch the Lord[n]of the Sea.	After reading the letter, [CD][n]decided to go and catch the Lord[n]of the Sea.	bỏ dòng cuối 1-2 chữ ở câu có tên người/tên cá
+T527	I should have asked you to wish for your[n]father to work harder. What did you wish[n]for, [CD]?	I should have asked you to wish for your[n]father to work harder.[n]What did you wish for, [CD]?	bỏ dòng cuối 1-2 chữ ở câu có tên người/tên cá

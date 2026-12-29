@@ -1,0 +1,17 @@
+asset_id	scene	asset_kind	source_label	source_asset	build_asset	approved_asset	policy	legacy_en	note
+title_logo_obj	title	logo	海のぬし釣り (tile OBJ)	build/gfx/src/title_logo_obj.png	build/gfx/out/title_logo_obj.png		preserve		mọi tile sprite của title trừ 16 tile nhãn はじめる
+title_logo_screen	title	logo	海のぬし釣り (màn thật)	build/gfx/src/title_logo_screen.png	build/gfx/out/title_logo_screen.png		preserve		cắt từ màn title chạy thật
+title_bg	title	title_art	nền title + dòng copyright	build/gfx/src/title_bg.png	build/gfx/out/title_bg.png		preserve		tile BG1; URL nằm ở BG2 riêng
+pack_in_video	boot	logo	PACK-IN-VIDEO	build/gfx/src/pack_in_video.png	build/gfx/out/pack_in_video.png		preserve		logo hãng
+news_art	newspaper	illustration	ảnh minh hoạ trang báo	build/gfx/src/news_art.png	build/gfx/out/news_art.png		preserve		
+notebook_art	notebook	illustration	khung sổ câu	build/gfx/src/notebook_art.png	build/gfx/out/notebook_art.png		preserve		trừ con dấu 大物 và ô chữ đầu báo
+title_start	title	label	はじめる	build/gfx/src/title_start.png	build/gfx/out/title_start.png		translate_texture	Start	nét trắng bo tròn như chữ gốc
+icon_stereo	items	label	ステレオ	build/gfx/src/icon_stereo.png	build/gfx/out/icon_stereo.png		translate_texture	STEREO	dựng lại phần đĩa bị chữ kana che
+icon_mono	items	label	モノラル	build/gfx/src/icon_mono.png	build/gfx/out/icon_mono.png		translate_texture	MONO	
+stamp_big	notebook	label	大物	build/gfx/src/stamp_big.png	build/gfx/out/stamp_big.png		translate_texture	BIG	con dấu đỏ
+news_logo	newspaper	label	つり新聞	build/gfx/src/news_logo.png	build/gfx/out/news_logo.png		translate_texture	FISHING NEWS	chủ dự án yêu cầu dịch 22/12; chữ khối 3 px như 新聞, tấm biển giữ nguyên
+postmark	letters	label	遊	build/gfx/src/postmark.png	build/gfx/out/postmark.png		translate_texture	YUU	dấu bưu điện trên phong bì; vòng tròn, ngày, YOU giữ nguyên
+sign_inn	breakwater	label	宿	build/gfx/src/sign_inn.png	build/gfx/out/sign_inn.png		translate_texture	Inn	biển nhà trọ
+sign_tackle	breakwater	label	釣	build/gfx/src/sign_tackle.png	build/gfx/out/sign_tackle.png		translate_texture	Bait	biển tiệm đồ câu; mặt biển 12 px
+sign_fish	breakwater	label	魚	build/gfx/src/sign_fish.png	build/gfx/out/sign_fish.png		translate_texture	Fish	biển tiệm cá
+sign_ice	breakwater	label	氷	build/gfx/src/sign_ice.png	build/gfx/out/sign_ice.png		translate_texture	ICE	cờ bán đá

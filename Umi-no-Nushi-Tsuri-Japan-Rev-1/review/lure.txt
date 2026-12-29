@@ -1,0 +1,25 @@
+I_LURE_00 | - | Floating Minnow
+I_LURE_01 | - | Sinking Minnow
+I_LURE_02 | - | Floating Minnow
+I_LURE_03 | - | Floating Minnow
+I_LURE_04 | - | Sinking Minnow
+I_LURE_05 | - | Sinking Minnow
+I_LURE_06 | - | Floating Minnow
+I_LURE_07 | - | Sinking Minnow
+I_LURE_08 | - | Floating Minnow
+I_LURE_09 | - | Floating Minnow
+I_LURE_10 | - | Floating Minnow
+I_LURE_11 | - | Jig
+I_LURE_12 | - | Jig
+I_LURE_13 | - | Worm Lure
+I_LURE_14 | - | Squid Jig
+I_LURE_15 | - | Kagura Fly (Inada)
+I_LURE_16 | - | Kagura Fly (Skipjack)
+I_LURE_17 | - | Kagura Fly (Tuna)
+I_LURE_18 | - | Kagura Fly (Mahi-Mahi)
+I_LURE_19 | - | Kagura Fly (Mackerel)
+I_LURE_20 | - | Kagura Fly (Marlin)
+I_LURE_21 | - | Kagura Fly (Blue Marlin)
+I_LURE_22 | - | Horn Hook
+I_LURE_23 | - | Squid
+I_LURE_24 | - | Flying Fish Lure

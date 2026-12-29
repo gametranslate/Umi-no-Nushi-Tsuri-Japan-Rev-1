@@ -1,0 +1,55 @@
+T080|[D8]/5 fish: [DA] cm
+T081|After judging at tournament headquarters, [CD] snatched the top spot, [DA] cm ahead of second place!
+T082|Whiting Contest/[DA] fish
+T083|At the Mayor's Cup whiting contest, [CD] landed [DA] fish and took home the cup.
+T084|Marlin Record/[DA] cm
+T085|After an epic battle, [CD] landed a [DA] cm marlin. Rod used: [D3].
+T086|[D8]/Record: [DA] cm
+T087|[CD] landed a [DA] cm blackfish. The spot: [DB]. The angler struck a victory pose with the prize catch.
+T088|[CD] landed a [DA] cm giant grouper. The spot: [DB]. Bam, a strike! Everyone was stunned by its size.
+T089|Squid Record/[DA] squid
+T090|Squid are biting well, one after another! [CD] landed a record [DA].
+T098|[DB]/[D8]: hot
+T099|[DB]/[D8]: great
+T100|[DB]/[D8]: good
+T101|[DB]/[D8]
+T102|A slowly sinking rig whets their appetite. Once it hits the bottom, lift your rod gently, then let it sink again.
+T104|Fish by feel: let the sinker touch bottom, tap-tap-tap the rig, then hold it still to tempt the conger eels.
+T106|They lurk in holes in the reef and between blocks, and grab bait in front of them. Pull up fast before they dive in.
+T108|Fish right on the bottom: sound the depth and set your float. Scatter chum and drop your rig into it.
+T110|Halfbeak roam near the surface. Scatter chum to draw them in close before you fish. Use krill for bait.
+T112|Everyone's favorite breakwater fishing: horse mackerel and mackerel! Tasty, popular, and you can catch plenty.
+T114|Rockfish are active on calm days with gentle waves. They bite from dusk into the night. They're called "heralds of spring."
+T116|A ferocious fish with sharp teeth. Use live horse mackerel or mackerel. A wire leader keeps it from cutting your line.
+T118|Fish where currents meet and the tide runs well. A popular winter fish, and perfect with a cup of sake.
+T120|Cast far from the beach! Whiting swim along the troughs in the sand, so aim for those.
+T122|Lure fishing in the sea. There's no need for fancy rod work. Just retrieve at a steady speed.
+T124|A nocturnal fish, but it also bites by day when the sea is murky. Try the troughs and the drop-offs.
+T126|Goby fishing, perfect for beginners! Scale them, cut off the heads, open up the back and make tempura.
+T128|Cast it out and pull now and then to see if one is on. When it feels heavy, strike hard and reel in fast.
+T130|You can catch them in the same spots as whiting. Drag your rig along the bottom and you'll get nothing but dragonets.
+T132|Tie strips of squid to a crab net and cast it. The crabs get tangled in the mesh and can't escape.
+T134|Fun for the whole family on the rocky shore. Fish where there's lots of seaweed and the bottom changes. Use chum.
+T136|Blackfish are biting! Plenty of other fish, too. Even beginners can catch them, and the pull is superb.
+T138|A pretty, playful fish and a tasty winter favorite. Fish where the bottom is rugged and thick with seaweed.
+T140|The striped knifejaw, king of the shore! Anglers brave wild rocks for a big one. Fish at the foot of wave-beaten rocks.
+T142|Lives near the reef bottom. Its beak-like teeth crush turban shells, barnacles, abalone and crabs.
+T144|Filefish favor reef bottoms and spots thick with seaweed. Master bait thieves, they're tricky to hook.
+T146|A bait thief that nibbles with its tiny mouth. Beware of its venomous dorsal and anal spines. Great pull!
+T148|Find a school and you'll catch plenty. They bite poorly in fine weather. Go on a cloudy or drizzly day, or fish at night.
+T150|Tilefish, a favorite on the table! The bottom here goes up and down a lot, so keep checking your depth.
+T152|Spear squid, winter's messengers, are here! Jig up in steps from the bottom, and search the first 20 m.
+T154|Let your bait drift just above the bottom. When a flathead tugs, let it bite down, then strike hard.
+T156|Gourmets adore halibut fin meat! Don't strike too early. Sit tight until the fish pulls the line down.
+T158|Big crimson sea bream, coming right up! Shake out your chum at the right depth, then slowly lift your rod to tempt them.
+T160|Red sea bream season is here! When your rig hits the bottom, take up the slack. Raise your rod to move the rig.
+T162|Deep-sea fishing for alfonsino! Bright red fish come up one after another. Good for hot pot and sashimi.
+T164|A thrilling pull from the sprinter of the sea! Use krill, live bait or lures. It makes superb sashimi.
+T166|Fine red rockfish, one after another! Fish the slopes of deep reefs, and follow the bottom up and down.
+T168|For a big one, try the deep. Follow the rise and fall of the sea floor. The bottom of the reef is the spot.
+T170|Lure fishing for game fish is booming! Cast at the edge of the feeding school and reel in at high speed.
+T172|Sport fishing is booming! Giants of over 200 kg are being landed, even off the coast of Japan.
+T174|Gather the school with chum and drop your bait into it. Keep the fish together and you'll catch plenty.
+T176|Kingfish are on the move! These sprinters yank your rod tip straight down. What a thrill! And they taste first-rate, too.
+T178|The prized striped jack! Put your rig in the chum and drag it along the bottom. Nothing beats the sashimi.
+T180|Yellowtail are still biting! They taste best in winter, as sashimi or teriyaki. They pull you down in one big tug.

@@ -1,0 +1,5 @@
+AUDIT 3 - cốt truyện và mạch
+- Đọc: toàn bộ thoại T180-T710 theo cách ngắt dòng trên màn. Các câu một dòng được đọc bù cặp Nhật-Anh ở cuối F5, không phải sửa câu nào. Tên đồ, tên quái, từ điển cá và báo KHÔNG đọc riêng trong lượt này (đọc ở lượt 1, 2, 4).
+- Thứ tự cảnh lấy từ code: bank 82, D019 em trai, D181 chị, D3BF mẹ, D2F9 bố; bốn cảnh về nhà D681/D74E/D7D3/D880; cảnh sinh em bé DC1E-DF14.
+- Sửa 3 dòng: T488 (mẹ nói thẳng với con), T489 (bố tự xưng "Dad"), T527 (tiếc vì đã không nhờ con ước).
+- Chúa tể biển của từng người, tên Blackmouth/Whitemouth và câu thần chú khớp giữa các cảnh.

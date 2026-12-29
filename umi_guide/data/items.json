@@ -1,0 +1,190 @@
+{
+ "food": [
+  {
+   "name": "Juice",
+   "st": 5,
+   "water": 100,
+   "price": 30
+  },
+  {
+   "name": "Mandarin",
+   "st": 10,
+   "water": 50,
+   "price": 30
+  },
+  {
+   "name": "Milk",
+   "st": 15,
+   "water": 100,
+   "price": 40
+  },
+  {
+   "name": "Bread",
+   "st": 20,
+   "water": 0,
+   "price": 20
+  },
+  {
+   "name": "Rice Ball",
+   "st": 30,
+   "water": 0,
+   "price": 30
+  },
+  {
+   "name": "Pickled Plum Lunch",
+   "st": 35,
+   "water": 0,
+   "price": 35
+  },
+  {
+   "name": "Salmon Lunch",
+   "st": 40,
+   "water": 0,
+   "price": 40
+  },
+  {
+   "name": "Mushroom",
+   "st": 5,
+   "water": 0,
+   "price": 0
+  },
+  {
+   "name": "Tokobushi Abalone",
+   "st": 10,
+   "water": 0,
+   "price": 0
+  },
+  {
+   "name": "Turban Shell",
+   "st": 20,
+   "water": 0,
+   "price": 0
+  },
+  {
+   "name": "Canteen",
+   "st": 2,
+   "water": 100,
+   "price": 100
+  },
+  {
+   "name": "Empty Canteen",
+   "st": 0,
+   "water": 0,
+   "price": 100
+  }
+ ],
+ "tools": [
+  {
+   "name": "Canoe",
+   "price": 100
+  },
+  {
+   "name": "Magnifying Glass",
+   "price": 100
+  },
+  {
+   "name": "Fishing Notes",
+   "price": 0
+  },
+  {
+   "name": "Postcard",
+   "price": 0
+  },
+  {
+   "name": "Chum, Full",
+   "price": 50
+  },
+  {
+   "name": "Chum, Half",
+   "price": 0
+  },
+  {
+   "name": "Chum, A Little",
+   "price": 0
+  },
+  {
+   "name": "Keep Net (holds 10)",
+   "price": 100
+  },
+  {
+   "name": "Cooler (holds 20)",
+   "price": 200
+  },
+  {
+   "name": "Large Cooler (holds 40)",
+   "price": 300
+  },
+  {
+   "name": "Compass",
+   "price": 50
+  },
+  {
+   "name": "Stereo",
+   "price": 0
+  },
+  {
+   "name": "Mono",
+   "price": 0
+  },
+  {
+   "name": "Key",
+   "price": 100
+  },
+  {
+   "name": "Life Jacket",
+   "price": 100
+  },
+  {
+   "name": "Rock Boots",
+   "price": 100
+  },
+  {
+   "name": "Deck Boots",
+   "price": 100
+  },
+  {
+   "name": "Leather Gloves",
+   "price": 50
+  },
+  {
+   "name": "Sunglasses",
+   "price": 50
+  },
+  {
+   "name": "Headlight",
+   "price": 50
+  },
+  {
+   "name": "Landing Net",
+   "price": 50
+  },
+  {
+   "name": "Gaff",
+   "price": 50
+  },
+  {
+   "name": "Fishing News",
+   "price": 10
+  },
+  {
+   "name": "Pirate's Map",
+   "price": 0
+  },
+  {
+   "name": "Whale's Whisker",
+   "price": 0
+  },
+  {
+   "name": "Event 3",
+   "price": 0
+  },
+  {
+   "name": "Event 4",
+   "price": 0
+  },
+  {
+   "name": "Event 5",
+   "price": 0
+  }
+ ]
+}

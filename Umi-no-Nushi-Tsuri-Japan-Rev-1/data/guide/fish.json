@@ -1,0 +1,10158 @@
+[
+{
+"i": 0,
+"name": "Rabbitfish",
+"alt": "",
+"desc": "Eats small creatures such as shrimp and ragworms, as well as seaweed. The venomous spines on its fins give a painful sting. It pulls hard for its size.",
+"cook": "Miso-pickled, deep-fried",
+"size": 30,
+"max": 40,
+"dmin": 0,
+"dmax": 1,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"seaweed"
+],
+"raw": "1e 00 28 00 00 00 08 00 00 01 00 32 04 1e 37 23 14 46 01 01 01 3c 00 1b 08 91 d0 95 d0 97 d0 dd d0",
+"spots": {
+"Rocky Shore": [
+[
+15,
+14
+],
+[
+14,
+18
+],
+[
+14,
+21
+],
+[
+28,
+13
+],
+[
+28,
+16
+],
+[
+27,
+19
+],
+[
+49,
+12
+],
+[
+48,
+16
+],
+[
+49,
+18
+],
+[
+97,
+12
+],
+[
+97,
+15
+],
+[
+98,
+18
+]
+],
+"Near Isle": [
+[
+24,
+21
+],
+[
+24,
+23
+],
+[
+25,
+25
+],
+[
+28,
+24
+],
+[
+28,
+26
+],
+[
+39,
+58
+],
+[
+42,
+58
+],
+[
+44,
+56
+],
+[
+47,
+55
+],
+[
+48,
+53
+],
+[
+51,
+52
+]
+],
+"Far Isle": [
+[
+9,
+14
+],
+[
+12,
+19
+],
+[
+7,
+54
+],
+[
+6,
+56
+],
+[
+8,
+76
+],
+[
+8,
+78
+],
+[
+6,
+102
+],
+[
+6,
+107
+],
+[
+24,
+106
+],
+[
+24,
+109
+]
+]
+}
+},
+{
+"i": 1,
+"name": "Greenling",
+"alt": "",
+"desc": "Peeks out of its hole and waits for food to fall from above. It eats the eggs of its own kind, so the males stand guard over theirs.",
+"cook": "Sashimi, freshly caught",
+"size": 30,
+"max": 62,
+"dmin": 0,
+"dmax": 6,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "1e 00 3e 00 00 00 04 00 00 06 00 11 0d 21 32 23 2d 45 03 03 03 5a 00 ff 00 eb d0 f0 d0 f2 d0 3d d1",
+"spots": {
+"Breakwater": [
+[
+5,
+51
+],
+[
+4,
+57
+],
+[
+2,
+60
+],
+[
+10,
+48
+],
+[
+19,
+59
+],
+[
+56,
+33
+],
+[
+55,
+40
+],
+[
+54,
+59
+],
+[
+59,
+56
+],
+[
+60,
+60
+]
+],
+"Rocky Shore": [
+[
+17,
+21
+],
+[
+19,
+24
+],
+[
+21,
+26
+],
+[
+24,
+27
+],
+[
+29,
+19
+],
+[
+30,
+22
+],
+[
+32,
+24
+],
+[
+33,
+27
+],
+[
+64,
+18
+],
+[
+67,
+19
+],
+[
+65,
+21
+],
+[
+70,
+17
+]
+],
+"Inshore": [
+[
+41,
+8
+],
+[
+46,
+10
+],
+[
+49,
+14
+],
+[
+54,
+17
+],
+[
+46,
+17
+]
+]
+}
+},
+{
+"i": 2,
+"name": "Sunrise Perch",
+"alt": "",
+"desc": "Lives in schools over fairly deep coastal reefs. Offshore anglers catch it along with alfonsino. A meat eater that feeds on crustaceans and small fish.",
+"cook": "Salt-grilled, simmered",
+"size": 40,
+"max": 50,
+"dmin": 5,
+"dmax": 16,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shellfish & urchin",
+"crabs",
+"fish strips",
+"big whole fish & squid"
+],
+"raw": "28 00 32 00 00 00 08 00 05 10 00 13 0b 5a 28 18 0e 24 01 01 01 20 02 c0 05 49 d1 4f d1 51 d1 9c d1",
+"spots": {
+"Open Sea": [
+[
+12,
+20
+],
+[
+16,
+18
+],
+[
+21,
+18
+],
+[
+27,
+19
+],
+[
+30,
+22
+],
+[
+14,
+26
+],
+[
+19,
+24
+],
+[
+24,
+25
+],
+[
+28,
+26
+],
+[
+25,
+29
+]
+]
+}
+},
+{
+"i": 3,
+"name": "Red Barracuda",
+"alt": "",
+"desc": "Swims in schools near the surface and in midwater offshore. Eats small fish such as sardines and mackerel. Often cuts your leader with its sharp teeth.",
+"cook": "Salt-grilled, half-dried",
+"size": 40,
+"max": 50,
+"dmin": 2,
+"dmax": 6,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "28 00 32 00 00 00 00 00 02 06 04 3e 00 60 32 23 14 1c 01 01 01 28 05 00 06 a8 d1 ae d1 b0 d1 f8 d1",
+"spots": {
+"Inshore": [
+[
+1,
+48
+],
+[
+6,
+44
+],
+[
+14,
+46
+],
+[
+20,
+45
+],
+[
+22,
+51
+]
+]
+}
+},
+{
+"i": 4,
+"name": "Red Rockfish",
+"alt": "",
+"desc": "Gathers at deep-sea drop-offs and eats shrimp, squid and fish. Its big eyes pop out from the pressure change on the way up, so it's nicknamed \"Menuke.\"",
+"cook": "Simmered, hot pot",
+"size": 60,
+"max": 60,
+"dmin": 18,
+"dmax": 28,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"shellfish & urchin",
+"crabs",
+"fish strips"
+],
+"raw": "3c 00 3c 00 00 00 10 00 12 1c 00 1b 03 9c 32 23 14 30 01 00 01 50 02 c0 01 06 d2 0c d2 0e d2 5b d2",
+"spots": {
+"Open Sea": [
+[
+38,
+42
+],
+[
+42,
+41
+],
+[
+45,
+45
+],
+[
+49,
+48
+],
+[
+50,
+42
+],
+[
+49,
+36
+],
+[
+55,
+42
+]
+]
+}
+},
+{
+"i": 5,
+"name": "Horse Mackerel",
+"alt": "Japanese Jack Mackerel",
+"desc": "Roams in schools through the middle and lower waters off all of Japan's coasts. A row of spiny scales called zengo runs along its side. Best in summer.",
+"cook": "Minced raw, sashimi",
+"size": 30,
+"max": 40,
+"dmin": 1,
+"dmax": 15,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches"
+],
+"raw": "1e 00 28 00 00 00 04 00 01 0f 02 1a 00 30 1e 0f 12 30 01 00 00 10 06 1b 00 67 d2 6a d2 6e d2 b9 d2",
+"spots": {
+"Breakwater": [
+[
+20,
+46
+],
+[
+21,
+45
+],
+[
+22,
+46
+],
+[
+21,
+47
+],
+[
+23,
+47
+],
+[
+22,
+48
+],
+[
+21,
+50
+],
+[
+22,
+51
+],
+[
+23,
+50
+],
+[
+30,
+51
+],
+[
+31,
+52
+],
+[
+30,
+53
+],
+[
+29,
+54
+],
+[
+30,
+55
+],
+[
+30,
+45
+],
+[
+31,
+46
+],
+[
+30,
+47
+],
+[
+31,
+48
+]
+],
+"Inshore": [
+[
+26,
+38
+],
+[
+30,
+38
+],
+[
+46,
+45
+],
+[
+52,
+43
+],
+[
+52,
+51
+]
+],
+"Open Sea": [
+[
+26,
+41
+],
+[
+31,
+43
+],
+[
+34,
+37
+],
+[
+36,
+40
+],
+[
+39,
+34
+],
+[
+41,
+39
+],
+[
+47,
+34
+],
+[
+52,
+34
+],
+[
+58,
+41
+],
+[
+60,
+34
+]
+]
+}
+},
+{
+"i": 6,
+"name": "Conger Eel",
+"alt": "",
+"desc": "Like the freshwater eel, it hatches into a leaf-shaped larva. It is slimy and has no scales. Pokes its head out of the sand by day and feeds at night.",
+"cook": "Tempura, sushi",
+"size": 60,
+"max": 90,
+"dmin": 1,
+"dmax": 10,
+"night": true,
+"day": false,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs",
+"fish strips"
+],
+"raw": "3c 00 5a 00 00 00 00 00 01 0a 00 09 02 63 3c 30 32 32 07 01 07 c2 00 ff 01 c3 d2 c7 d2 c9 d2 13 d3",
+"spots": {
+"Breakwater": [
+[
+4,
+40
+],
+[
+22,
+34
+],
+[
+26,
+40
+]
+],
+"Beach": [
+[
+15,
+23
+],
+[
+16,
+29
+],
+[
+22,
+28
+],
+[
+111,
+29
+]
+],
+"Inshore": [
+[
+21,
+14
+],
+[
+26,
+17
+],
+[
+33,
+16
+],
+[
+36,
+18
+],
+[
+40,
+17
+]
+]
+}
+},
+{
+"i": 7,
+"name": "Red Tilefish",
+"alt": "Tilefish",
+"desc": "A bottom fish that digs its burrow in sand and mud. Its mouth is small, so use small pieces of bait and make them dance to tempt it.",
+"cook": "Pickled in miso or sake lees",
+"size": 35,
+"max": 45,
+"dmin": 2,
+"dmax": 15,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches"
+],
+"raw": "23 00 2d 00 00 00 04 00 02 0f 00 11 02 54 28 18 0e 24 01 01 01 14 00 1b 00 1f d3 26 d3 2b d3 75 d3",
+"spots": {
+"Inshore": [
+[
+10,
+41
+],
+[
+10,
+44
+],
+[
+14,
+41
+],
+[
+16,
+44
+],
+[
+19,
+40
+]
+]
+}
+},
+{
+"i": 8,
+"name": "Yellow Tilefish",
+"alt": "Tilefish",
+"desc": "Its fins and body are yellower than the red tilefish's. A silver band runs from eye to mouth. It doesn't grow very big, and its flavor is a step below.",
+"cook": "Pickled in miso or sake lees",
+"size": 30,
+"max": 35,
+"dmin": 3,
+"dmax": 18,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches"
+],
+"raw": "1e 00 23 00 00 00 08 00 03 12 00 11 02 4b 28 18 09 1e 01 01 03 14 00 1b 00 83 d3 89 d3 8e d3 d5 d3",
+"spots": {
+"Inshore": [
+[
+3,
+52
+],
+[
+7,
+49
+],
+[
+11,
+47
+],
+[
+14,
+51
+],
+[
+10,
+53
+]
+]
+}
+},
+{
+"i": 9,
+"name": "White Tilefish",
+"alt": "Tilefish",
+"desc": "The white tilefish lives in the shallows, the red one deeper, and the yellow one deepest. This is the biggest and tastiest of the three.",
+"cook": "Pickled in miso or sake lees",
+"size": 40,
+"max": 60,
+"dmin": 3,
+"dmax": 10,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches"
+],
+"raw": "28 00 3c 00 00 00 08 00 03 0a 00 11 02 60 32 23 14 26 01 01 01 14 00 1b 00 e3 d3 ea d3 ef d3 2e d4",
+"spots": {
+"Inshore": [
+[
+2,
+24
+],
+[
+6,
+23
+],
+[
+14,
+27
+],
+[
+18,
+24
+],
+[
+22,
+28
+]
+]
+}
+},
+{
+"i": 10,
+"name": "Webfoot Octopus",
+"alt": "",
+"desc": "When boiled, the eggs inside the female look like grains of rice, so it's called iidako, \"rice octopus.\" Hides in shells on shallow sand inside bays.",
+"cook": "Oden stew",
+"size": 20,
+"max": 30,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "14 00 1e 00 01 20 10 20 01 02 00 11 02 5a 1e 0f 06 34 01 00 00 10 00 f8 40 3c d4 41 d4 43 d4 8f d4",
+"spots": {
+"Breakwater": [
+[
+2,
+37
+],
+[
+20,
+37
+],
+[
+4,
+45
+]
+],
+"Inshore": [
+[
+4,
+19
+],
+[
+13,
+17
+],
+[
+10,
+21
+],
+[
+10,
+25
+],
+[
+14,
+24
+]
+]
+}
+},
+{
+"i": 11,
+"name": "Threeline Grunt",
+"alt": "",
+"desc": "The young have three brown stripes, so they're called \"uribo,\" like striped boar piglets. Schools stay near the bottom by day and rise at night.",
+"cook": "Salt-grilled, deep-fried",
+"size": 35,
+"max": 50,
+"dmin": 2,
+"dmax": 6,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"shellfish & urchin",
+"crabs",
+"fish strips"
+],
+"raw": "23 00 32 00 00 00 08 00 02 06 00 3a 01 2d 32 23 14 1c 01 01 01 28 04 db 01 95 d4 99 d4 9b d4 e5 d4",
+"spots": {
+"Rocky Shore": [
+[
+13,
+25
+],
+[
+13,
+27
+],
+[
+15,
+22
+],
+[
+15,
+24
+],
+[
+15,
+26
+],
+[
+53,
+19
+],
+[
+53,
+21
+],
+[
+53,
+23
+],
+[
+54,
+24
+],
+[
+56,
+24
+],
+[
+61,
+18
+],
+[
+61,
+20
+],
+[
+61,
+22
+],
+[
+62,
+15
+],
+[
+62,
+17
+]
+],
+"Near Isle": [
+[
+25,
+5
+],
+[
+24,
+7
+],
+[
+25,
+14
+],
+[
+21,
+13
+],
+[
+21,
+10
+],
+[
+32,
+59
+],
+[
+35,
+59
+],
+[
+37,
+59
+],
+[
+29,
+60
+],
+[
+31,
+60
+],
+[
+34,
+60
+]
+],
+"Open Sea": [
+[
+9,
+22
+],
+[
+19,
+22
+],
+[
+22,
+23
+],
+[
+25,
+17
+],
+[
+31,
+11
+],
+[
+36,
+11
+],
+[
+39,
+8
+],
+[
+44,
+11
+],
+[
+47,
+4
+],
+[
+52,
+8
+]
+],
+"Far Isle": [
+[
+15,
+43
+],
+[
+15,
+46
+],
+[
+20,
+51
+],
+[
+22,
+100
+],
+[
+23,
+102
+]
+]
+}
+},
+{
+"i": 12,
+"name": "Spotted Knifejaw",
+"alt": "",
+"desc": "Lives on coastal reefs. Its beak-like mouth crunches up turban shells, barnacles, sea urchins and crabs, shell and all.",
+"cook": "Sashimi, salt-grilled",
+"size": 40,
+"max": 40,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "28 00 28 00 01 00 04 00 01 05 00 11 11 d2 28 18 0d 28 01 01 01 1e 01 e0 00 f1 d4 f8 d4 fa d4 35 d5",
+"spots": {
+"Rocky Shore": [
+[
+26,
+24
+],
+[
+27,
+21
+],
+[
+43,
+22
+],
+[
+45,
+19
+],
+[
+58,
+24
+],
+[
+60,
+22
+],
+[
+91,
+20
+],
+[
+92,
+17
+],
+[
+86,
+17
+],
+[
+85,
+19
+],
+[
+109,
+17
+],
+[
+108,
+21
+],
+[
+126,
+11
+],
+[
+125,
+14
+],
+[
+119,
+13
+],
+[
+120,
+20
+]
+],
+"Near Isle": [
+[
+15,
+18
+],
+[
+15,
+22
+],
+[
+18,
+17
+],
+[
+18,
+20
+],
+[
+30,
+1
+],
+[
+34,
+3
+],
+[
+30,
+5
+],
+[
+35,
+6
+],
+[
+31,
+21
+],
+[
+34,
+20
+],
+[
+32,
+25
+],
+[
+32,
+29
+],
+[
+52,
+58
+],
+[
+50,
+55
+]
+],
+"Far Isle": [
+[
+12,
+4
+],
+[
+14,
+32
+],
+[
+12,
+48
+],
+[
+19,
+74
+],
+[
+12,
+114
+]
+]
+}
+},
+{
+"i": 13,
+"name": "Whitemouth",
+"alt": "Spotted Knifejaw",
+"desc": "In old age, the spotted knifejaw loses its pattern and turns white around the mouth, hence the name. Pulls even harder than the striped knifejaw.",
+"cook": "Sashimi, salt-grilled",
+"size": 88,
+"max": 88,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "58 00 58 00 02 00 0c 00 01 05 00 31 01 48 3c 30 46 3c 03 03 03 78 01 e0 00 41 d5 46 d5 4d d5 91 d5",
+"spots": {
+"Rocky Shore": [
+[
+25,
+20
+],
+[
+45,
+21
+],
+[
+59,
+24
+],
+[
+86,
+20
+],
+[
+109,
+23
+],
+[
+123,
+23
+]
+],
+"Near Isle": [
+[
+20,
+19
+],
+[
+18,
+15
+],
+[
+28,
+3
+],
+[
+29,
+8
+],
+[
+30,
+18
+],
+[
+30,
+22
+],
+[
+44,
+58
+],
+[
+62,
+56
+],
+[
+55,
+57
+],
+[
+55,
+52
+]
+],
+"Far Isle": [
+[
+13,
+9
+],
+[
+18,
+12
+],
+[
+18,
+24
+],
+[
+26,
+21
+],
+[
+16,
+28
+],
+[
+9,
+49
+],
+[
+24,
+63
+],
+[
+9,
+61
+],
+[
+24,
+68
+],
+[
+6,
+88
+],
+[
+16,
+85
+],
+[
+22,
+88
+],
+[
+6,
+111
+],
+[
+20,
+114
+],
+[
+24,
+115
+]
+]
+}
+},
+{
+"i": 14,
+"name": "Stone Flounder",
+"alt": "",
+"desc": "Prefers sand to mud. It has rows of stone-like bony plates and a smooth skin. Males are small. Best in summer, but some dislike its slight smell.",
+"cook": "Sashimi, simmered",
+"size": 40,
+"max": 60,
+"dmin": 1,
+"dmax": 10,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"whole worms",
+"worm bunches",
+"shellfish & urchin"
+],
+"raw": "28 00 3c 00 00 00 08 00 01 0a 00 13 02 2a 32 23 1e 28 03 03 03 3c 01 46 00 9d d5 a3 d5 a5 d5 ee d5",
+"spots": {
+"Breakwater": [
+[
+1,
+31
+],
+[
+1,
+42
+],
+[
+2,
+47
+],
+[
+59,
+44
+],
+[
+60,
+52
+]
+],
+"Beach": [
+[
+118,
+22
+],
+[
+98,
+26
+],
+[
+92,
+29
+],
+[
+70,
+27
+],
+[
+57,
+27
+]
+],
+"Inshore": [
+[
+22,
+24
+],
+[
+26,
+22
+],
+[
+28,
+27
+],
+[
+32,
+29
+],
+[
+33,
+24
+],
+[
+33,
+20
+],
+[
+37,
+21
+],
+[
+40,
+19
+],
+[
+43,
+20
+],
+[
+45,
+24
+]
+]
+}
+},
+{
+"i": 15,
+"name": "Striped Knifejaw",
+"alt": "",
+"desc": "Its strong, beak-like teeth crush sea urchins and shellfish. Look for it near the bottom of reefs where currents meet.",
+"cook": "Chilled sashimi, sashimi",
+"size": 40,
+"max": 50,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "28 00 32 00 01 00 00 00 01 05 00 11 01 2d 32 23 19 27 03 03 03 32 04 e0 00 fa d5 ff d5 01 d6 49 d6",
+"spots": {
+"Breakwater": [
+[
+54,
+32
+],
+[
+59,
+10
+],
+[
+22,
+55
+]
+],
+"Rocky Shore": [
+[
+58,
+26
+],
+[
+57,
+29
+],
+[
+78,
+12
+],
+[
+79,
+10
+],
+[
+94,
+12
+],
+[
+92,
+12
+],
+[
+91,
+16
+],
+[
+91,
+18
+],
+[
+106,
+27
+],
+[
+103,
+29
+],
+[
+108,
+19
+],
+[
+107,
+22
+],
+[
+118,
+12
+],
+[
+117,
+14
+],
+[
+121,
+17
+],
+[
+123,
+13
+]
+],
+"Near Isle": [
+[
+14,
+19
+],
+[
+17,
+22
+],
+[
+19,
+21
+],
+[
+31,
+2
+],
+[
+32,
+4
+],
+[
+34,
+5
+],
+[
+36,
+8
+],
+[
+42,
+16
+],
+[
+46,
+16
+],
+[
+34,
+22
+],
+[
+32,
+23
+],
+[
+33,
+27
+],
+[
+48,
+57
+],
+[
+54,
+59
+]
+],
+"Far Isle": [
+[
+5,
+27
+],
+[
+22,
+26
+],
+[
+5,
+62
+],
+[
+19,
+78
+],
+[
+11,
+112
+]
+]
+}
+},
+{
+"i": 16,
+"name": "Blackmouth",
+"alt": "Striped Knifejaw",
+"desc": "The hard-pulling king of the shore. In old age, the striped knifejaw loses its stripes and turns black around the mouth, hence the name.",
+"cook": "Sashimi, salt-grilled",
+"size": 80,
+"max": 80,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "50 00 50 00 02 00 10 00 01 05 00 31 01 48 3c 30 3c 32 03 03 03 78 04 e0 00 52 d6 57 d6 5c d6 9e d6",
+"spots": {
+"Rocky Shore": [
+[
+59,
+27
+],
+[
+93,
+21
+],
+[
+80,
+12
+],
+[
+106,
+24
+],
+[
+118,
+14
+],
+[
+122,
+18
+]
+],
+"Near Isle": [
+[
+20,
+17
+],
+[
+24,
+17
+],
+[
+28,
+5
+],
+[
+28,
+10
+],
+[
+27,
+22
+],
+[
+35,
+25
+],
+[
+15,
+25
+],
+[
+13,
+21
+],
+[
+43,
+60
+],
+[
+50,
+58
+]
+],
+"Far Isle": [
+[
+21,
+4
+],
+[
+16,
+26
+],
+[
+19,
+21
+],
+[
+21,
+23
+],
+[
+9,
+18
+],
+[
+10,
+51
+],
+[
+5,
+59
+],
+[
+26,
+62
+],
+[
+26,
+68
+],
+[
+23,
+74
+],
+[
+21,
+76
+],
+[
+12,
+86
+],
+[
+18,
+87
+],
+[
+7,
+113
+],
+[
+22,
+115
+]
+]
+}
+},
+{
+"i": 17,
+"name": "Striped Wreckfish",
+"alt": "Bigmouth Wreckfish",
+"desc": "Lives on deep reefs and dives for the rocks as soon as it bites. Its liver is so rich in vitamin A that eating it can poison you.",
+"cook": "Sashimi, salt-grilled",
+"size": 90,
+"max": 200,
+"dmin": 20,
+"dmax": 24,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"big whole fish & squid"
+],
+"raw": "5a 00 c8 00 02 00 04 00 14 18 00 39 01 0f 1e 0a 64 64 07 07 07 fa 05 00 04 aa d6 af d6 b8 d6 00 d7",
+"spots": {
+"Open Sea": [
+[
+39,
+55
+],
+[
+45,
+49
+],
+[
+53,
+45
+],
+[
+59,
+45
+],
+[
+56,
+54
+]
+]
+}
+},
+{
+"i": 18,
+"name": "Croaker",
+"alt": "Nibe Croaker",
+"desc": "Makes a croaking sound with its air bladder. Its Japanese name, \"stone holder,\" comes from its big ear stones. Bites at night or in murky water by day.",
+"cook": "Fish cake, fried fish cake",
+"size": 30,
+"max": 40,
+"dmin": 0,
+"dmax": 8,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches"
+],
+"raw": "1e 00 28 00 00 00 08 00 00 08 00 1b 02 21 28 18 09 2e 01 00 03 14 01 07 00 0c d7 11 d7 14 d7 56 d7",
+"spots": {
+"Breakwater": [
+[
+1,
+16
+],
+[
+2,
+16
+],
+[
+2,
+17
+],
+[
+6,
+17
+],
+[
+7,
+17
+],
+[
+6,
+18
+],
+[
+4,
+20
+],
+[
+5,
+20
+],
+[
+7,
+21
+],
+[
+8,
+21
+]
+],
+"Beach": [
+[
+34,
+11
+],
+[
+40,
+12
+],
+[
+43,
+14
+],
+[
+37,
+17
+],
+[
+43,
+19
+],
+[
+49,
+21
+],
+[
+33,
+21
+],
+[
+40,
+22
+],
+[
+43,
+24
+],
+[
+36,
+25
+],
+[
+41,
+26
+],
+[
+46,
+28
+],
+[
+65,
+19
+],
+[
+70,
+16
+],
+[
+68,
+19
+],
+[
+69,
+20
+],
+[
+72,
+18
+],
+[
+75,
+17
+],
+[
+112,
+11
+],
+[
+118,
+11
+],
+[
+123,
+12
+],
+[
+112,
+14
+],
+[
+118,
+15
+],
+[
+124,
+17
+],
+[
+114,
+17
+],
+[
+119,
+18
+],
+[
+125,
+20
+],
+[
+114,
+21
+],
+[
+120,
+22
+],
+[
+125,
+24
+]
+]
+}
+},
+{
+"i": 19,
+"name": "Brassy Chub",
+"alt": "",
+"desc": "Gathers around rough coasts and far-off islands. A popular catch for winter shore fishing. Eats shrimp, crabs, haba seaweed and other seaweeds.",
+"cook": "Salt-grilled, miso-pickled",
+"size": 50,
+"max": 70,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"shellfish & urchin",
+"crabs",
+"seaweed"
+],
+"raw": "32 00 46 00 00 00 00 00 00 03 00 12 05 48 32 23 19 1e 03 01 03 32 04 d8 08 62 d7 67 d7 69 d7 b2 d7",
+"spots": {
+"Rocky Shore": [
+[
+25,
+11
+],
+[
+27,
+7
+],
+[
+29,
+10
+],
+[
+30,
+8
+],
+[
+30,
+12
+]
+],
+"Near Isle": [
+[
+13,
+26
+],
+[
+12,
+23
+],
+[
+11,
+19
+],
+[
+8,
+16
+],
+[
+9,
+12
+],
+[
+11,
+10
+],
+[
+13,
+7
+],
+[
+36,
+18
+],
+[
+38,
+19
+],
+[
+41,
+18
+],
+[
+44,
+19
+]
+],
+"Far Isle": [
+[
+8,
+6
+],
+[
+7,
+10
+],
+[
+6,
+12
+],
+[
+6,
+17
+],
+[
+24,
+14
+],
+[
+9,
+54
+],
+[
+9,
+56
+],
+[
+6,
+76
+],
+[
+25,
+77
+],
+[
+26,
+79
+],
+[
+7,
+103
+],
+[
+11,
+105
+],
+[
+11,
+107
+],
+[
+19,
+105
+],
+[
+18,
+107
+]
+]
+}
+},
+{
+"i": 20,
+"name": "Dogtooth Tuna",
+"alt": "",
+"desc": "Roams near the surface along the coast in small schools, eating sardines, mackerel, squid and flying fish. Not very tasty.",
+"cook": "Teriyaki",
+"size": 150,
+"max": 200,
+"dmin": 1,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"big whole fish & squid"
+],
+"raw": "96 00 c8 00 02 00 f8 00 01 03 00 32 00 42 46 3f 64 6e 07 07 07 c8 05 00 04 c0 d7 c6 d7 c8 d7 05 d8",
+"spots": {
+"Open Sea": [
+[
+8,
+17
+],
+[
+20,
+21
+],
+[
+27,
+16
+]
+]
+}
+},
+{
+"i": 21,
+"name": "Threadfin Bream",
+"alt": "",
+"desc": "The top of its tail fin is long, and as it swims it looks like it's spinning yellow thread. Lives on muddy bottoms and eats small bottom creatures.",
+"cook": "Teriyaki",
+"size": 40,
+"max": 50,
+"dmin": 4,
+"dmax": 10,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"shellfish & urchin",
+"fish strips"
+],
+"raw": "28 00 32 00 00 00 04 00 04 0a 00 11 02 42 32 23 1e 3c 03 03 03 3c 02 5b 01 0c d8 13 d8 15 d8 65 d8",
+"spots": {
+"Open Sea": [
+[
+3,
+4
+],
+[
+8,
+5
+],
+[
+14,
+5
+],
+[
+19,
+6
+],
+[
+3,
+9
+],
+[
+8,
+10
+],
+[
+13,
+11
+],
+[
+18,
+11
+],
+[
+10,
+14
+],
+[
+14,
+16
+]
+]
+}
+},
+{
+"i": 22,
+"name": "Sardine",
+"alt": "Japanese Anchovy",
+"desc": "Roams near the surface along the coast. It was once the biggest catch in all of Japan's fisheries. Try breakwater tips where the tide flows well.",
+"cook": "Salt-grilled, fish balls",
+"size": 13,
+"max": 15,
+"dmin": 0,
+"dmax": 15,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"shrimp",
+"krill & roaches"
+],
+"raw": "0d 00 0f 00 00 00 00 00 00 0f 01 12 00 1e 23 14 14 50 01 03 07 78 06 19 00 6c d8 70 d8 78 d8 c3 d8",
+"spots": {
+"Breakwater": [
+[
+20,
+46
+],
+[
+21,
+45
+],
+[
+22,
+46
+],
+[
+21,
+47
+],
+[
+23,
+47
+],
+[
+22,
+48
+],
+[
+21,
+50
+],
+[
+22,
+51
+],
+[
+23,
+50
+],
+[
+30,
+51
+],
+[
+31,
+52
+],
+[
+30,
+53
+],
+[
+29,
+54
+],
+[
+30,
+55
+],
+[
+30,
+45
+],
+[
+31,
+46
+],
+[
+30,
+47
+],
+[
+31,
+48
+]
+]
+}
+},
+{
+"i": 23,
+"name": "Horseface Filefish",
+"alt": "",
+"desc": "A master bait thief that nibbles with its small mouth. Named for its long, horse-like face. Often hooked by anglers after red sea bream.",
+"cook": "Dried, thin sashimi, hot pot",
+"size": 30,
+"max": 45,
+"dmin": 3,
+"dmax": 8,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"shellfish & urchin",
+"small whole fish",
+"seaweed"
+],
+"raw": "1e 00 2d 00 00 00 10 00 03 08 00 13 08 5a 0e 07 0e 24 01 01 01 20 02 5b 0a cd d8 d4 d8 d6 d8 1e d9",
+"spots": {
+"Inshore": [
+[
+18,
+52
+],
+[
+22,
+54
+],
+[
+29,
+54
+],
+[
+30,
+56
+],
+[
+36,
+50
+]
+]
+}
+},
+{
+"i": 24,
+"name": "Surfperch",
+"alt": "",
+"desc": "Bears live young instead of laying eggs. Mates around fall and gives birth the next spring. Look for it over rocky bottoms with seaweed.",
+"cook": "Simmered, salt-grilled",
+"size": 27,
+"max": 30,
+"dmin": 0,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "1b 00 1e 00 00 00 08 00 00 02 00 10 04 3c 0a 05 0a 1e 01 00 00 0f 01 ff 00 2e d9 34 d9 36 d9 7e d9",
+"spots": {
+"Breakwater": [
+[
+57,
+7
+],
+[
+56,
+8
+],
+[
+57,
+9
+],
+[
+8,
+27
+],
+[
+7,
+29
+],
+[
+8,
+33
+],
+[
+17,
+39
+],
+[
+17,
+43
+],
+[
+46,
+40
+],
+[
+46,
+43
+]
+],
+"Beach": [
+[
+92,
+6
+],
+[
+93,
+10
+],
+[
+94,
+12
+],
+[
+96,
+12
+],
+[
+93,
+14
+]
+],
+"Rocky Shore": [
+[
+16,
+10
+],
+[
+21,
+11
+],
+[
+24,
+9
+],
+[
+26,
+9
+],
+[
+28,
+5
+],
+[
+29,
+7
+],
+[
+33,
+18
+],
+[
+36,
+4
+],
+[
+41,
+15
+],
+[
+44,
+16
+],
+[
+48,
+8
+],
+[
+46,
+10
+],
+[
+52,
+5
+],
+[
+50,
+3
+],
+[
+95,
+12
+],
+[
+98,
+8
+],
+[
+100,
+6
+],
+[
+109,
+6
+],
+[
+116,
+9
+],
+[
+123,
+7
+]
+]
+}
+},
+{
+"i": 25,
+"name": "False Fusilier",
+"alt": "",
+"desc": "Lives on deep reefs. It pulls hard and tastes good, too. A meat eater that feeds on small fish, squid and shrimp. Its back is the color of a ripe plum.",
+"cook": "Simmered, salt-grilled",
+"size": 40,
+"max": 40,
+"dmin": 2,
+"dmax": 16,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"krill & roaches",
+"fish strips",
+"small whole fish"
+],
+"raw": "28 00 28 00 00 00 10 00 02 10 00 12 01 63 28 18 09 28 01 00 00 14 04 10 03 8a d9 8f d9 91 d9 db d9",
+"spots": {
+"Open Sea": [
+[
+2,
+44
+],
+[
+7,
+46
+],
+[
+12,
+46
+],
+[
+15,
+44
+],
+[
+20,
+44
+],
+[
+12,
+49
+],
+[
+15,
+50
+],
+[
+18,
+51
+],
+[
+20,
+54
+],
+[
+20,
+58
+]
+],
+"Far Isle": [
+[
+4,
+17
+],
+[
+2,
+20
+],
+[
+1,
+22
+]
+]
+}
+},
+{
+"i": 26,
+"name": "Snake Mackerel",
+"alt": "Roudi Escolar",
+"desc": "Lives on the continental shelf floor and rises at night. Sometimes hooked by red rockfish anglers. A meat eater that feeds on shrimp, crab and squid.",
+"cook": "Fish cake",
+"size": 60,
+"max": 60,
+"dmin": 3,
+"dmax": 16,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"shrimp",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "3c 00 3c 00 00 00 00 00 03 10 00 38 00 24 46 3f 4b 5f 07 07 07 20 04 e8 06 e7 d9 ed d9 f5 d9 39 da",
+"spots": {
+"Open Sea": [
+[
+3,
+34
+],
+[
+3,
+39
+],
+[
+6,
+43
+],
+[
+11,
+34
+],
+[
+20,
+34
+]
+]
+}
+},
+{
+"i": 27,
+"name": "Devil Stinger",
+"alt": "",
+"desc": "The sharp spines on its back are venomous and hurt terribly. It has soft skin and no scales. Lives in sand and mud and eats bottom creatures.",
+"cook": "Sashimi, clear soup",
+"size": 25,
+"max": 30,
+"dmin": 1,
+"dmax": 16,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"shellfish & urchin",
+"crabs",
+"small whole fish"
+],
+"raw": "19 00 1e 00 00 00 0c 00 01 10 00 31 06 2a 28 18 14 46 01 03 07 1e 01 c0 02 3e da 44 da 46 da 92 da",
+"spots": {
+"Inshore": [
+[
+45,
+21
+],
+[
+43,
+25
+],
+[
+47,
+25
+],
+[
+47,
+30
+],
+[
+54,
+30
+]
+]
+}
+},
+{
+"i": 28,
+"name": "Whitefin Trevally",
+"alt": "",
+"desc": "Has a black band on its dorsal and anal fins. Digs worms, shrimp and shellfish out of the sand and mud, from the shallows to fairly deep water.",
+"cook": "Sashimi, salt-grilled",
+"size": 25,
+"max": 40,
+"dmin": 1,
+"dmax": 16,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "19 00 28 00 00 00 14 00 01 10 00 11 0a 3c 28 14 14 1e 01 01 01 28 02 db 00 9d da a2 da a4 da f5 da",
+"spots": {
+"Inshore": [
+[
+25,
+33
+],
+[
+24,
+37
+],
+[
+25,
+41
+],
+[
+28,
+35
+],
+[
+28,
+39
+],
+[
+28,
+43
+],
+[
+25,
+47
+],
+[
+26,
+50
+],
+[
+28,
+46
+],
+[
+31,
+44
+]
+]
+}
+},
+{
+"i": 29,
+"name": "Marbled Rockfish",
+"alt": "",
+"desc": "Pounces on any food it sees without a second thought. Watch out for its sharp dorsal fin. Mates from winter to early spring and bears live young.",
+"cook": "Simmered, salt-grilled",
+"size": 28,
+"max": 30,
+"dmin": 0,
+"dmax": 15,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"fish strips",
+"small whole fish"
+],
+"raw": "1c 00 1e 00 00 00 0c 00 00 0f 00 3b 01 0a 28 18 14 3c 01 03 07 16 00 1f 03 ff da 03 db 05 db 4e db",
+"spots": {
+"Breakwater": [
+[
+52,
+11
+],
+[
+52,
+16
+],
+[
+53,
+19
+],
+[
+52,
+23
+],
+[
+55,
+30
+],
+[
+52,
+49
+],
+[
+52,
+53
+],
+[
+50,
+55
+],
+[
+48,
+53
+],
+[
+44,
+54
+],
+[
+43,
+53
+],
+[
+42,
+55
+],
+[
+38,
+53
+],
+[
+16,
+54
+],
+[
+15,
+53
+],
+[
+13,
+54
+],
+[
+11,
+42
+],
+[
+11,
+36
+],
+[
+10,
+30
+],
+[
+10,
+26
+]
+],
+"Beach": [
+[
+8,
+27
+],
+[
+28,
+12
+],
+[
+27,
+16
+],
+[
+11,
+29
+],
+[
+24,
+20
+],
+[
+28,
+21
+],
+[
+103,
+8
+],
+[
+105,
+10
+],
+[
+104,
+13
+],
+[
+102,
+17
+]
+],
+"Rocky Shore": [
+[
+39,
+13
+],
+[
+43,
+18
+],
+[
+41,
+22
+],
+[
+47,
+12
+],
+[
+50,
+7
+]
+]
+}
+},
+{
+"i": 30,
+"name": "Skipjack Tuna",
+"alt": "",
+"desc": "Huge schools swim near the surface at over 40 km/h. Goes north in spring and summer and south in fall and winter to stay in warm water. Eats sardines.",
+"cook": "Seared, dried flakes",
+"size": 90,
+"max": 120,
+"dmin": 0,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "5a 00 78 00 02 00 08 00 00 02 00 16 00 3f 32 23 50 50 07 07 03 64 06 00 06 5a db 5e db 60 db b6 db",
+"spots": {
+"Open Sea": [
+[
+16,
+13
+],
+[
+22,
+11
+],
+[
+27,
+14
+],
+[
+38,
+17
+],
+[
+43,
+16
+]
+],
+"Far Isle": [
+[
+17,
+36
+],
+[
+16,
+38
+],
+[
+17,
+41
+],
+[
+19,
+43
+],
+[
+18,
+45
+]
+]
+}
+},
+{
+"i": 31,
+"name": "Black Trevally",
+"alt": "",
+"desc": "Has black, spiny scales on its side near the tail. Lives on the slopes of reefs and coral where the tide flows well. A meat eater that loves fish.",
+"cook": "Sashimi, salt-grilled",
+"size": 70,
+"max": 100,
+"dmin": 2,
+"dmax": 7,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"big whole fish & squid"
+],
+"raw": "46 00 64 00 01 00 08 00 02 07 00 14 01 3c 23 14 58 80 07 07 07 a0 05 00 04 c0 db c5 db c7 db 10 dc",
+"spots": {
+"Far Isle": [
+[
+6,
+48
+],
+[
+3,
+53
+],
+[
+23,
+53
+],
+[
+2,
+85
+],
+[
+27,
+108
+],
+[
+3,
+109
+],
+[
+4,
+113
+],
+[
+2,
+115
+],
+[
+3,
+118
+],
+[
+28,
+114
+],
+[
+27,
+116
+]
+]
+}
+},
+{
+"i": 32,
+"name": "",
+"alt": "---",
+"desc": "",
+"cook": "",
+"size": 40,
+"max": 50,
+"dmin": 111,
+"dmax": 111,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"small whole fish"
+],
+"raw": "28 00 32 00 03 00 00 00 6f 6f 6f 16 00 3c 28 18 0d 28 01 01 01 1e 06 00 02 1c dc 1e dc 23 dc 25 dc",
+"spots": {}
+},
+{
+"i": 33,
+"name": "Flounder",
+"alt": "Littlemouth Flounder",
+"desc": "Changes its color and even its pattern to match its surroundings. Often caught in the Sea of Japan, where the slender ones are called \"kuchiboso.\"",
+"cook": "Simmered, deep-fried",
+"size": 40,
+"max": 50,
+"dmin": 1,
+"dmax": 10,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"whole worms",
+"worm bunches"
+],
+"raw": "28 00 32 00 00 00 04 00 01 0a 00 13 02 36 32 23 14 1e 01 01 01 28 01 06 00 27 dc 2b dc 30 dc 73 dc",
+"spots": {
+"Beach": [
+[
+34,
+25
+],
+[
+45,
+24
+],
+[
+54,
+29
+],
+[
+83,
+27
+],
+[
+112,
+23
+]
+],
+"Inshore": [
+[
+42,
+12
+],
+[
+42,
+15
+],
+[
+45,
+15
+],
+[
+48,
+18
+],
+[
+51,
+19
+],
+[
+48,
+21
+],
+[
+50,
+22
+],
+[
+45,
+27
+],
+[
+48,
+27
+],
+[
+51,
+29
+]
+]
+}
+},
+{
+"i": 34,
+"name": "Filefish",
+"alt": "",
+"desc": "Covered in tough skin as rough as a file. A master bait thief that eats anything: small fish, crustaceans, shellfish and seaweed.",
+"cook": "The liver is delicious",
+"size": 23,
+"max": 23,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"shellfish & urchin",
+"crabs",
+"fish strips",
+"seaweed"
+],
+"raw": "17 00 17 00 00 00 18 00 01 05 00 11 0b 57 0e 07 06 34 01 00 00 10 02 db 09 7f dc 84 dc 86 dc d1 dc",
+"spots": {
+"Inshore": [
+[
+48,
+51
+],
+[
+51,
+46
+],
+[
+53,
+40
+],
+[
+47,
+35
+],
+[
+54,
+35
+]
+]
+}
+},
+{
+"i": 35,
+"name": "Skate",
+"alt": "",
+"desc": "Lives on the bottom, from the shallows to fairly deep water. The male has one row of thorns on its tail; the female has three. Made into fish paste.",
+"cook": "Fish cake",
+"size": 65,
+"max": 65,
+"dmin": 2,
+"dmax": 8,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "41 00 41 00 00 00 08 00 02 08 00 31 00 3c 32 23 1e 2d 03 03 03 3c 02 00 07 d8 dc de dc e0 dc 2f dd",
+"spots": {
+"Inshore": [
+[
+2,
+35
+],
+[
+25,
+35
+],
+[
+33,
+40
+],
+[
+49,
+35
+],
+[
+48,
+44
+]
+],
+"Near Isle": [
+[
+9,
+32
+]
+]
+}
+},
+{
+"i": 36,
+"name": "Bulgehead Wrasse",
+"alt": "Asian Sheepshead",
+"desc": "The male has a big bump on its forehead. Tears off shellfish and crabs with its huge jaws and crushes them. Pairs live on reefs thick with seaweed.",
+"cook": "Deep-fried",
+"size": 60,
+"max": 100,
+"dmin": 1,
+"dmax": 4,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shellfish & urchin",
+"crabs"
+],
+"raw": "3c 00 64 00 00 00 14 00 01 04 00 11 04 48 32 23 14 1e 03 00 07 32 00 c0 00 34 dd 39 dd 3e dd 8a dd",
+"spots": {
+"Far Isle": [
+[
+22,
+61
+],
+[
+21,
+63
+],
+[
+13,
+107
+],
+[
+13,
+109
+],
+[
+24,
+86
+],
+[
+7,
+118
+],
+[
+10,
+117
+],
+[
+11,
+120
+],
+[
+18,
+119
+],
+[
+22,
+118
+],
+[
+25,
+120
+]
+]
+}
+},
+{
+"i": 37,
+"name": "Amberjack",
+"alt": "",
+"desc": "From above, the dark bands by its eyes look like the character for \"eight\" (hachi), hence its name, kanpachi. The big ones don't taste as good.",
+"cook": "A prized fish, sashimi",
+"size": 100,
+"max": 200,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "64 00 c8 00 02 00 00 00 01 05 01 14 00 d2 3c 30 64 64 07 07 07 a0 07 00 07 90 dd 95 dd 97 dd de dd",
+"spots": {
+"Breakwater": [
+[
+16,
+60
+],
+[
+37,
+60
+]
+],
+"Rocky Shore": [
+[
+17,
+29
+],
+[
+60,
+29
+],
+[
+113,
+29
+]
+],
+"Near Isle": [
+[
+10,
+8
+],
+[
+53,
+11
+],
+[
+51,
+16
+],
+[
+48,
+20
+],
+[
+45,
+29
+],
+[
+8,
+8
+],
+[
+6,
+12
+],
+[
+6,
+16
+],
+[
+5,
+19
+],
+[
+6,
+22
+]
+],
+"Far Isle": [
+[
+5,
+9
+],
+[
+4,
+11
+],
+[
+3,
+14
+],
+[
+4,
+16
+],
+[
+2,
+18
+],
+[
+4,
+74
+],
+[
+3,
+75
+],
+[
+3,
+77
+],
+[
+2,
+79
+],
+[
+3,
+81
+],
+[
+4,
+101
+],
+[
+4,
+103
+],
+[
+2,
+104
+],
+[
+2,
+106
+],
+[
+1,
+108
+]
+]
+}
+},
+{
+"i": 38,
+"name": "Yellow Sea Bream",
+"alt": "",
+"desc": "A little yellower than the red and crimson sea bream. Lives on the muddy floor of the continental shelf. Eats shrimp, crab, squid and small fish.",
+"cook": "A stand-in for red sea bream",
+"size": 30,
+"max": 30,
+"dmin": 15,
+"dmax": 16,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crabs",
+"fish strips",
+"small whole fish"
+],
+"raw": "1e 00 1e 00 01 00 08 00 0f 10 00 10 02 45 28 18 09 28 01 00 00 14 02 98 03 eb dd ef dd f1 dd 33 de",
+"spots": {
+"Open Sea": [
+[
+37,
+20
+],
+[
+40,
+21
+],
+[
+43,
+18
+],
+[
+46,
+16
+],
+[
+49,
+14
+],
+[
+43,
+24
+],
+[
+45,
+21
+],
+[
+48,
+19
+],
+[
+50,
+17
+],
+[
+48,
+24
+]
+]
+}
+},
+{
+"i": 39,
+"name": "Sharpnose Puffer",
+"alt": "",
+"desc": "A small, poisonous puffer often hooked by shore anglers. Found around coastal reefs. A greedy meat eater and a master bait thief.",
+"cook": "Not eaten",
+"size": 20,
+"max": 20,
+"dmin": 1,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"shellfish & urchin",
+"fish strips"
+],
+"raw": "14 00 14 00 00 00 06 00 01 03 00 14 05 3c 0e 07 04 30 01 00 00 0f 01 5b 01 3e de 44 de 46 de 98 de",
+"spots": {
+"Rocky Shore": [
+[
+17,
+23
+],
+[
+32,
+20
+],
+[
+45,
+23
+],
+[
+59,
+22
+],
+[
+93,
+15
+],
+[
+106,
+26
+],
+[
+95,
+23
+],
+[
+96,
+25
+],
+[
+95,
+27
+],
+[
+120,
+15
+],
+[
+43,
+20
+]
+]
+}
+},
+{
+"i": 40,
+"name": "Foxfish",
+"alt": "",
+"desc": "Lives on fairly deep reefs and feeds mainly on bottom creatures. Has a long, pointed snout and a big black spot in the middle of its dorsal fin.",
+"cook": "Deep-fried",
+"size": 40,
+"max": 40,
+"dmin": 2,
+"dmax": 10,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"krill & roaches",
+"shellfish & urchin",
+"crabs"
+],
+"raw": "28 00 28 00 00 00 08 00 02 0a 00 11 01 db 28 18 0d 23 01 00 01 28 02 d0 00 9e de a4 de a6 de ee de",
+"spots": {
+"Open Sea": [
+[
+26,
+4
+],
+[
+32,
+3
+],
+[
+37,
+4
+],
+[
+43,
+4
+],
+[
+24,
+9
+],
+[
+30,
+8
+],
+[
+35,
+9
+],
+[
+40,
+11
+],
+[
+42,
+14
+],
+[
+48,
+10
+]
+]
+}
+},
+{
+"i": 41,
+"name": "Yellowfin Tuna",
+"alt": "Kihada",
+"desc": "Its second dorsal and anal fins are yellow, tall and curved like sickles. Its light pink meat is firm and has little fat.",
+"cook": "Sashimi, sushi",
+"size": 80,
+"max": 200,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "50 00 c8 00 00 00 14 00 00 03 00 16 00 5a 3c 30 42 50 03 03 03 78 06 00 06 f4 de fb de ff de 41 df",
+"spots": {
+"Open Sea": [
+[
+2,
+41
+],
+[
+14,
+43
+],
+[
+25,
+44
+],
+[
+33,
+43
+],
+[
+39,
+46
+]
+]
+}
+},
+{
+"i": 42,
+"name": "Alfonsino",
+"alt": "",
+"desc": "Has a crimson body and big golden eyes. Stays in the deep sea by day, but rises to the surface at night. Eats small fish, squid and shrimp.",
+"cook": "Sashimi, simmered",
+"size": 45,
+"max": 60,
+"dmin": 15,
+"dmax": 17,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"fish strips",
+"small whole fish"
+],
+"raw": "2d 00 3c 00 00 00 0a 00 0f 11 00 1a 01 99 3c 30 48 41 07 01 07 82 02 00 03 4c df 52 df 54 df 9d df",
+"spots": {
+"Open Sea": [
+[
+12,
+23
+],
+[
+16,
+21
+],
+[
+19,
+15
+],
+[
+23,
+21
+],
+[
+27,
+22
+],
+[
+14,
+29
+],
+[
+19,
+28
+],
+[
+23,
+27
+],
+[
+29,
+28
+],
+[
+32,
+27
+]
+]
+}
+},
+{
+"i": 43,
+"name": "Grass Puffer",
+"alt": "",
+"desc": "Lives in brackish and shallow coastal waters, bays, reefs and seaweed beds. Swells up big when it's angry. Deadly poisonous.",
+"cook": "Rarely eaten",
+"size": 15,
+"max": 15,
+"dmin": 1,
+"dmax": 1,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin"
+],
+"raw": "0f 00 0f 00 00 00 04 00 01 01 01 12 05 3c 1e 0f 04 30 01 00 00 0f 02 7b 00 a9 df ae df b0 df f3 df",
+"spots": {
+"Breakwater": [
+[
+57,
+11
+],
+[
+7,
+31
+],
+[
+10,
+34
+]
+],
+"Beach": [
+[
+95,
+6
+],
+[
+97,
+12
+],
+[
+92,
+8
+],
+[
+95,
+11
+],
+[
+95,
+15
+]
+]
+}
+},
+{
+"i": 44,
+"name": "Blue Marlin",
+"alt": "Kurokajiki",
+"desc": "It shines cobalt blue while it's alive, hence the name blue marlin. Once hooked, it puts up the greatest fight of all.",
+"cook": "Sashimi, miso-pickled",
+"size": 300,
+"max": 450,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"big whole fish & squid"
+],
+"raw": "2c 01 c2 01 02 20 f8 20 00 03 00 34 00 0f 1e 0a 55 50 07 07 07 fa 06 00 04 fc df 02 e0 0a e0 45 e0",
+"spots": {
+"Open Sea": [
+[
+19,
+56
+],
+[
+19,
+49
+],
+[
+23,
+35
+],
+[
+28,
+34
+],
+[
+33,
+34
+]
+]
+}
+},
+{
+"i": 45,
+"name": "Black Sea Bream",
+"alt": "",
+"desc": "The young poop the moment they're caught, so some call them \"babatare.\" Changes from male to female as it grows, and will eat just about anything.",
+"cook": "Sashimi, salt-grilled",
+"size": 40,
+"max": 60,
+"dmin": 1,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs",
+"watermelon",
+"dough bait"
+],
+"raw": "28 00 3c 00 01 00 02 00 01 03 01 11 00 30 32 23 1e 30 03 03 03 3c 04 fb 30 53 e0 58 e0 5a e0 9e e0",
+"spots": {
+"Breakwater": [
+[
+12,
+31
+],
+[
+12,
+35
+],
+[
+12,
+40
+],
+[
+20,
+48
+],
+[
+16,
+46
+],
+[
+16,
+41
+],
+[
+16,
+35
+],
+[
+16,
+28
+],
+[
+29,
+21
+],
+[
+27,
+22
+],
+[
+31,
+16
+],
+[
+51,
+19
+],
+[
+40,
+12
+],
+[
+46,
+13
+],
+[
+47,
+18
+],
+[
+47,
+30
+],
+[
+47,
+34
+],
+[
+41,
+47
+],
+[
+35,
+49
+],
+[
+51,
+36
+]
+],
+"Beach": [
+[
+103,
+11
+],
+[
+105,
+12
+],
+[
+109,
+13
+],
+[
+106,
+14
+],
+[
+104,
+16
+],
+[
+106,
+18
+],
+[
+103,
+19
+],
+[
+104,
+21
+],
+[
+103,
+25
+],
+[
+104,
+27
+],
+[
+100,
+28
+],
+[
+95,
+27
+],
+[
+96,
+8
+],
+[
+97,
+11
+],
+[
+97,
+14
+],
+[
+99,
+14
+],
+[
+98,
+17
+],
+[
+99,
+19
+],
+[
+98,
+22
+],
+[
+97,
+25
+],
+[
+94,
+25
+],
+[
+89,
+24
+],
+[
+87,
+26
+],
+[
+81,
+28
+]
+],
+"Rocky Shore": [
+[
+3,
+16
+],
+[
+1,
+20
+],
+[
+11,
+25
+],
+[
+9,
+27
+],
+[
+15,
+17
+],
+[
+15,
+20
+],
+[
+21,
+14
+],
+[
+20,
+17
+],
+[
+27,
+15
+],
+[
+27,
+17
+],
+[
+51,
+18
+],
+[
+49,
+14
+],
+[
+53,
+26
+],
+[
+52,
+29
+],
+[
+66,
+17
+],
+[
+69,
+15
+],
+[
+71,
+10
+],
+[
+72,
+7
+],
+[
+88,
+20
+],
+[
+91,
+14
+]
+]
+}
+},
+{
+"i": 46,
+"name": "Bluefin Tuna",
+"alt": "",
+"desc": "When people say \"tuna,\" they mean this one. Swims from Japan to America's west coast and back. Adults can swim at up to 150 km/h.",
+"cook": "Sashimi, sushi",
+"size": 250,
+"max": 300,
+"dmin": 0,
+"dmax": 4,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"big whole fish & squid"
+],
+"raw": "fa 00 2c 01 02 00 00 00 00 04 00 16 00 12 46 3f 69 64 07 07 07 c8 06 00 04 a8 e0 ae e0 b0 e0 f6 e0",
+"spots": {
+"Open Sea": [
+[
+6,
+29
+],
+[
+18,
+26
+],
+[
+28,
+29
+]
+]
+}
+},
+{
+"i": 47,
+"name": "Young Bluefin",
+"alt": "Bluefin Tuna",
+"desc": "A young bluefin two or three years old, known as \"meji.\" Bluefin are best in winter, but meji are said to taste better in spring and summer.",
+"cook": "Sashimi, sushi",
+"size": 90,
+"max": 90,
+"dmin": 0,
+"dmax": 4,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "5a 00 5a 00 02 00 f8 00 00 04 00 16 00 1e 28 0f 64 7c 07 07 07 f0 06 00 06 01 e1 07 e1 0d e1 47 e1",
+"spots": {
+"Open Sea": [
+[
+10,
+24
+],
+[
+21,
+30
+],
+[
+30,
+24
+]
+]
+}
+},
+{
+"i": 48,
+"name": "Cuttlefish",
+"alt": "Ink Squid",
+"desc": "Named for the oval shell inside its belly. Be careful when you land it, because it squirts a powerful blast of ink.",
+"cook": "Sashimi, dried squid",
+"size": 45,
+"max": 45,
+"dmin": 1,
+"dmax": 10,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"crayfish & prawns",
+"small whole fish"
+],
+"raw": "2d 00 2d 00 01 08 20 08 01 0a 00 39 02 60 32 23 14 1c 01 01 01 28 02 20 82 52 e1 57 e1 5c e1 9b e1",
+"spots": {
+"Inshore": [
+[
+30,
+22
+],
+[
+32,
+26
+],
+[
+35,
+31
+],
+[
+36,
+23
+],
+[
+38,
+29
+],
+[
+40,
+21
+],
+[
+42,
+22
+],
+[
+41,
+25
+],
+[
+43,
+27
+],
+[
+44,
+30
+]
+]
+}
+},
+{
+"i": 49,
+"name": "Flathead",
+"alt": "Bartail Flathead",
+"desc": "Lives on sand and mud. Use live shrimp or goby for bait, and don't strike too early. Best in summer, with plenty of soft, mild white meat.",
+"cook": "Delicious in miso soup",
+"size": 40,
+"max": 40,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"small whole fish"
+],
+"raw": "28 00 28 00 00 00 08 00 01 02 00 11 02 78 87 23 1e 2e 03 03 03 3c 01 08 02 a5 e1 a8 e1 ac e1 f5 e1",
+"spots": {
+"Beach": [
+[
+25,
+30
+],
+[
+56,
+29
+],
+[
+66,
+26
+],
+[
+109,
+27
+],
+[
+117,
+27
+]
+],
+"Inshore": [
+[
+2,
+29
+],
+[
+4,
+14
+],
+[
+10,
+16
+],
+[
+11,
+28
+],
+[
+18,
+28
+],
+[
+19,
+22
+],
+[
+19,
+17
+],
+[
+24,
+20
+],
+[
+24,
+27
+],
+[
+28,
+24
+]
+]
+}
+},
+{
+"i": 50,
+"name": "Gizzard Shad",
+"alt": "",
+"desc": "The young are called kohada. Has a black spot on its shoulder. Common along the coast in summer and in bays in winter. Eats plankton and small creatures.",
+"cook": "Salt-grilled, millet-pickled",
+"size": 25,
+"max": 25,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"small whole fish"
+],
+"raw": "19 00 19 00 00 00 08 00 01 05 01 10 00 5a 1e 0f 06 34 01 00 00 10 06 18 02 00 e2 05 e2 07 e2 55 e2",
+"spots": {
+"Breakwater": [
+[
+20,
+46
+],
+[
+21,
+45
+],
+[
+22,
+46
+],
+[
+21,
+47
+],
+[
+23,
+47
+],
+[
+22,
+48
+],
+[
+21,
+50
+],
+[
+22,
+51
+],
+[
+23,
+50
+],
+[
+30,
+51
+],
+[
+31,
+52
+],
+[
+30,
+53
+],
+[
+29,
+54
+],
+[
+30,
+55
+],
+[
+30,
+45
+],
+[
+31,
+46
+],
+[
+30,
+47
+],
+[
+31,
+48
+]
+],
+"Beach": [
+[
+100,
+16
+],
+[
+93,
+24
+],
+[
+22,
+16
+],
+[
+9,
+22
+],
+[
+11,
+24
+]
+]
+}
+},
+{
+"i": 51,
+"name": "Sardinella",
+"alt": "",
+"desc": "Common over sand and mud in bays and river mouths. Called \"mamakari,\" \"rice borrower,\" because you'll run out and borrow more rice. Famous pickled.",
+"cook": "Pickled in vinegar",
+"size": 18,
+"max": 18,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"krill & roaches"
+],
+"raw": "12 00 12 00 00 00 00 00 01 02 00 12 02 1e 23 14 50 50 01 03 07 78 04 10 00 61 e2 65 e2 67 e2 b8 e2",
+"spots": {
+"Beach": [
+[
+100,
+16
+],
+[
+93,
+24
+],
+[
+22,
+16
+],
+[
+9,
+22
+],
+[
+11,
+24
+]
+]
+}
+},
+{
+"i": 52,
+"name": "Mackerel",
+"alt": "",
+"desc": "Roams the coast in huge schools, eating mainly small fish and large plankton. \"Mackerel rots alive,\" they say, because it spoils so quickly.",
+"cook": "Cured in vinegar, canned",
+"size": 50,
+"max": 50,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches"
+],
+"raw": "32 00 32 00 00 00 04 00 01 05 01 12 00 78 32 23 1e 2e 03 03 03 3c 06 18 00 be e2 c1 e2 c3 e2 0b e3",
+"spots": {
+"Breakwater": [
+[
+20,
+46
+],
+[
+21,
+45
+],
+[
+22,
+46
+],
+[
+21,
+47
+],
+[
+23,
+47
+],
+[
+22,
+48
+],
+[
+21,
+50
+],
+[
+22,
+51
+],
+[
+23,
+50
+],
+[
+30,
+51
+],
+[
+31,
+52
+],
+[
+30,
+53
+],
+[
+29,
+54
+],
+[
+30,
+55
+],
+[
+30,
+45
+],
+[
+31,
+46
+],
+[
+30,
+47
+],
+[
+31,
+48
+]
+],
+"Open Sea": [
+[
+5,
+19
+],
+[
+12,
+18
+],
+[
+18,
+19
+],
+[
+26,
+23
+],
+[
+30,
+19
+]
+]
+}
+},
+{
+"i": 53,
+"name": "Halfbeak",
+"alt": "",
+"desc": "Swims in small schools near the surface along the coast. The tip of its lower jaw looks like red lipstick. Scoops up plankton and tiny shrimp.",
+"cook": "Thin-sliced sashimi, dried",
+"size": 25,
+"max": 40,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"shrimp",
+"krill & roaches"
+],
+"raw": "19 00 28 00 00 10 f8 08 01 02 01 12 00 18 28 18 0d 22 01 01 01 1e 06 19 00 15 e3 19 e3 1b e3 67 e3",
+"spots": {
+"Breakwater": [
+[
+10,
+57
+],
+[
+12,
+58
+],
+[
+13,
+60
+],
+[
+9,
+60
+],
+[
+11,
+61
+],
+[
+34,
+55
+],
+[
+33,
+57
+],
+[
+35,
+58
+],
+[
+32,
+59
+],
+[
+35,
+60
+],
+[
+47,
+58
+],
+[
+49,
+58
+],
+[
+46,
+60
+],
+[
+48,
+60
+],
+[
+47,
+62
+]
+]
+}
+},
+{
+"i": 54,
+"name": "Spanish Mackerel",
+"alt": "",
+"desc": "Its name changes as it grows: sagoshi, nagi, then sawara. Swims near the surface along the coast, and moves to deeper water offshore in winter.",
+"cook": "Sashimi, teriyaki",
+"size": 100,
+"max": 100,
+"dmin": 0,
+"dmax": 4,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"shellfish & urchin",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "64 00 64 00 02 00 fa 00 00 04 00 32 00 63 3c 30 32 32 07 01 07 c2 06 40 06 72 e3 76 e3 78 e3 be e3",
+"spots": {
+"Inshore": [
+[
+44,
+41
+],
+[
+45,
+48
+],
+[
+50,
+50
+],
+[
+19,
+49
+],
+[
+29,
+49
+]
+]
+}
+},
+{
+"i": 55,
+"name": "Mahi-Mahi",
+"alt": "",
+"desc": "Swims in schools near the surface of the open sea along the Black Current. Eats mostly fish. Likes to gather around driftwood and other floating things.",
+"cook": "Sashimi, teriyaki",
+"size": 100,
+"max": 200,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "64 00 c8 00 02 00 f0 00 00 03 00 12 10 3c 46 3f 64 64 07 07 07 c8 06 00 06 cb e3 cf e3 d1 e3 18 e4",
+"spots": {
+"Open Sea": [
+[
+9,
+41
+],
+[
+16,
+41
+],
+[
+26,
+39
+],
+[
+34,
+41
+],
+[
+43,
+38
+]
+]
+}
+},
+{
+"i": 56,
+"name": "Striped Jack",
+"alt": "",
+"desc": "Roams near the coast but doesn't come into bays. In Tokyo, the big ones are called \"wolves.\" A fighter with real horsepower.",
+"cook": "A prized fish, sashimi",
+"size": 50,
+"max": 100,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"shrimp",
+"krill & roaches",
+"fish strips"
+],
+"raw": "32 00 64 00 00 00 08 00 01 05 01 14 00 33 3c 30 38 33 03 03 03 66 07 19 01 25 e4 2a e4 2c e4 71 e4",
+"spots": {
+"Breakwater": [
+[
+8,
+63
+],
+[
+49,
+63
+]
+],
+"Rocky Shore": [
+[
+7,
+28
+],
+[
+12,
+26
+],
+[
+52,
+24
+],
+[
+60,
+26
+]
+],
+"Near Isle": [
+[
+37,
+2
+],
+[
+39,
+5
+],
+[
+38,
+8
+],
+[
+38,
+10
+],
+[
+41,
+12
+],
+[
+48,
+12
+],
+[
+49,
+14
+],
+[
+48,
+17
+],
+[
+37,
+27
+],
+[
+40,
+30
+],
+[
+54,
+38
+],
+[
+57,
+40
+],
+[
+57,
+46
+],
+[
+58,
+50
+],
+[
+58,
+55
+]
+],
+"Far Isle": [
+[
+5,
+30
+],
+[
+7,
+30
+],
+[
+7,
+32
+],
+[
+9,
+32
+],
+[
+11,
+34
+],
+[
+13,
+35
+],
+[
+4,
+61
+],
+[
+7,
+62
+],
+[
+10,
+63
+],
+[
+6,
+64
+],
+[
+9,
+64
+],
+[
+8,
+66
+],
+[
+11,
+66
+],
+[
+20,
+89
+],
+[
+25,
+88
+]
+]
+}
+},
+{
+"i": 57,
+"name": "Pomfret",
+"alt": "",
+"desc": "Its head looks squashed flat. Silvery white when alive, it turns blackish brown when it dies. Swims in schools in deep water offshore.",
+"cook": "Fried, meuniere",
+"size": 55,
+"max": 65,
+"dmin": 15,
+"dmax": 18,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"crabs",
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "37 00 41 00 01 00 00 00 0f 12 00 1a 00 87 3c 30 42 60 03 03 03 78 04 80 07 7e e4 84 e4 86 e4 d2 e4",
+"spots": {
+"Open Sea": [
+[
+55,
+35
+],
+[
+60,
+37
+],
+[
+61,
+42
+],
+[
+57,
+50
+],
+[
+61,
+52
+]
+]
+}
+},
+{
+"i": 58,
+"name": "Mantis Shrimp",
+"alt": "",
+"desc": "Lives in the sand and mud of bays. Leaves its burrow at night to catch small crustaceans and fish with its scythe-like legs. Females brood eggs at the mouth.",
+"cook": "Vinegared, sushi",
+"size": 17,
+"max": 17,
+"dmin": 1,
+"dmax": 3,
+"night": true,
+"day": false,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs",
+"fish strips",
+"small whole fish"
+],
+"raw": "11 00 11 00 00 08 00 08 01 03 00 09 02 6c 28 18 14 30 01 03 07 16 02 ff 03 db e4 df e4 e1 e4 33 e5",
+"spots": {
+"Inshore": [
+[
+7,
+5
+],
+[
+15,
+9
+],
+[
+22,
+6
+],
+[
+15,
+19
+],
+[
+28,
+21
+],
+[
+6,
+26
+]
+]
+}
+},
+{
+"i": 59,
+"name": "Whiting",
+"alt": "",
+"desc": "Very wary, it dives into the sand when startled. Look for it on sandy bottoms and in varied places such as around reefs.",
+"cook": "Tempura, grilled",
+"size": 30,
+"max": 36,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms"
+],
+"raw": "1e 00 24 00 00 00 00 00 01 02 00 13 00 2d 28 18 0c 2a 01 01 01 1a 03 03 00 40 e5 45 e5 47 e5 8e e5",
+"spots": {
+"Breakwater": [
+[
+3,
+13
+],
+[
+5,
+14
+],
+[
+26,
+48
+],
+[
+28,
+50
+],
+[
+25,
+56
+],
+[
+28,
+59
+],
+[
+39,
+27
+],
+[
+39,
+33
+],
+[
+53,
+59
+],
+[
+55,
+62
+]
+],
+"Beach": [
+[
+38,
+12
+],
+[
+45,
+14
+],
+[
+49,
+16
+],
+[
+33,
+16
+],
+[
+39,
+17
+],
+[
+45,
+19
+],
+[
+35,
+21
+],
+[
+41,
+22
+],
+[
+46,
+24
+],
+[
+44,
+28
+],
+[
+50,
+26
+],
+[
+54,
+21
+],
+[
+53,
+24
+],
+[
+53,
+28
+],
+[
+59,
+21
+],
+[
+59,
+24
+],
+[
+59,
+26
+],
+[
+61,
+28
+],
+[
+83,
+25
+],
+[
+86,
+25
+],
+[
+93,
+30
+],
+[
+97,
+23
+],
+[
+91,
+22
+],
+[
+94,
+21
+],
+[
+95,
+18
+],
+[
+109,
+11
+],
+[
+114,
+11
+],
+[
+121,
+12
+],
+[
+114,
+14
+],
+[
+120,
+15
+],
+[
+122,
+17
+],
+[
+115,
+17
+],
+[
+118,
+18
+],
+[
+122,
+20
+],
+[
+112,
+21
+],
+[
+117,
+22
+]
+],
+"Inshore": [
+[
+4,
+7
+],
+[
+10,
+7
+],
+[
+18,
+9
+],
+[
+9,
+11
+],
+[
+23,
+12
+]
+]
+}
+},
+{
+"i": 60,
+"name": "Walleye Pollock",
+"alt": "",
+"desc": "Caught deep on the continental shelf in cold northern seas. Roams midwater in huge schools. Its salted roe is known as tarako.",
+"cook": "Fish cake, salted roe",
+"size": 65,
+"max": 65,
+"dmin": 15,
+"dmax": 17,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "41 00 41 00 00 00 10 00 0f 11 00 1a 01 ea 32 23 23 23 03 00 03 46 02 18 07 99 e5 a0 e5 a2 e5 ea e5",
+"spots": {
+"Open Sea": [
+[
+54,
+3
+],
+[
+60,
+3
+],
+[
+51,
+6
+],
+[
+56,
+6
+],
+[
+61,
+8
+]
+]
+}
+},
+{
+"i": 61,
+"name": "Sea Bass",
+"alt": "",
+"desc": "Called seigo when young, fukko when a bit bigger, and suzuki when full grown. A favorite of lure anglers. Most active at night.",
+"cook": "Chilled sashimi, sashimi",
+"size": 70,
+"max": 100,
+"dmin": 1,
+"dmax": 3,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"whole worms",
+"worm bunches",
+"small whole fish"
+],
+"raw": "46 00 64 00 02 00 04 00 01 03 00 3c 01 1e 3c 30 5e 81 07 07 07 aa 04 06 02 f3 e5 f7 e5 f9 e5 40 e6",
+"spots": {
+"Breakwater": [
+[
+24,
+52
+],
+[
+21,
+58
+],
+[
+29,
+52
+],
+[
+30,
+57
+],
+[
+20,
+61
+],
+[
+30,
+60
+],
+[
+44,
+59
+],
+[
+50,
+59
+],
+[
+39,
+14
+],
+[
+43,
+17
+]
+],
+"Beach": [
+[
+14,
+28
+],
+[
+15,
+25
+],
+[
+10,
+22
+],
+[
+1,
+21
+],
+[
+1,
+18
+],
+[
+4,
+19
+],
+[
+11,
+14
+],
+[
+11,
+10
+],
+[
+11,
+3
+],
+[
+19,
+4
+],
+[
+19,
+9
+],
+[
+19,
+14
+],
+[
+19,
+17
+],
+[
+21,
+20
+],
+[
+18,
+23
+],
+[
+65,
+15
+],
+[
+67,
+22
+],
+[
+71,
+14
+],
+[
+71,
+21
+],
+[
+79,
+21
+],
+[
+80,
+26
+],
+[
+82,
+30
+],
+[
+95,
+24
+],
+[
+96,
+26
+],
+[
+96,
+28
+],
+[
+104,
+19
+],
+[
+107,
+16
+],
+[
+108,
+14
+],
+[
+110,
+15
+],
+[
+116,
+18
+]
+],
+"Rocky Shore": [
+[
+2,
+25
+],
+[
+4,
+22
+],
+[
+8,
+26
+],
+[
+12,
+18
+],
+[
+18,
+12
+],
+[
+22,
+12
+],
+[
+97,
+21
+],
+[
+98,
+24
+],
+[
+101,
+25
+],
+[
+108,
+25
+]
+],
+"Near Isle": [
+[
+28,
+12
+],
+[
+28,
+14
+],
+[
+38,
+13
+],
+[
+38,
+16
+],
+[
+18,
+24
+],
+[
+21,
+24
+],
+[
+54,
+46
+],
+[
+55,
+49
+],
+[
+40,
+59
+],
+[
+49,
+60
+]
+]
+}
+},
+{
+"i": 62,
+"name": "Flying Squid",
+"alt": "",
+"desc": "Grows as it drifts on the Black and Tsushima Currents, then heads south. Females take sperm from males while young and lay their eggs alone.",
+"cook": "Dried squid, salted squid",
+"size": 40,
+"max": 40,
+"dmin": 5,
+"dmax": 10,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"crayfish & prawns",
+"small whole fish"
+],
+"raw": "28 00 28 00 00 10 10 10 05 0a 09 3a 00 51 32 23 1e 28 03 03 03 3c 06 20 82 49 e6 4f e6 51 e6 9f e6",
+"spots": {
+"Open Sea": [
+[
+28,
+50
+],
+[
+32,
+47
+],
+[
+36,
+46
+],
+[
+38,
+44
+],
+[
+39,
+51
+],
+[
+43,
+48
+],
+[
+45,
+42
+],
+[
+49,
+39
+],
+[
+53,
+41
+],
+[
+56,
+37
+]
+]
+}
+},
+{
+"i": 63,
+"name": "Soi Rockfish",
+"alt": "Fox Jacopever",
+"desc": "Bears live young from winter to spring. Stays still in the shade of rocks by day, and hunts small crustaceans and worms at night.",
+"cook": "Salt-grilled, deep-fried",
+"size": 30,
+"max": 40,
+"dmin": 5,
+"dmax": 10,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crabs",
+"fish strips"
+],
+"raw": "1e 00 28 00 00 00 0c 00 05 0a 00 1b 01 3c 0a 05 0a 1e 01 00 00 0f 00 9f 01 a8 e6 ab e6 b2 e6 f7 e6",
+"spots": {
+"Inshore": [
+[
+31,
+35
+],
+[
+31,
+41
+],
+[
+34,
+34
+],
+[
+34,
+38
+],
+[
+30,
+47
+],
+[
+42,
+33
+],
+[
+43,
+36
+],
+[
+45,
+40
+],
+[
+39,
+41
+],
+[
+42,
+42
+]
+]
+}
+},
+{
+"i": 64,
+"name": "Butterfish",
+"alt": "",
+"desc": "Lives along rocky coasts and forms huge schools in deep water. Its back is blue-green, with one wide yellow band running all the way to its tail.",
+"cook": "Grilled",
+"size": 20,
+"max": 30,
+"dmin": 1,
+"dmax": 3,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches"
+],
+"raw": "14 00 1e 00 00 00 04 00 01 03 00 1a 01 6c 28 18 14 30 01 03 07 16 02 18 00 03 e7 07 e7 09 e7 54 e7",
+"spots": {
+"Rocky Shore": [
+[
+73,
+12
+],
+[
+75,
+13
+],
+[
+77,
+14
+],
+[
+72,
+15
+],
+[
+72,
+17
+],
+[
+101,
+10
+],
+[
+102,
+12
+],
+[
+101,
+14
+],
+[
+106,
+11
+],
+[
+109,
+13
+]
+],
+"Near Isle": [
+[
+6,
+45
+],
+[
+9,
+46
+],
+[
+7,
+47
+],
+[
+11,
+46
+],
+[
+10,
+49
+],
+[
+41,
+32
+],
+[
+44,
+33
+],
+[
+44,
+36
+],
+[
+47,
+36
+],
+[
+47,
+38
+]
+],
+"Far Isle": [
+[
+14,
+11
+],
+[
+16,
+12
+],
+[
+11,
+13
+],
+[
+13,
+15
+],
+[
+11,
+56
+],
+[
+12,
+60
+],
+[
+7,
+83
+],
+[
+8,
+86
+],
+[
+21,
+107
+],
+[
+23,
+108
+]
+]
+}
+},
+{
+"i": 65,
+"name": "Cutlassfish",
+"alt": "",
+"desc": "A long fish that really does look like a sword. The silver dust on its skin is used to make fake pearls. Rises at night to chase small fish.",
+"cook": "Sashimi, salt-grilled",
+"size": 135,
+"max": 150,
+"dmin": 1,
+"dmax": 10,
+"night": true,
+"day": false,
+"spines": true,
+"bait": [
+"fish strips",
+"small whole fish"
+],
+"raw": "87 00 96 00 02 00 00 00 01 0a 00 2e 00 12 46 3f 32 32 07 07 07 c8 05 00 03 5a e7 5f e7 61 e7 b3 e7",
+"spots": {
+"Breakwater": [
+[
+55,
+50
+],
+[
+9,
+51
+]
+],
+"Inshore": [
+[
+2,
+39
+],
+[
+2,
+44
+],
+[
+4,
+46
+],
+[
+6,
+39
+],
+[
+10,
+37
+],
+[
+13,
+33
+],
+[
+14,
+36
+],
+[
+18,
+37
+],
+[
+20,
+33
+],
+[
+21,
+41
+]
+]
+}
+},
+{
+"i": 66,
+"name": "Longfin Bigeye",
+"alt": "",
+"desc": "Egg-shaped, with a big mouth and big eyes. Lives in schools over deep, rocky bottoms. Eats small fish, crustaceans and worms.",
+"cook": "Thin sashimi, simmered",
+"size": 40,
+"max": 40,
+"dmin": 10,
+"dmax": 18,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crabs",
+"fish strips",
+"small whole fish"
+],
+"raw": "28 00 28 00 01 00 08 00 0a 12 00 13 01 1e 14 0a 1e 3c 03 03 03 3c 02 9f 03 bd e7 c5 e7 c7 e7 12 e8",
+"spots": {
+"Open Sea": [
+[
+9,
+38
+],
+[
+9,
+35
+],
+[
+14,
+36
+],
+[
+13,
+40
+],
+[
+20,
+37
+],
+[
+23,
+43
+],
+[
+28,
+44
+],
+[
+31,
+41
+],
+[
+34,
+39
+],
+[
+33,
+45
+]
+]
+}
+},
+{
+"i": 67,
+"name": "Crimson Sea Bream",
+"alt": "Flower Bream",
+"desc": "Lives alone over fairly deep reefs. Eats small fish, crustaceans, sea urchins and worms. A substitute for red sea bream.",
+"cook": "Sashimi, clear soup",
+"size": 40,
+"max": 40,
+"dmin": 15,
+"dmax": 17,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"small whole fish"
+],
+"raw": "28 00 28 00 01 00 08 00 0f 11 00 11 0a 78 28 18 09 30 01 00 00 14 04 3f 02 1e e8 22 e8 27 e8 6e e8",
+"spots": {
+"Inshore": [
+[
+33,
+50
+],
+[
+35,
+53
+],
+[
+35,
+43
+],
+[
+38,
+45
+],
+[
+41,
+46
+],
+[
+43,
+49
+],
+[
+44,
+53
+],
+[
+54,
+54
+],
+[
+54,
+47
+],
+[
+58,
+44
+]
+]
+}
+},
+{
+"i": 68,
+"name": "Rainbow Runner",
+"alt": "",
+"desc": "An open-sea fish that roams near the surface and often comes close to shore. Takes off like a shot when hooked, so it's called the sprinter of the shore.",
+"cook": "Sashimi, salt-grilled",
+"size": 80,
+"max": 100,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"krill & roaches",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "50 00 64 00 02 00 00 00 00 03 00 16 01 4e 1e 0c 2d 45 03 03 03 5a 06 10 06 79 e8 7e e8 80 e8 cb e8",
+"spots": {
+"Open Sea": [
+[
+2,
+46
+],
+[
+9,
+45
+],
+[
+13,
+48
+],
+[
+20,
+47
+],
+[
+22,
+55
+]
+],
+"Far Isle": [
+[
+21,
+8
+],
+[
+21,
+10
+],
+[
+20,
+12
+],
+[
+19,
+14
+],
+[
+22,
+13
+]
+]
+}
+},
+{
+"i": 69,
+"name": "Velvetfish",
+"alt": "",
+"desc": "The venom in its dorsal fin gives a very painful sting, so be careful when you unhook it. Gathers around weedy shores and breakwaters.",
+"cook": "Not eaten",
+"size": 11,
+"max": 11,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"fish strips"
+],
+"raw": "0b 00 0b 00 00 00 08 08 01 02 00 33 05 39 0f 05 03 36 00 00 00 0f 02 07 01 d7 e8 dc e8 de e8 26 e9",
+"spots": {
+"Beach": [
+[
+10,
+26
+],
+[
+29,
+12
+],
+[
+27,
+19
+],
+[
+94,
+10
+],
+[
+98,
+12
+]
+]
+}
+},
+{
+"i": 70,
+"name": "Boxfish",
+"alt": "",
+"desc": "A box-shaped puffer covered in a hard shell. It isn't poisonous, and you can eat it once the shell is removed. Lives on rocky shores and coral reefs.",
+"cook": "Rarely eaten",
+"size": 25,
+"max": 35,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"fish strips"
+],
+"raw": "19 00 23 00 00 00 18 00 00 03 00 10 00 2a 28 18 14 46 01 03 07 1e 00 78 01 2c e9 31 e9 33 e9 77 e9",
+"spots": {
+"Rocky Shore": [
+[
+12,
+29
+],
+[
+17,
+25
+],
+[
+44,
+26
+],
+[
+53,
+28
+],
+[
+63,
+22
+],
+[
+86,
+22
+],
+[
+94,
+25
+],
+[
+100,
+29
+],
+[
+108,
+29
+],
+[
+69,
+19
+],
+[
+81,
+17
+]
+],
+"Near Isle": [
+[
+19,
+26
+],
+[
+41,
+28
+],
+[
+14,
+54
+],
+[
+10,
+35
+],
+[
+60,
+55
+],
+[
+8,
+33
+],
+[
+5,
+40
+],
+[
+3,
+46
+],
+[
+5,
+51
+],
+[
+6,
+55
+]
+]
+}
+},
+{
+"i": 71,
+"name": "Sailfish",
+"alt": "Basho-kajiki",
+"desc": "Its dorsal fin looks like a banana leaf (basho), hence its Japanese name. The fin spreads like a yacht's sail, so it's also called sailfish.",
+"cook": "Salt-grilled, teriyaki",
+"size": 250,
+"max": 300,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"big whole fish & squid"
+],
+"raw": "fa 00 2c 01 02 20 0c 20 00 03 00 36 00 5a 32 28 64 5a 07 07 07 c8 06 00 04 80 e9 88 e9 91 e9 d2 e9",
+"spots": {
+"Open Sea": [
+[
+21,
+40
+],
+[
+28,
+39
+],
+[
+37,
+38
+]
+]
+}
+},
+{
+"i": 72,
+"name": "Goby",
+"alt": "",
+"desc": "Eats worms and algae. In winter it digs a burrow with several exits in the mud and lays its eggs there. It lives for only one year.",
+"cook": "Tempura",
+"size": 17,
+"max": 28,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shellfish & urchin",
+"seaweed"
+],
+"raw": "11 00 1c 00 00 00 00 00 01 02 00 13 02 57 1e 0f 06 34 01 00 00 10 02 43 08 df e9 e2 e9 e4 e9 30 ea",
+"spots": {
+"Breakwater": [
+[
+59,
+41
+],
+[
+59,
+43
+],
+[
+59,
+48
+],
+[
+62,
+50
+],
+[
+17,
+22
+],
+[
+18,
+30
+],
+[
+19,
+34
+],
+[
+22,
+40
+],
+[
+5,
+33
+],
+[
+7,
+41
+],
+[
+28,
+25
+],
+[
+33,
+19
+],
+[
+39,
+17
+],
+[
+43,
+20
+],
+[
+44,
+28
+],
+[
+44,
+33
+],
+[
+41,
+38
+],
+[
+37,
+41
+],
+[
+37,
+36
+],
+[
+29,
+43
+]
+],
+"Beach": [
+[
+13,
+31
+],
+[
+13,
+27
+],
+[
+14,
+24
+],
+[
+12,
+22
+],
+[
+9,
+23
+],
+[
+7,
+22
+],
+[
+5,
+21
+],
+[
+3,
+21
+],
+[
+3,
+17
+],
+[
+8,
+19
+],
+[
+13,
+15
+],
+[
+9,
+12
+],
+[
+11,
+8
+],
+[
+15,
+8
+],
+[
+13,
+2
+],
+[
+21,
+1
+],
+[
+21,
+4
+],
+[
+21,
+9
+],
+[
+18,
+11
+],
+[
+21,
+15
+],
+[
+20,
+22
+],
+[
+22,
+24
+],
+[
+25,
+26
+],
+[
+25,
+28
+],
+[
+27,
+26
+],
+[
+30,
+27
+],
+[
+20,
+29
+],
+[
+23,
+30
+],
+[
+27,
+30
+],
+[
+31,
+30
+],
+[
+62,
+15
+],
+[
+63,
+20
+],
+[
+65,
+21
+],
+[
+73,
+22
+],
+[
+75,
+13
+],
+[
+80,
+13
+],
+[
+84,
+15
+],
+[
+81,
+18
+],
+[
+85,
+19
+],
+[
+89,
+18
+]
+]
+}
+},
+{
+"i": 73,
+"name": "",
+"alt": "---",
+"desc": "",
+"cook": "",
+"size": 40,
+"max": 40,
+"dmin": 111,
+"dmax": 111,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [],
+"raw": "28 00 28 00 03 00 00 00 6f 6f 6f 10 00 45 28 18 0d 26 01 01 01 1e 00 00 00 35 ea 37 ea 3c ea 3e ea",
+"spots": {}
+},
+{
+"i": 74,
+"name": "Ruby Snapper",
+"alt": "",
+"desc": "Gathers on slopes that drop away from deep-sea reefs. A meat eater that feeds on small fish, shrimp, crab and squid. Known for its big eyes.",
+"cook": "Sashimi, grilled",
+"size": 70,
+"max": 110,
+"dmin": 16,
+"dmax": 22,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"crabs",
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "46 00 6e 00 02 00 00 00 10 16 00 12 01 b4 32 23 2b 32 03 00 03 56 04 b8 07 40 ea 45 ea 47 ea 8e ea",
+"spots": {
+"Open Sea": [
+[
+43,
+52
+],
+[
+44,
+57
+],
+[
+48,
+53
+],
+[
+52,
+57
+],
+[
+59,
+57
+]
+]
+}
+},
+{
+"i": 75,
+"name": "Porcupinefish",
+"alt": "",
+"desc": "Its body is covered in long, strong spines. It can swallow water and puff itself up into a ball. Lives on shallow reefs and coral.",
+"cook": "Not eaten",
+"size": 30,
+"max": 30,
+"dmin": 0,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"fish strips"
+],
+"raw": "1e 00 1e 00 00 00 14 00 00 02 00 30 01 81 28 18 14 3c 01 03 07 16 02 78 01 9a ea a1 ea a3 ea e5 ea",
+"spots": {
+"Near Isle": [
+[
+35,
+4
+],
+[
+18,
+22
+],
+[
+30,
+20
+],
+[
+34,
+24
+],
+[
+50,
+57
+],
+[
+19,
+3
+],
+[
+17,
+8
+],
+[
+16,
+13
+],
+[
+17,
+16
+],
+[
+11,
+27
+]
+],
+"Far Isle": [
+[
+7,
+15
+],
+[
+13,
+20
+],
+[
+21,
+13
+],
+[
+26,
+16
+],
+[
+6,
+63
+],
+[
+7,
+77
+],
+[
+13,
+77
+],
+[
+23,
+77
+],
+[
+7,
+104
+],
+[
+22,
+105
+]
+]
+}
+},
+{
+"i": 76,
+"name": "Lavender Snapper",
+"alt": "",
+"desc": "Lives over fairly deep coastal reefs and eats small fish, shrimp and crab. Has tiny teeth on its tongue and a deeply forked tail fin.",
+"cook": "Sashimi",
+"size": 60,
+"max": 60,
+"dmin": 4,
+"dmax": 19,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs",
+"small whole fish"
+],
+"raw": "3c 00 3c 00 00 00 0c 00 04 13 01 18 00 51 32 23 14 23 01 01 01 3c 02 f8 02 eb ea f0 ea f2 ea 40 eb",
+"spots": {
+"Open Sea": [
+[
+27,
+37
+],
+[
+35,
+33
+],
+[
+38,
+36
+],
+[
+42,
+35
+],
+[
+45,
+37
+]
+]
+}
+},
+{
+"i": 77,
+"name": "Swimming Crab",
+"alt": "",
+"desc": "The tips of its fourth pair of legs are shaped like paddles, for swimming. Sometimes caught when casting for whiting. Lives on beaches and in bays.",
+"cook": "Miso soup, salt-boiled",
+"size": 20,
+"max": 20,
+"dmin": 1,
+"dmax": 4,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"fish strips"
+],
+"raw": "14 00 14 00 00 14 14 14 01 04 00 31 02 1e 0f 0a 04 36 01 00 00 0f 02 7f 01 46 eb 4c eb 4e eb 99 eb",
+"spots": {
+"Inshore": [
+[
+6,
+11
+],
+[
+14,
+13
+],
+[
+18,
+13
+],
+[
+22,
+18
+],
+[
+28,
+18
+]
+]
+}
+},
+{
+"i": 78,
+"name": "Kingfish",
+"alt": "",
+"desc": "Once hooked, it runs to the very end and never turns toward you. The ultimate fighter in both speed and power. Comes around from summer to fall.",
+"cook": "Delicious as sashimi",
+"size": 80,
+"max": 120,
+"dmin": 1,
+"dmax": 10,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"krill & roaches",
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "50 00 78 00 02 00 00 00 01 0a 00 14 00 42 46 3f 64 6e 07 07 07 c8 07 10 07 a5 eb aa eb ac eb f0 eb",
+"spots": {
+"Breakwater": [
+[
+7,
+56
+],
+[
+39,
+59
+]
+],
+"Rocky Shore": [
+[
+4,
+29
+],
+[
+47,
+29
+],
+[
+106,
+29
+]
+],
+"Near Isle": [
+[
+22,
+3
+],
+[
+22,
+7
+],
+[
+23,
+9
+],
+[
+22,
+11
+],
+[
+23,
+13
+],
+[
+10,
+24
+],
+[
+8,
+25
+],
+[
+9,
+27
+],
+[
+7,
+28
+],
+[
+6,
+31
+]
+],
+"Open Sea": [
+[
+3,
+48
+],
+[
+4,
+42
+],
+[
+10,
+49
+],
+[
+12,
+44
+],
+[
+17,
+49
+],
+[
+18,
+43
+],
+[
+21,
+49
+],
+[
+23,
+38
+],
+[
+26,
+34
+],
+[
+31,
+35
+]
+],
+"Far Isle": [
+[
+6,
+19
+],
+[
+5,
+21
+],
+[
+4,
+22
+],
+[
+3,
+24
+],
+[
+3,
+26
+],
+[
+21,
+53
+],
+[
+20,
+56
+],
+[
+23,
+56
+],
+[
+23,
+58
+],
+[
+27,
+58
+],
+[
+25,
+105
+],
+[
+26,
+107
+],
+[
+26,
+110
+],
+[
+28,
+112
+],
+[
+26,
+113
+]
+]
+}
+},
+{
+"i": 79,
+"name": "Halibut",
+"alt": "",
+"desc": "\"Halibut left, flounder right,\" the saying goes, and its eyes are on the left. Chases live fish around reefs and rocks. Best in winter.",
+"cook": "Sashimi",
+"size": 60,
+"max": 80,
+"dmin": 1,
+"dmax": 10,
+"night": true,
+"day": false,
+"spines": true,
+"bait": [
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "3c 00 50 00 02 00 00 00 01 0a 00 2d 09 30 3c 30 58 78 07 07 07 a0 02 00 06 fa eb fe eb 00 ec 4b ec",
+"spots": {
+"Breakwater": [
+[
+7,
+60
+],
+[
+58,
+61
+]
+],
+"Beach": [
+[
+90,
+30
+],
+[
+108,
+28
+]
+],
+"Inshore": [
+[
+50,
+33
+],
+[
+51,
+36
+],
+[
+51,
+40
+],
+[
+54,
+33
+],
+[
+55,
+37
+],
+[
+55,
+42
+],
+[
+54,
+45
+],
+[
+59,
+34
+],
+[
+60,
+38
+],
+[
+59,
+42
+]
+]
+}
+},
+{
+"i": 80,
+"name": "Albacore",
+"alt": "",
+"desc": "Roams warm seas. Known for its long pectoral fins. Unusually for a tuna, it has little red meat, so it isn't suited to sashimi or sushi.",
+"cook": "Canned tuna",
+"size": 80,
+"max": 120,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "50 00 78 00 02 00 00 00 00 03 00 16 00 d2 3c 30 64 64 07 07 07 a0 06 18 06 51 ec 56 ec 58 ec a2 ec",
+"spots": {
+"Open Sea": [
+[
+29,
+46
+],
+[
+35,
+44
+],
+[
+40,
+43
+],
+[
+43,
+43
+],
+[
+52,
+38
+]
+]
+}
+},
+{
+"i": 81,
+"name": "Parrotfish",
+"alt": "",
+"desc": "Males are bluish and females reddish. It looks tropical, but it lives fairly far north. Has a big face and a small mouth full of teeth. Best in winter.",
+"cook": "Sashimi",
+"size": 35,
+"max": 60,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"whole worms",
+"shrimp",
+"krill & roaches",
+"shellfish & urchin",
+"crabs",
+"fish strips",
+"seaweed"
+],
+"raw": "23 00 3c 00 00 00 0c 00 01 02 00 32 04 2d 32 23 14 1c 01 01 01 28 01 da 09 a8 ec ac ec ae ec fc ec",
+"spots": {
+"Breakwater": [
+[
+59,
+21
+],
+[
+57,
+25
+],
+[
+61,
+34
+]
+],
+"Rocky Shore": [
+[
+11,
+15
+],
+[
+12,
+13
+],
+[
+13,
+10
+],
+[
+15,
+8
+],
+[
+17,
+14
+],
+[
+21,
+16
+],
+[
+13,
+23
+],
+[
+8,
+21
+],
+[
+32,
+16
+],
+[
+38,
+21
+],
+[
+41,
+18
+],
+[
+40,
+16
+],
+[
+46,
+15
+],
+[
+41,
+11
+]
+],
+"Near Isle": [
+[
+36,
+14
+],
+[
+40,
+13
+],
+[
+43,
+13
+],
+[
+46,
+11
+],
+[
+48,
+15
+],
+[
+44,
+16
+],
+[
+51,
+39
+],
+[
+52,
+42
+],
+[
+57,
+42
+],
+[
+56,
+44
+],
+[
+50,
+47
+],
+[
+53,
+50
+],
+[
+15,
+57
+],
+[
+18,
+58
+],
+[
+22,
+60
+],
+[
+23,
+58
+],
+[
+24,
+61
+],
+[
+27,
+60
+]
+],
+"Far Isle": [
+[
+15,
+23
+],
+[
+16,
+18
+],
+[
+20,
+15
+],
+[
+22,
+15
+],
+[
+25,
+16
+],
+[
+20,
+64
+],
+[
+21,
+66
+],
+[
+20,
+69
+],
+[
+22,
+69
+],
+[
+14,
+85
+],
+[
+15,
+88
+],
+[
+16,
+90
+],
+[
+14,
+116
+],
+[
+14,
+119
+],
+[
+14,
+122
+]
+]
+}
+},
+{
+"i": 82,
+"name": "Wakashi",
+"alt": "Yellowtail",
+"desc": "Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). A wakashi is over 30 cm. The tiny young are called mojako.",
+"cook": "Sashimi, teriyaki",
+"size": 35,
+"max": 35,
+"dmin": 2,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches"
+],
+"raw": "23 00 23 00 00 00 08 00 02 05 00 10 00 36 22 0c 1e 2d 03 03 03 3c 07 18 00 02 ed 06 ed 09 ed 4b ed",
+"spots": {
+"Breakwater": [
+[
+13,
+62
+],
+[
+27,
+61
+],
+[
+31,
+61
+]
+],
+"Beach": [
+[
+75,
+30
+],
+[
+80,
+30
+],
+[
+95,
+29
+],
+[
+98,
+28
+],
+[
+102,
+28
+]
+],
+"Rocky Shore": [
+[
+20,
+29
+],
+[
+27,
+28
+],
+[
+30,
+29
+],
+[
+38,
+29
+],
+[
+44,
+30
+],
+[
+62,
+28
+],
+[
+65,
+29
+],
+[
+71,
+28
+],
+[
+76,
+29
+],
+[
+88,
+28
+]
+],
+"Near Isle": [
+[
+3,
+32
+],
+[
+6,
+33
+],
+[
+4,
+34
+],
+[
+1,
+41
+],
+[
+5,
+43
+],
+[
+10,
+52
+],
+[
+12,
+54
+],
+[
+9,
+56
+],
+[
+11,
+58
+],
+[
+14,
+61
+]
+]
+}
+},
+{
+"i": 83,
+"name": "Inada",
+"alt": "Yellowtail",
+"desc": "Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). An inada is about 40 cm. Fish for it at a depth of 20 to 50 m.",
+"cook": "Sashimi, teriyaki",
+"size": 50,
+"max": 50,
+"dmin": 2,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"small whole fish"
+],
+"raw": "32 00 32 00 00 00 0a 00 02 05 00 10 00 36 28 18 0e 28 01 01 01 20 07 18 02 58 ed 5c ed 5f ed a1 ed",
+"spots": {
+"Breakwater": [
+[
+13,
+62
+],
+[
+27,
+61
+],
+[
+31,
+61
+]
+],
+"Beach": [
+[
+75,
+30
+],
+[
+80,
+30
+],
+[
+95,
+29
+],
+[
+98,
+28
+],
+[
+102,
+28
+]
+],
+"Rocky Shore": [
+[
+29,
+26
+],
+[
+38,
+27
+],
+[
+42,
+30
+],
+[
+68,
+28
+],
+[
+80,
+29
+]
+],
+"Near Isle": [
+[
+5,
+47
+],
+[
+7,
+49
+],
+[
+8,
+52
+],
+[
+8,
+55
+],
+[
+7,
+58
+],
+[
+10,
+59
+],
+[
+30,
+62
+],
+[
+33,
+61
+],
+[
+37,
+61
+],
+[
+40,
+61
+],
+[
+48,
+62
+],
+[
+53,
+60
+]
+],
+"Far Isle": [
+[
+6,
+36
+],
+[
+9,
+37
+],
+[
+8,
+45
+],
+[
+10,
+89
+],
+[
+15,
+103
+]
+]
+}
+},
+{
+"i": 84,
+"name": "Warasa",
+"alt": "Yellowtail",
+"desc": "Its name changes as it grows: wakashi, inada, warasa, then buri (yellowtail). A warasa is about 70 cm. Roams coastal reefs in the fall.",
+"cook": "Sashimi, teriyaki",
+"size": 80,
+"max": 80,
+"dmin": 2,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"fish strips",
+"small whole fish"
+],
+"raw": "50 00 50 00 02 00 00 00 02 05 00 10 00 3c 23 14 58 80 07 07 07 a0 07 18 03 ae ed b2 ed b5 ed fd ed",
+"spots": {
+"Open Sea": [
+[
+18,
+4
+],
+[
+29,
+6
+],
+[
+40,
+4
+]
+],
+"Far Isle": [
+[
+11,
+36
+],
+[
+10,
+43
+],
+[
+13,
+88
+],
+[
+19,
+91
+],
+[
+13,
+101
+]
+]
+}
+},
+{
+"i": 85,
+"name": "Yellowtail",
+"alt": "",
+"desc": "Its name changes as it grows. Over 10 kg, it's called buri, or yellowtail. Try trolling or lures. Winter yellowtail is rich with fat and delicious.",
+"cook": "Teriyaki, salt-grilled",
+"size": 120,
+"max": 120,
+"dmin": 2,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "78 00 78 00 02 00 00 00 02 05 00 10 00 5a 3c 30 42 50 03 03 03 78 07 00 07 0a ee 0d ee 0f ee 51 ee",
+"spots": {
+"Open Sea": [
+[
+17,
+8
+],
+[
+23,
+5
+],
+[
+34,
+6
+]
+]
+}
+},
+{
+"i": 86,
+"name": "Wrasse",
+"alt": "Kyusen Wrasse",
+"desc": "Eats anything and likes sand near rocks. Males are bluish and called blue wrasse; females are reddish and called red wrasse. Sleeps in the sand at night.",
+"cook": "Simmered, spicy marinade",
+"size": 22,
+"max": 34,
+"dmin": 0,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs",
+"fish strips"
+],
+"raw": "16 00 22 00 00 00 04 00 00 03 00 12 0a 1e 37 23 14 46 01 01 01 3c 01 fb 01 5e ee 61 ee 67 ee b3 ee",
+"spots": {
+"Rocky Shore": [
+[
+1,
+11
+],
+[
+4,
+12
+],
+[
+1,
+14
+],
+[
+13,
+14
+],
+[
+35,
+15
+],
+[
+37,
+18
+],
+[
+40,
+10
+],
+[
+40,
+14
+],
+[
+44,
+12
+],
+[
+49,
+9
+],
+[
+76,
+9
+],
+[
+81,
+8
+],
+[
+86,
+8
+],
+[
+89,
+9
+],
+[
+92,
+10
+],
+[
+101,
+8
+],
+[
+104,
+12
+],
+[
+113,
+5
+],
+[
+117,
+6
+],
+[
+120,
+8
+]
+],
+"Near Isle": [
+[
+25,
+28
+],
+[
+27,
+30
+],
+[
+27,
+32
+],
+[
+27,
+34
+],
+[
+35,
+32
+],
+[
+38,
+35
+],
+[
+37,
+37
+],
+[
+41,
+38
+],
+[
+42,
+40
+],
+[
+44,
+38
+],
+[
+47,
+40
+],
+[
+49,
+42
+],
+[
+10,
+41
+],
+[
+13,
+44
+],
+[
+13,
+46
+]
+]
+}
+},
+{
+"i": 87,
+"name": "Gurnard",
+"alt": "",
+"desc": "The three lowest rays of its pectoral fins are separate, so it can walk on the sea floor. At dusk it hoots with its air bladder.",
+"cook": "Salt-grilled, deep-fried",
+"size": 35,
+"max": 35,
+"dmin": 3,
+"dmax": 24,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"crabs",
+"fish strips",
+"small whole fish"
+],
+"raw": "23 00 23 00 00 00 08 00 03 18 00 19 02 30 1e 0f 06 30 01 00 00 10 02 9f 03 c1 ee c6 ee c8 ee 0c ef",
+"spots": {
+"Open Sea": [
+[
+1,
+50
+],
+[
+2,
+56
+],
+[
+4,
+51
+],
+[
+6,
+54
+],
+[
+8,
+51
+],
+[
+10,
+56
+],
+[
+13,
+55
+],
+[
+17,
+57
+],
+[
+26,
+49
+],
+[
+26,
+54
+]
+]
+}
+},
+{
+"i": 88,
+"name": "Ina Mullet",
+"alt": "Mullet",
+"desc": "Its name changes as it grows: ina, bora, then todo. The young live in river mouths and fresh water, and move to the deep offshore in fall.",
+"cook": "Dried roe",
+"size": 30,
+"max": 30,
+"dmin": 1,
+"dmax": 4,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms"
+],
+"raw": "1e 00 1e 00 00 00 0a 00 01 04 00 10 00 66 28 18 10 22 01 01 01 24 05 03 00 18 ef 1b ef 1e ef 61 ef",
+"spots": {
+"Beach": [
+[
+2,
+18
+],
+[
+6,
+19
+],
+[
+7,
+21
+],
+[
+17,
+15
+],
+[
+13,
+12
+],
+[
+16,
+2
+],
+[
+68,
+13
+],
+[
+66,
+17
+]
+]
+}
+},
+{
+"i": 89,
+"name": "Mullet",
+"alt": "Mullet",
+"desc": "The mullet's name keeps changing until it's finally called todo. That's where the phrase \"todo no tsumari,\" meaning \"in the end,\" comes from.",
+"cook": "Dried roe",
+"size": 50,
+"max": 50,
+"dmin": 1,
+"dmax": 4,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms"
+],
+"raw": "32 00 32 00 00 00 0a 00 01 04 00 10 00 18 28 18 0d 22 01 01 01 1e 05 03 00 66 ef 69 ef 6c ef ad ef",
+"spots": {
+"Beach": [
+[
+2,
+18
+],
+[
+6,
+19
+],
+[
+7,
+21
+],
+[
+17,
+15
+],
+[
+13,
+12
+],
+[
+16,
+2
+],
+[
+68,
+13
+],
+[
+66,
+17
+]
+],
+"Inshore": [
+[
+37,
+15
+],
+[
+40,
+11
+],
+[
+43,
+10
+],
+[
+46,
+13
+],
+[
+49,
+11
+],
+[
+51,
+16
+],
+[
+54,
+14
+],
+[
+58,
+11
+],
+[
+59,
+16
+],
+[
+56,
+20
+]
+]
+}
+},
+{
+"i": 90,
+"name": "Marbled Flounder",
+"alt": "",
+"desc": "Prefers mud and sand. Its eyes are on its right side. Females grow about twice as big as males. Best in winter, and the tastiest flounder of all.",
+"cook": "Sashimi, chilled sashimi",
+"size": 45,
+"max": 50,
+"dmin": 1,
+"dmax": 10,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"whole worms",
+"worm bunches"
+],
+"raw": "2d 00 32 00 00 00 00 00 01 0a 01 13 02 51 32 23 1e 28 03 03 03 3c 01 06 00 b2 ef b8 ef ba ef fd ef",
+"spots": {
+"Breakwater": [
+[
+5,
+42
+],
+[
+6,
+45
+],
+[
+23,
+57
+],
+[
+27,
+55
+],
+[
+58,
+46
+]
+],
+"Beach": [
+[
+19,
+27
+],
+[
+39,
+26
+],
+[
+58,
+29
+],
+[
+109,
+25
+],
+[
+123,
+24
+]
+],
+"Inshore": [
+[
+6,
+33
+],
+[
+5,
+37
+],
+[
+7,
+41
+],
+[
+11,
+35
+],
+[
+12,
+39
+],
+[
+16,
+35
+],
+[
+21,
+35
+],
+[
+22,
+39
+],
+[
+22,
+44
+],
+[
+25,
+44
+]
+]
+}
+},
+{
+"i": 91,
+"name": "Red Sea Bream",
+"alt": "",
+"desc": "The \"king of sea fish,\" red with blue-green spots. Gathers around reefs. Crushes shellfish and crustaceans with its strong teeth.",
+"cook": "Sashimi, roasted head",
+"size": 70,
+"max": 100,
+"dmin": 1,
+"dmax": 16,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"fish strips",
+"small whole fish"
+],
+"raw": "46 00 64 00 02 00 0a 00 01 10 00 12 09 3c 46 3f 64 78 07 07 07 c8 03 1b 03 06 f0 0a f0 0c f0 5c f0",
+"spots": {
+"Breakwater": [
+[
+40,
+61
+],
+[
+56,
+57
+]
+],
+"Inshore": [
+[
+20,
+55
+],
+[
+24,
+53
+],
+[
+27,
+56
+],
+[
+32,
+54
+],
+[
+30,
+51
+],
+[
+33,
+47
+],
+[
+36,
+48
+],
+[
+43,
+44
+],
+[
+45,
+52
+],
+[
+50,
+54
+]
+],
+"Open Sea": [
+[
+38,
+13
+],
+[
+44,
+8
+],
+[
+46,
+13
+],
+[
+51,
+11
+],
+[
+56,
+9
+]
+]
+}
+},
+{
+"i": 92,
+"name": "Octopus",
+"alt": "",
+"desc": "Lives in holes and hollows on coastal reefs. Stays still by day, then comes out at night to eat shrimp, crabs, shellfish and sea urchins.",
+"cook": "Sashimi, vinegared",
+"size": 60,
+"max": 60,
+"dmin": 1,
+"dmax": 6,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"shellfish & urchin",
+"crabs"
+],
+"raw": "3c 00 3c 00 01 20 10 18 01 06 00 19 0b 4b 3c 30 37 44 03 03 03 64 00 c0 40 68 f0 6c f0 6e f0 af f0",
+"spots": {
+"Inshore": [
+[
+25,
+30
+],
+[
+30,
+28
+],
+[
+35,
+28
+],
+[
+38,
+26
+],
+[
+41,
+29
+],
+[
+55,
+28
+],
+[
+53,
+23
+],
+[
+57,
+19
+],
+[
+60,
+18
+],
+[
+62,
+15
+]
+]
+}
+},
+{
+"i": 93,
+"name": "Sevenband Grouper",
+"alt": "",
+"desc": "Lives in fairly deep, rocky coastal waters. Very active at night. Eats shrimp, squid, crab, small fish and more.",
+"cook": "Hot pot, sake lees pickle",
+"size": 60,
+"max": 120,
+"dmin": 5,
+"dmax": 16,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"worm bunches",
+"crayfish & prawns",
+"crabs",
+"fish strips",
+"small whole fish"
+],
+"raw": "3c 00 78 00 00 08 18 08 05 10 00 18 09 3c 46 3f 64 64 07 07 07 c8 00 a4 03 ba f0 be f0 c0 f0 ff f0",
+"spots": {
+"Open Sea": [
+[
+23,
+14
+],
+[
+27,
+11
+],
+[
+29,
+17
+],
+[
+34,
+13
+],
+[
+34,
+16
+]
+]
+}
+},
+{
+"i": 94,
+"name": "Purple Puffer",
+"alt": "Shosai Puffer",
+"desc": "Gulps water or air to swell its belly when it senses danger. Its ovaries and liver are deadly poisonous, so amateurs must never cook it.",
+"cook": "Not eaten",
+"size": 30,
+"max": 50,
+"dmin": 1,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crabs",
+"small whole fish"
+],
+"raw": "1e 00 32 00 00 00 08 00 01 05 00 10 00 1e 14 0a 1e 3c 03 03 03 3c 00 98 02 0a f1 0e f1 16 f1 5c f1",
+"spots": {
+"Inshore": [
+[
+46,
+7
+],
+[
+50,
+9
+],
+[
+51,
+13
+],
+[
+55,
+11
+],
+[
+60,
+8
+]
+]
+}
+},
+{
+"i": 95,
+"name": "Ocean Sunfish",
+"alt": "",
+"desc": "With no tail fin, it can't swim very actively. Eats jellyfish. Lays 300 million eggs. The young look like puffers at first, then change shape.",
+"cook": "Vinegared",
+"size": 300,
+"max": 300,
+"dmin": 0,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"fish strips",
+"small whole fish"
+],
+"raw": "2c 01 2c 01 01 00 08 00 00 05 00 10 00 96 40 3f 64 0a 07 07 01 01 02 18 03 62 f1 67 f1 69 f1 b3 f1",
+"spots": {
+"Open Sea": [
+[
+35,
+35
+]
+]
+}
+},
+{
+"i": 96,
+"name": "Lionfish",
+"alt": "",
+"desc": "Lives near the bottom of coastal reefs. Touch the venomous spines on its back and you'll feel terrible pain. Its wing-like fins are elegant.",
+"cook": "Not eaten",
+"size": 30,
+"max": 30,
+"dmin": 1,
+"dmax": 3,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"small whole fish"
+],
+"raw": "1e 00 1e 00 01 00 06 00 01 03 00 30 00 2d 28 18 0c 2a 01 01 01 1a 01 1f 02 b9 f1 bf f1 c1 f1 08 f2",
+"spots": {
+"Near Isle": [
+[
+26,
+10
+],
+[
+26,
+15
+],
+[
+15,
+31
+],
+[
+2,
+49
+],
+[
+19,
+60
+]
+],
+"Far Isle": [
+[
+23,
+5
+],
+[
+22,
+9
+],
+[
+18,
+26
+],
+[
+20,
+27
+],
+[
+26,
+71
+],
+[
+25,
+75
+],
+[
+25,
+83
+],
+[
+14,
+112
+],
+[
+16,
+114
+],
+[
+19,
+112
+]
+]
+}
+},
+{
+"i": 97,
+"name": "Gnomefish",
+"alt": "",
+"desc": "Gathers on the slopes of undersea mountains at 300 to 500 m. Has sharp fangs in both jaws. Eats small fish, squid and crustaceans.",
+"cook": "Hot pot, salt-grilled",
+"size": 80,
+"max": 150,
+"dmin": 18,
+"dmax": 22,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"crayfish & prawns",
+"crabs",
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "50 00 96 00 02 04 00 00 12 16 00 36 01 5a 32 28 64 5a 07 07 07 c8 04 a0 07 0e f2 11 f2 13 f2 5c f2",
+"spots": {
+"Open Sea": [
+[
+55,
+19
+],
+[
+58,
+16
+],
+[
+61,
+16
+],
+[
+59,
+19
+],
+[
+57,
+22
+]
+]
+}
+},
+{
+"i": 98,
+"name": "Mackerel Scad",
+"alt": "",
+"desc": "Forms huge schools in midwater a little way offshore. Use it as live bait for kingfish, striped jack, amberjack, tuna and giant grouper.",
+"cook": "Sashimi, minced raw",
+"size": 45,
+"max": 45,
+"dmin": 2,
+"dmax": 5,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches"
+],
+"raw": "2d 00 2d 00 00 00 08 00 02 05 00 12 00 2d 32 23 19 27 03 03 03 32 07 18 00 67 f2 6c f2 6e f2 ab f2",
+"spots": {
+"Near Isle": [
+[
+43,
+3
+],
+[
+47,
+4
+],
+[
+45,
+6
+],
+[
+50,
+7
+],
+[
+54,
+8
+],
+[
+40,
+22
+],
+[
+43,
+22
+],
+[
+45,
+25
+],
+[
+50,
+22
+],
+[
+52,
+26
+],
+[
+4,
+36
+],
+[
+7,
+36
+],
+[
+3,
+38
+],
+[
+9,
+39
+],
+[
+15,
+59
+],
+[
+17,
+61
+],
+[
+20,
+61
+],
+[
+22,
+62
+],
+[
+25,
+62
+]
+],
+"Far Isle": [
+[
+11,
+6
+],
+[
+14,
+6
+],
+[
+12,
+8
+],
+[
+14,
+8
+],
+[
+16,
+7
+],
+[
+16,
+47
+],
+[
+18,
+48
+],
+[
+20,
+49
+],
+[
+13,
+50
+],
+[
+12,
+53
+],
+[
+10,
+100
+],
+[
+10,
+102
+],
+[
+12,
+103
+],
+[
+19,
+102
+],
+[
+21,
+102
+]
+]
+}
+},
+{
+"i": 99,
+"name": "Large-eye Bream",
+"alt": "",
+"desc": "Named for the single dark band that runs through its eye. Lives on fairly deep reefs offshore. Eats crustaceans and small bottom creatures.",
+"cook": "Sashimi, salt-grilled",
+"size": 25,
+"max": 35,
+"dmin": 2,
+"dmax": 8,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"shrimp",
+"krill & roaches",
+"fish strips",
+"small whole fish"
+],
+"raw": "19 00 23 00 01 00 00 00 02 08 00 1a 09 4b 28 18 09 1e 01 00 00 14 00 1b 03 b5 f2 bb f2 bd f2 08 f3",
+"spots": {
+"Breakwater": [
+[
+4,
+61
+],
+[
+39,
+62
+],
+[
+53,
+61
+]
+],
+"Rocky Shore": [
+[
+82,
+9
+],
+[
+89,
+13
+]
+],
+"Inshore": [
+[
+37,
+37
+],
+[
+37,
+40
+],
+[
+39,
+34
+],
+[
+40,
+36
+],
+[
+45,
+33
+],
+[
+46,
+37
+],
+[
+49,
+38
+],
+[
+47,
+43
+],
+[
+50,
+44
+],
+[
+53,
+49
+]
+],
+"Open Sea": [
+[
+5,
+14
+],
+[
+3,
+18
+],
+[
+2,
+22
+],
+[
+7,
+20
+],
+[
+10,
+18
+],
+[
+2,
+25
+],
+[
+6,
+24
+],
+[
+10,
+26
+],
+[
+4,
+28
+],
+[
+10,
+29
+]
+]
+}
+},
+{
+"i": 100,
+"name": "Dragonet",
+"alt": "",
+"desc": "Lives on sand and mud from the shallows to 100 m, south of Tokyo and Niigata. People dislike it because it's slimy, but it tastes delicious.",
+"cook": "Delicious as tempura",
+"size": 25,
+"max": 25,
+"dmin": 1,
+"dmax": 10,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"worm pieces",
+"whole worms"
+],
+"raw": "19 00 19 00 00 00 00 00 01 0a 00 31 02 1e 0f 0a 04 36 01 00 00 0f 03 03 00 14 f3 18 f3 1a f3 5b f3",
+"spots": {
+"Beach": [
+[
+38,
+22
+],
+[
+47,
+21
+],
+[
+73,
+20
+],
+[
+112,
+17
+],
+[
+123,
+20
+]
+],
+"Inshore": [
+[
+1,
+11
+],
+[
+4,
+11
+],
+[
+1,
+17
+],
+[
+5,
+16
+],
+[
+8,
+19
+],
+[
+13,
+11
+],
+[
+18,
+11
+],
+[
+22,
+10
+],
+[
+19,
+19
+],
+[
+23,
+22
+]
+]
+}
+},
+{
+"i": 101,
+"name": "Blackfish",
+"alt": "",
+"desc": "Lives on coastal reefs and eats seaweed and small creatures. It normally stays near the rocks, but anglers use chum to lure it up.",
+"cook": "A little weedy in flavor",
+"size": 45,
+"max": 60,
+"dmin": 1,
+"dmax": 2,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"shrimp",
+"krill & roaches",
+"seaweed"
+],
+"raw": "2d 00 3c 00 00 00 0c 00 01 02 00 10 00 27 32 23 1e 2d 03 03 03 3c 04 19 08 64 f3 68 f3 6a f3 ab f3",
+"spots": {
+"Breakwater": [
+[
+54,
+8
+],
+[
+62,
+11
+],
+[
+56,
+27
+],
+[
+53,
+33
+],
+[
+55,
+47
+],
+[
+52,
+57
+],
+[
+42,
+58
+],
+[
+37,
+58
+],
+[
+16,
+57
+],
+[
+8,
+53
+]
+],
+"Rocky Shore": [
+[
+8,
+30
+],
+[
+11,
+27
+],
+[
+14,
+28
+],
+[
+16,
+26
+],
+[
+43,
+28
+],
+[
+46,
+26
+],
+[
+50,
+30
+],
+[
+54,
+29
+],
+[
+61,
+24
+],
+[
+62,
+19
+],
+[
+84,
+24
+],
+[
+86,
+26
+],
+[
+89,
+25
+],
+[
+92,
+24
+],
+[
+93,
+27
+],
+[
+92,
+30
+],
+[
+97,
+29
+],
+[
+100,
+27
+],
+[
+104,
+26
+],
+[
+109,
+28
+]
+],
+"Near Isle": [
+[
+20,
+25
+],
+[
+19,
+28
+],
+[
+35,
+29
+],
+[
+39,
+28
+],
+[
+33,
+31
+],
+[
+38,
+30
+],
+[
+11,
+33
+],
+[
+10,
+37
+],
+[
+11,
+38
+],
+[
+12,
+48
+],
+[
+12,
+51
+],
+[
+13,
+52
+],
+[
+54,
+58
+],
+[
+57,
+58
+],
+[
+60,
+57
+]
+],
+"Far Isle": [
+[
+10,
+17
+],
+[
+13,
+22
+],
+[
+6,
+15
+],
+[
+5,
+18
+],
+[
+17,
+14
+],
+[
+19,
+10
+],
+[
+25,
+12
+],
+[
+25,
+16
+],
+[
+7,
+52
+],
+[
+4,
+57
+],
+[
+6,
+79
+],
+[
+10,
+76
+],
+[
+14,
+78
+],
+[
+15,
+76
+],
+[
+25,
+80
+],
+[
+27,
+77
+],
+[
+8,
+102
+],
+[
+6,
+105
+],
+[
+21,
+104
+],
+[
+19,
+108
+]
+]
+}
+},
+{
+"i": 102,
+"name": "Barrelfish",
+"alt": "",
+"desc": "Lives in deep midwater around rocky bottoms. Eats crustaceans, squid and the like. Its Japanese name means \"eye bream,\" for its big eyes. Has a round head.",
+"cook": "Sashimi, teriyaki",
+"size": 90,
+"max": 90,
+"dmin": 10,
+"dmax": 22,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"fish strips",
+"small whole fish"
+],
+"raw": "5a 00 5a 00 02 00 00 00 0a 16 00 10 01 30 3c 30 58 78 07 07 07 a0 05 38 03 b3 f3 b7 f3 b9 f3 ff f3",
+"spots": {
+"Open Sea": [
+[
+30,
+52
+],
+[
+34,
+55
+],
+[
+34,
+48
+],
+[
+37,
+50
+],
+[
+41,
+47
+]
+]
+}
+},
+{
+"i": 103,
+"name": "Bigeye Tuna",
+"alt": "",
+"desc": "Named for its big eyes. It roams the open sea and dives fairly deep. Its meat is pink and soft.",
+"cook": "Sashimi, sushi",
+"size": 80,
+"max": 200,
+"dmin": 0,
+"dmax": 12,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "50 00 c8 00 02 00 04 00 00 0c 00 12 00 1e 28 0f 64 7c 07 07 07 f0 06 00 06 0c f4 10 f4 12 f4 50 f4",
+"spots": {
+"Open Sea": [
+[
+6,
+49
+],
+[
+12,
+51
+],
+[
+17,
+53
+],
+[
+22,
+51
+],
+[
+32,
+50
+]
+]
+}
+},
+{
+"i": 104,
+"name": "Black Rockfish",
+"alt": "",
+"desc": "A fish with big eyes, known as mebaru, \"wide eyes.\" Bears live young around February. When the sea is rough, it stays quietly in the shade of rocks.",
+"cook": "Sweet-and-sour sauce",
+"size": 25,
+"max": 30,
+"dmin": 1,
+"dmax": 5,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"small whole fish"
+],
+"raw": "19 00 1e 00 00 00 08 00 01 05 00 18 01 36 22 0c 1e 2d 03 03 03 3c 00 1f 02 5d f4 61 f4 63 f4 a4 f4",
+"spots": {
+"Breakwater": [
+[
+56,
+14
+],
+[
+54,
+24
+],
+[
+54,
+53
+]
+],
+"Inshore": [
+[
+51,
+25
+],
+[
+54,
+25
+],
+[
+58,
+30
+],
+[
+59,
+27
+],
+[
+59,
+23
+],
+[
+58,
+13
+],
+[
+61,
+12
+],
+[
+60,
+20
+],
+[
+62,
+23
+],
+[
+62,
+28
+]
+]
+}
+},
+{
+"i": 105,
+"name": "Giant Grouper",
+"alt": "Longtooth Grouper",
+"desc": "A huge fish you can catch from the shore. Lives on reefs down to 50 m, and swims around at night to feed. Eats small fish and squid.",
+"cook": "Sashimi, hot pot",
+"size": 100,
+"max": 150,
+"dmin": 1,
+"dmax": 5,
+"night": true,
+"day": true,
+"spines": false,
+"bait": [
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "64 00 96 00 02 04 04 00 01 05 00 1d 00 96 46 3f 7d 78 07 07 07 c8 01 00 07 ad f4 b1 f4 b4 f4 01 f5",
+"spots": {
+"Near Isle": [
+[
+25,
+12
+],
+[
+15,
+28
+]
+],
+"Far Isle": [
+[
+10,
+10
+],
+[
+23,
+59
+],
+[
+5,
+69
+],
+[
+10,
+39
+],
+[
+16,
+105
+]
+]
+}
+},
+{
+"i": 106,
+"name": "Spear Squid",
+"alt": "",
+"desc": "The tip of its fins is pointed like the head of a spear. Gathers in fairly deep coastal waters. Moves quickly, at up to 50 km/h.",
+"cook": "Salted squid, sashimi",
+"size": 50,
+"max": 50,
+"dmin": 3,
+"dmax": 16,
+"night": true,
+"day": true,
+"spines": true,
+"bait": [
+"krill & roaches",
+"small whole fish"
+],
+"raw": "32 00 32 00 00 10 10 10 03 10 00 3b 01 1e 28 18 0f 1e 03 03 07 24 07 10 82 0c f5 11 f5 13 f5 56 f5",
+"spots": {
+"Inshore": [
+[
+37,
+52
+],
+[
+38,
+55
+],
+[
+40,
+50
+],
+[
+41,
+54
+],
+[
+55,
+52
+],
+[
+57,
+53
+],
+[
+57,
+49
+],
+[
+60,
+50
+],
+[
+60,
+45
+],
+[
+62,
+41
+]
+],
+"Open Sea": [
+[
+34,
+21
+],
+[
+36,
+26
+],
+[
+37,
+30
+],
+[
+41,
+26
+],
+[
+43,
+30
+],
+[
+47,
+26
+],
+[
+50,
+29
+],
+[
+51,
+22
+],
+[
+54,
+27
+],
+[
+59,
+29
+]
+]
+}
+},
+{
+"i": 107,
+"name": "Bullhead Shark",
+"alt": "",
+"desc": "Its belly is reddish. It has one to three big spines on its tail. They're venomous, so beware of being stung. Eats worms, shrimp and crab.",
+"cook": "Fish cake, stew",
+"size": 100,
+"max": 150,
+"dmin": 1,
+"dmax": 4,
+"night": false,
+"day": true,
+"spines": true,
+"bait": [
+"crayfish & prawns",
+"shellfish & urchin",
+"crabs",
+"fish strips",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "64 00 96 00 00 00 0c 00 01 04 00 35 02 3c 32 23 1e 2d 03 03 03 3c 04 e0 c7 61 f5 66 f5 68 f5 b0 f5",
+"spots": {
+"Near Isle": [
+[
+22,
+16
+],
+[
+13,
+29
+],
+[
+25,
+9
+]
+]
+}
+},
+{
+"i": 108,
+"name": "Moray Eel",
+"alt": "",
+"desc": "Has a nasty temper and sharp teeth, so its bite is very painful. Has no pectoral or pelvic fins. By day it lurks in holes and cracks in the rocks.",
+"cook": "Broiled in sauce, tempura",
+"size": 60,
+"max": 80,
+"dmin": 1,
+"dmax": 4,
+"night": true,
+"day": false,
+"spines": true,
+"bait": [
+"shrimp",
+"krill & roaches",
+"crayfish & prawns",
+"crabs",
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "3c 00 50 00 00 00 00 00 01 04 00 29 05 5a 3c 30 42 50 03 03 03 78 00 b8 06 ba f5 be f5 c0 f5 09 f6",
+"spots": {
+"Far Isle": [
+[
+22,
+64
+],
+[
+8,
+12
+],
+[
+10,
+8
+],
+[
+22,
+57
+],
+[
+25,
+57
+],
+[
+6,
+72
+],
+[
+8,
+68
+],
+[
+8,
+42
+],
+[
+13,
+43
+],
+[
+16,
+107
+]
+]
+}
+},
+{
+"i": 109,
+"name": "Tonguefish",
+"alt": "",
+"desc": "Lives on coastal sand and mud. Hides in the sand all day, then ripples its body and swims along the bottom at night. Eats worms, shrimp and shellfish.",
+"cook": "Fried in butter, meuniere",
+"size": 40,
+"max": 40,
+"dmin": 1,
+"dmax": 4,
+"night": true,
+"day": false,
+"spines": false,
+"bait": [
+"worm pieces",
+"whole worms",
+"worm bunches",
+"shrimp",
+"krill & roaches",
+"shellfish & urchin"
+],
+"raw": "28 00 28 00 00 00 00 00 01 04 00 09 02 36 22 0c 1e 5a 03 03 03 78 00 5f 00 14 f6 1a f6 1c f6 66 f6",
+"spots": {
+"Beach": [
+[
+124,
+24
+],
+[
+32,
+25
+],
+[
+77,
+26
+],
+[
+116,
+11
+]
+]
+}
+},
+{
+"i": 110,
+"name": "Monkfish",
+"alt": "",
+"desc": "Has a giant head, but a small body and tail. Hides in the sand, lures fish with the fake bait on its back, and gulps them down. The boss of the deep.",
+"cook": "Hot pot, steamed liver",
+"size": 70,
+"max": 120,
+"dmin": 3,
+"dmax": 22,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [
+"small whole fish",
+"big whole fish & squid"
+],
+"raw": "46 00 78 00 00 00 10 00 03 16 00 15 02 96 3c 30 5a 50 07 07 03 28 02 00 06 72 f6 77 f6 79 f6 c5 f6",
+"spots": {
+"Far Isle": [
+[
+6,
+100
+]
+]
+}
+},
+{
+"i": 111,
+"name": "Spare",
+"alt": "",
+"desc": "",
+"cook": "",
+"size": 0,
+"max": 0,
+"dmin": 111,
+"dmax": 111,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [],
+"raw": "00 00 00 00 03 00 00 00 6f 6f 6f 10 00 00 00 00 00 00 00 00 00 00 00 00 00 cf f6 d4 f6 d6 f6 d8 f6",
+"spots": {}
+},
+{
+"i": 112,
+"name": "Spare",
+"alt": "",
+"desc": "",
+"cook": "",
+"size": 0,
+"max": 0,
+"dmin": 111,
+"dmax": 111,
+"night": false,
+"day": true,
+"spines": false,
+"bait": [],
+"raw": "00 00 00 00 03 00 00 00 6f 6f 6f 10 00 00 00 00 00 00 00 00 00 00 00 00 00 da f6 df f6 e1 f6 e3 f6",
+"spots": {}
+}
+]

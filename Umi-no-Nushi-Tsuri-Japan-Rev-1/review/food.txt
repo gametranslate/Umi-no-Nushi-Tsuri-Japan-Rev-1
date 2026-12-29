@@ -1,0 +1,12 @@
+I_FOOD_00 | - | Juice
+I_FOOD_01 | - | Mandarin
+I_FOOD_02 | - | Milk
+I_FOOD_03 | - | Bread
+I_FOOD_04 | - | Rice Ball
+I_FOOD_05 | - | Pickled Plum Lunch
+I_FOOD_06 | - | Salmon Lunch
+I_FOOD_07 | - | Mushroom
+I_FOOD_08 | - | Tokobushi Abalone
+I_FOOD_09 | - | Turban Shell
+I_FOOD_10 | - | Canteen
+I_FOOD_11 | - | Empty Canteen

@@ -1,0 +1,55 @@
+T080 | - | [D8][n]5 fish: [DA] cm
+T081 | - | After judging at tournament headquarters,[n][CD] snatched the top spot, [DA] cm[n]ahead of second place!
+T082 | - | Whiting Contest[n][DA] fish
+T083 | - | At the Mayor's Cup whiting contest, [CD][n]landed [DA] fish and took home the cup.
+T084 | - | Marlin Record[n][DA] cm
+T085 | - | After an epic battle, [CD] landed a [DA][n]cm marlin. Rod used: [D3].
+T086 | - | [D8][n]Record: [DA] cm
+T087 | - | [CD] landed a [DA] cm blackfish. The[n]spot: [DB]. The angler struck a victory pose[n]with the prize catch.
+T088 | - | [CD] landed a [DA] cm giant grouper. The[n]spot: [DB]. Bam, a strike! Everyone was[n]stunned by its size.
+T089 | - | Squid Record[n][DA] squid
+T090 | - | Squid are biting well, one after another![n][CD] landed a record [DA].
+T098 | - | [DB]: hot[n][D8]
+T099 | - | [DB]: great[n][D8]
+T100 | - | [DB]: good[n][D8]
+T101 | - | [DB][n][D8]
+T102 | - | A slowly sinking rig whets their appetite. Once it hits[n]the bottom, lift your rod gently, then let it sink again.
+T104 | - | Fish by feel: let the sinker touch bottom, tap-tap-tap[n]the rig, then hold it still to tempt the conger eels.
+T106 | - | They lurk in holes in the reef and between blocks,[n]and grab bait in front of them. Pull up fast before[n]they dive in.
+T108 | - | Fish right on the bottom: sound the depth and set[n]your float. Scatter chum and drop your rig into it.
+T110 | - | Halfbeak roam near the surface. Scatter chum to draw[n]them in close before you fish. Use krill for bait.
+T112 | - | Everyone's favorite breakwater fishing: horse[n]mackerel and mackerel! Tasty, popular, and you can[n]catch plenty.
+T114 | - | Rockfish are active on calm days with gentle waves.[n]They bite from dusk into the night. They're called[n]"heralds of spring."
+T116 | - | A ferocious fish with sharp teeth. Use live horse[n]mackerel or mackerel. A wire leader keeps it from[n]cutting your line.
+T118 | - | Fish where currents meet and the tide runs well. A[n]popular winter fish, and perfect with a cup of sake.
+T120 | - | Cast far from the beach! Whiting swim along the[n]troughs in the sand, so those are the spots to aim[n]for.
+T122 | - | Lure fishing in the sea. There's no need for fancy rod[n]work. Just retrieve at a steady speed.
+T124 | - | A nocturnal fish, but it also bites by day when the[n]sea is murky. Try the troughs and the drop-offs.
+T126 | - | Goby fishing, perfect for beginners! Scale them, cut[n]off the heads, open them along the back and make[n]tempura.
+T128 | - | Cast it out and pull now and then to see if one is on.[n]When it feels heavy, strike hard and reel in fast.
+T130 | - | You can catch them in the same spots as whiting.[n]Drag your rig along the bottom and you'll get nothing[n]but dragonets.
+T132 | - | Tie strips of squid to a crab net and cast it. The[n]crabs get their legs tangled in the mesh and can't[n]escape.
+T134 | - | Fun for the whole family on the rocky shore. Fish[n]where there's lots of seaweed and the bottom[n]changes. Use chum.
+T136 | - | Blackfish are biting! Plenty of other fish, too. Even[n]beginners can catch them, and the pull is superb.
+T138 | - | A pretty and playful fish, and a tasty favorite in[n]winter. Fish where the bottom is rugged and thick with[n]seaweed.
+T140 | - | The striped knifejaw, king of the shore! Anglers[n]brave wild rocks for a big one. Fish at the foot of[n]wave-beaten rocks.
+T142 | - | It lives near the bottom of the reef. Its beak-like[n]teeth crush turban shells, barnacles, top shells and[n]crabs.
+T144 | - | Filefish favor reef bottoms and spots thick with[n]seaweed. They're master bait thieves, and tricky to[n]hook.
+T146 | - | A master bait thief that nibbles with its tiny mouth.[n]Beware of its venomous dorsal and anal spines. Great[n]pull!
+T148 | - | Find a school and you'll catch plenty. They bite poorly[n]in fine weather. Go on cloudy or drizzly days, or at[n]night.
+T150 | - | Tilefish, a favorite on the table! The bottom here[n]goes up and down a lot, so check your depth now and[n]then.
+T152 | - | Spear squid, the messengers of winter, are here! Jig[n]up in steps from the bottom, and search the first 20[n]m.
+T154 | - | Let your bait drift just above the bottom. When a[n]flathead tugs, let it bite down, then strike hard.
+T156 | - | Gourmets adore halibut fin meat! Don't strike too[n]early. When you get a bite, wait until it pulls the line[n]down.
+T158 | - | Big crimson sea bream, coming right up! Shake out[n]your chum at the right depth, then slowly lift your rod[n]to tempt them.
+T160 | - | Red sea bream season is here! When your rig hits the[n]bottom, take up the slack. Raise your rod to move[n]the rig.
+T162 | - | Deep-sea fishing for alfonsino! Bright red fish come up[n]one after another. Good for hot pot and sashimi.
+T164 | - | A thrilling pull from the sprinter of the sea! Use krill,[n]live bait or lures. It makes superb sashimi.
+T166 | - | Fine red rockfish, one after another! Fish the slopes[n]of deep reefs, and follow the bottom as it rises and[n]falls.
+T168 | - | For a big one, try the deep. Follow the rise and fall of[n]the sea floor. The bottom of the reef is the spot.
+T170 | - | Lure fishing for game fish is booming! Cast at the[n]edge of the feeding school and reel in at high speed.
+T172 | - | Sport fishing is booming! Giants of over 200 kg are[n]being landed, even off the coast of Japan.
+T174 | - | Gather the school with chum and drop your bait into[n]it. Keep the fish from scattering, and you'll catch[n]plenty.
+T176 | - | Kingfish are on the move! These sprinters yank your[n]rod tip straight down. What a thrill! First-rate flavor,[n]too.
+T178 | - | The prized striped jack! Put your rig in the chum and[n]drag it along the bottom. Nothing beats the sashimi.
+T180 | - | Yellowtail are still biting! They taste best in winter, as[n]sashimi or teriyaki. They pull you down in one big tug.

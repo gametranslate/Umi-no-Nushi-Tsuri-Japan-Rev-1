@@ -1,0 +1,200 @@
+<div id="gt-release">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P');
+#gt-release{--b:#1a6fe0;--d:#0f3f8f;--y:#ffc233;--ink:#16233a;--mut:#4f5b70;--line:rgba(22,35,58,.14);--sky:#eaf2ff;--soft:#f4f7fc;--ok:#2e8b57;--warn-soft:#fff6db;--px:'Press Start 2P',ui-monospace,monospace;color:var(--ink);font-size:17px;line-height:1.65;overflow-wrap:break-word;margin:0 0 36px}
+#gt-release *,#gt-release *::before,#gt-release *::after{box-sizing:border-box}
+#gt-release h2{font-family:var(--px);font-weight:400;font-size:clamp(14px,2.4vw,18px);line-height:1.6;color:var(--ink);margin:46px 0 18px;display:flex;align-items:center;gap:12px}
+#gt-release h2::before{content:"";flex:0 0 12px;height:12px;background:var(--b);box-shadow:3px 3px 0 var(--ink)}
+#gt-release h3{font-size:18px;font-weight:700;color:var(--ink);margin:0 0 8px;line-height:1.35}
+#gt-release p{margin:0 0 1em}
+#gt-release a{color:var(--b)}
+#gt-release code{background:var(--sky);padding:1px 6px;border-radius:4px;font-size:.88em;color:var(--ink);word-break:break-all}
+#gt-release ul,#gt-release ol{margin:0 0 1em 1.3em;padding:0}
+#gt-release li{margin:0 0 .45em}
+#gt-release .px{font-family:var(--px);font-weight:400}
+#gt-release .hero{background:var(--b);color:#fff;border:4px solid var(--ink);border-radius:6px;padding:28px;box-shadow:0 8px 0 var(--d),0 8px 0 4px var(--ink);margin:0 0 40px}
+#gt-release .kicker{font-family:var(--px);font-size:9px;letter-spacing:.08em;color:var(--y);margin:0 0 14px}
+#gt-release .htitle{font-family:var(--px);font-size:clamp(15px,3vw,21px);line-height:1.6;margin:0 0 14px;color:#fff;text-shadow:3px 3px 0 var(--d)}
+#gt-release .hsub{color:#e8f1ff;margin:0 0 20px}
+#gt-release .btns{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:0 0 18px}
+#gt-release a.dl{display:inline-flex;flex-direction:column;align-items:flex-start;gap:8px;background:var(--y);color:var(--ink);text-decoration:none;font-family:var(--px);font-size:12px;line-height:1.5;padding:16px 22px;border:3px solid var(--ink);border-radius:6px;box-shadow:0 5px 0 var(--ink);transition:transform .08s,box-shadow .08s}
+#gt-release a.dl:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--ink)}
+#gt-release a.dl:active{transform:translateY(5px);box-shadow:0 0 0 var(--ink)}
+#gt-release a.dl small{display:block;font-family:inherit;font-size:8px;opacity:.75}
+#gt-release a.ghost{display:inline-block;color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#gt-release .hmeta{font-size:.85rem;color:#fff;opacity:.85;margin:0}
+#gt-release .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 10px}
+#gt-release .fact{background:#fff;border:3px solid var(--ink);border-radius:6px;box-shadow:0 5px 0 rgba(22,35,58,.12);padding:14px 14px 12px}
+#gt-release .fact b{display:block;font-family:var(--px);font-weight:400;font-size:8px;line-height:1.6;color:var(--mut);margin:0 0 6px;letter-spacing:.04em}
+#gt-release .fact span{font-weight:700;font-size:.98rem}
+#gt-release .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:0 0 8px}
+#gt-release figure{margin:0;background:#fff;border:3px solid var(--ink);border-radius:6px;overflow:hidden;box-shadow:0 5px 0 rgba(22,35,58,.12)}
+#gt-release figure img{display:block;width:100%;height:auto;image-rendering:pixelated;border-bottom:3px solid var(--ink)}
+#gt-release figcaption{font-size:.85rem;padding:8px 12px;color:var(--mut)}
+#gt-release .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+#gt-release .card{background:#fff;border:3px solid var(--ink);border-radius:6px;box-shadow:0 5px 0 rgba(22,35,58,.12);padding:20px}
+#gt-release .card .ic{font-size:26px;line-height:1;display:block;margin:0 0 10px}
+#gt-release .card p:last-child{margin-bottom:0}
+#gt-release .tag{display:inline-block;font-family:var(--px);font-size:8px;line-height:1;background:var(--sky);color:var(--d);border:2px solid var(--d);border-radius:3px;padding:5px 6px;margin:0 0 10px}
+#gt-release .bars{background:#fff;border:3px solid var(--ink);border-radius:6px;box-shadow:0 5px 0 rgba(22,35,58,.12);padding:20px 22px 8px}
+#gt-release .bar{margin:0 0 16px}
+#gt-release .bar-top{display:flex;justify-content:space-between;gap:12px;font-weight:700;margin:0 0 6px}
+#gt-release .bar-top em{font-style:normal;font-family:var(--px);font-size:11px;color:var(--d)}
+#gt-release .track{height:18px;background:var(--soft);border:3px solid var(--ink);border-radius:4px;overflow:hidden}
+#gt-release .fill{height:100%;background:repeating-linear-gradient(90deg,var(--b) 0 12px,#3b86f0 12px 14px)}
+#gt-release .bar p{font-size:.88rem;color:var(--mut);margin:6px 0 0}
+#gt-release table{width:100%;border-collapse:collapse;background:#fff;border:3px solid var(--ink);border-radius:6px;overflow:hidden;font-size:.95rem}
+#gt-release th,#gt-release td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+#gt-release th{background:var(--sky);font-family:var(--px);font-weight:400;font-size:9px;letter-spacing:.04em}
+#gt-release tr:last-child td{border-bottom:0}
+#gt-release kbd{display:inline-block;font-family:var(--px);font-size:9px;line-height:1;background:#fff;border:2px solid var(--ink);border-bottom-width:4px;border-radius:4px;padding:5px 7px;margin:0 2px;white-space:nowrap}
+#gt-release ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+#gt-release ol.steps li{counter-increment:s;position:relative;padding:0 0 0 54px;margin:0 0 18px;min-height:38px}
+#gt-release ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;display:flex;align-items:center;justify-content:center;font-family:var(--px);font-size:12px;background:var(--y);border:3px solid var(--ink);border-radius:6px}
+#gt-release .note{background:var(--warn-soft);border:3px solid var(--ink);border-radius:6px;padding:14px 18px;margin:18px 0 0}
+#gt-release .note p:last-child{margin:0}
+#gt-release .rules{background:#fde9e6;border:3px solid var(--ink);border-radius:6px;padding:16px 20px;margin:24px 0 0}
+#gt-release .rules h3{margin:0 0 8px}
+#gt-release .rules ul{margin:0 0 .6em 1.2em}
+#gt-release .rules p:last-child{margin:0}
+#gt-release details{background:#fff;border:3px solid var(--ink);border-radius:6px;margin:0 0 12px}
+#gt-release summary{cursor:pointer;padding:13px 16px;font-weight:700;list-style:revert}
+#gt-release details div{padding:0 16px 14px}
+#gt-release .cta{text-align:center;background:var(--sky);border:3px dashed var(--d);border-radius:6px;padding:26px 20px;margin:40px 0 0}
+#gt-release .cta p{margin:0 0 16px}
+#gt-release .cta a.dl{align-items:center}
+#gt-release .pro{display:inline-flex;align-items:center;gap:7px;font-family:var(--px);font-size:8px;line-height:1;background:var(--y);color:var(--ink);border:2px solid var(--ink);border-radius:3px;padding:6px 8px;margin:0 0 12px}
+#gt-release a.dl.clean{background:var(--ok);color:#fff}
+#gt-release a.dl.clean small{opacity:.85}
+#gt-release .unlock{background:var(--warn-soft);border:3px solid var(--ink);border-radius:6px;box-shadow:0 5px 0 rgba(22,35,58,.12);padding:18px 20px;margin:18px 0 0}
+#gt-release .unlock p{margin:0 0 10px}
+#gt-release .unlock p:last-child{margin:0}
+#gt-release .unlock .px{font-size:9px;color:var(--mut);display:block;margin:0 0 8px;letter-spacing:.04em}
+#gt-release a.mini{display:inline-flex;align-items:center;gap:8px;background:var(--y);color:var(--ink);text-decoration:none;font-family:var(--px);font-size:10px;line-height:1.4;padding:12px 16px;border:3px solid var(--ink);border-radius:6px;box-shadow:0 4px 0 var(--ink);transition:transform .08s,box-shadow .08s}
+#gt-release a.mini:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}
+@media (max-width:680px){#gt-release{font-size:16px}#gt-release .hero{padding:22px 18px}#gt-release a.dl{width:100%;align-items:center;text-align:center}#gt-release th,#gt-release td{padding:9px 10px}#gt-release .bars{padding:16px 14px 4px}}
+</style>
+
+<section class="hero">
+  <p class="kicker">GAME TRANSLATE · SNES · ENGLISH PATCH v1.0</p>
+  <p class="htitle">Umi no Nushi Tsuri<br>English Translation</p>
+  <p class="hsub">Pack-In-Video's 1996 Super Famicom fishing RPG, playable in English from the family's kitchen to the last page of the Fishing Notes. The patch also makes the game quicker: text types faster, doors open sooner and every box is wide enough to read.</p>
+  [if_donator]<span class="pro">★ DONATOR · AD-FREE</span>[/if_donator]
+  <div class="btns">
+    <a class="dl[if_donator] clean[/if_donator]" href="[patch_url]" [patch_attrs]=""><span>⬇ [patch_label] v1.0</span><small>[patch_sub]</small></a>
+    <a class="ghost" href="/guides/umi-no-nushi-tsuri/">Complete walkthrough →</a>
+  </div>
+[if_free]<p class="hmeta" style="margin:0 0 6px"><span aria-hidden="true">☕</span> <a href="/support/" style="color:var(--y);font-weight:700;text-decoration:underline;text-underline-offset:3px">Skip the ad page for good</a> — one coffee, every patch, no expiry.</p>
+<p class="hmeta" style="margin:0 0 6px">First time downloading? <a href="/how-to-download/" style="color:#fff;font-weight:bold;text-decoration:underline">See how to get past the ad page →</a></p>[/if_free]
+  <p class="hmeta">Released December 23, 2026 · Needs your own clean Japanese ROM, Rev 1 (CRC32 C985F568)</p>
+</section>
+
+<div class="facts">
+  <div class="fact"><b>ORIGINAL TITLE</b><span>海のぬし釣り</span></div>
+  <div class="fact"><b>PLATFORM</b><span>Super Famicom / SNES</span></div>
+  <div class="fact"><b>RELEASED</b><span>1996 · Japan only</span></div>
+  <div class="fact"><b>SERIES</b><span>Nushi Tsuri (River King)</span></div>
+  <div class="fact"><b>PUBLISHER</b><span>Pack-In-Video</span></div>
+  <div class="fact"><b>GENRE</b><span>Fishing RPG</span></div>
+</div>
+
+<h2>About the game</h2>
+<p><strong>Umi no Nushi Tsuri</strong> (<em>Fishing for the Lord of the Sea</em>) is the ocean chapter of Pack-In-Video's Nushi Tsuri series, which later reached the West as <em>Legend of the River King</em>. It looks like a classic Super Famicom RPG, with towns, shops, experience points and turn-based battles. But the monsters are crabs, cats and sharks, and the bosses are fish.</p>
+<p>You pick one of four family members. Ichiro wants to land a four-meter blue marlin before his friend does. Mari hopes to meet the gentle ocean sunfish. Their mother needs a giant bluefin tuna for a recipe, and their father has received a challenge from a grouper. Each of them sails through <strong>seven areas</strong> with <strong>109 species</strong> to catch, from the pier in front of the house to lonely rocks in the open sea.</p>
+
+<h2>Screenshots</h2>
+<div class="shots">
+  <figure><img src="/wp-content/uploads/2026/12/umi-english-patch-title.png" width="512" height="448" loading="lazy" alt="Umi no Nushi Tsuri title screen with the English Start option"><figcaption>Original title logo, English menu</figcaption></figure>
+  <figure><img src="/wp-content/uploads/2026/12/umi-english-patch-dialogue.png" width="512" height="448" loading="lazy" alt="Ichiro and his friend Hiroki talking about the Lord of the Sea in English"><figcaption>Wide text box with proportional letters</figcaption></figure>
+  <figure><img src="/wp-content/uploads/2026/12/umi-english-patch-fishing.png" width="512" height="448" loading="lazy" alt="A black sea bream on the line under water"><figcaption>Fishing is the real battle</figcaption></figure>
+  <figure><img src="/wp-content/uploads/2026/12/umi-english-patch-battle.png" width="512" height="448" loading="lazy" alt="Battle with a calico cat on the pier with English commands"><figcaption>Animals fight back</figcaption></figure>
+  <figure><img src="/wp-content/uploads/2026/12/umi-english-patch-notes.png" width="512" height="448" loading="lazy" alt="Fishing Notes page for the Blackmouth in English"><figcaption>109 pages of Fishing Notes</figcaption></figure>
+  <figure><img src="/wp-content/uploads/2026/12/umi-english-patch-newspaper.png" width="512" height="448" loading="lazy" alt="Fishing News front page about whiting on the beach"><figcaption>Even the newspaper is translated</figcaption></figure>
+</div>
+
+<h2>What's translated</h2>
+<div class="bars">
+  <div class="bar"><div class="bar-top"><span>Story &amp; dialogue</span><em>100%</em></div><div class="track"><div class="fill" style="width:100%"></div></div><p>All 500 dialogue and message texts: four openings, five endings, every villager, shop, tournament and animal.</p></div>
+  <div class="bar"><div class="bar-top"><span>Menus &amp; interface</span><em>100%</em></div><div class="track"><div class="fill" style="width:100%"></div></div><p>Status, tackle, bait, items, shops, name entry with an English keyboard, and the family blackboard.</p></div>
+  <div class="bar"><div class="bar-top"><span>Fishing Notes</span><em>100%</em></div><div class="track"><div class="fill" style="width:100%"></div></div><p>All 109 species with name, habits and local dishes, plus the seven area maps.</p></div>
+  <div class="bar"><div class="bar-top"><span>Items &amp; names</span><em>100%</em></div><div class="track"><div class="fill" style="width:100%"></div></div><p>Every rod, hook, rig, lure, bait, tool, food and all 35 animals.</p></div>
+  <div class="bar"><div class="bar-top"><span>Graphics &amp; paper</span><em>100%</em></div><div class="track"><div class="fill" style="width:100%"></div></div><p>Fishing News, letters, the pirate's map, ranking boards, shop signs and stamps. The Japanese title logo stays as it was.</p></div>
+</div>
+
+<h2>New features</h2>
+<div class="grid2">
+  <div class="card"><span class="ic">💬</span><span class="tag">DIALOGUE</span><h3>Proportional text</h3><p>The original draws every letter at the same width. The patch uses a new text engine with letters of natural width, so full sentences fit and lines fill the box. Each press shows two new lines.</p></div>
+  <div class="card"><span class="ic">⏩</span><span class="tag">SPEED</span><h3>Faster text and doors</h3><p>Text types four times as fast as in the original, and eight letters per frame while you hold <kbd>A</kbd> or <kbd>B</kbd>. Entering houses, changing areas and casting load quicker too.</p></div>
+  <div class="card"><span class="ic">🪟</span><span class="tag">MENUS</span><h3>Rebuilt windows</h3><p>Menus, shops, the give-away screen and the Yes / No boxes were widened and lined up, so names like "Shore Rod No. 1 5.3 m" are written out.</p></div>
+  <div class="card"><span class="ic">📖</span><span class="tag">NOTES</span><h3>A readable field guide</h3><p>Every page of the Fishing Notes was rewritten to fit on one page without dropping information.</p></div>
+  <div class="card"><span class="ic">🔤</span><span class="tag">NAMES</span><h3>English keyboard</h3><p>Names can be up to <strong>8 letters</strong>, with capitals, small letters and numbers. The blackboard at home has its own English keyboard.</p></div>
+  <div class="card"><span class="ic">🤫</span><span class="tag">SECRET</span><h3>The secret name still works</h3><p>The Japanese game rewards one special name. The patch accepts it in English letters. The <a href="/guides/umi-no-nushi-tsuri/secrets/">secrets page</a> tells you which one.</p></div>
+</div>
+
+<h2>Controls worth knowing</h2>
+<table>
+  <thead><tr><th>WHERE</th><th>BUTTON</th><th>WHAT IT DOES</th></tr></thead>
+  <tbody>
+    <tr><td>Any text box</td><td>hold <kbd>A</kbd> or <kbd>B</kbd></td><td>Fast text</td></tr>
+    <tr><td>Fishing, when a fish is on the line</td><td>hold / release <kbd>A</kbd></td><td>Pull / let it run (as in the original)</td></tr>
+  </tbody>
+</table>
+
+<h2>How to patch</h2>
+<ol class="steps">
+  <li><strong>Get a clean Japanese ROM.</strong> You need your own dump of <em>Umi no Nushi Tsuri (Japan) (Rev 1)</em>: 2 MB, no copier header. Check it before patching:<br><code>CRC32 C985F568</code><br><code>SHA-1 6f01bee87737de87e756f75b7b05e9cedb63faf6</code><br>If the file is 2,097,664 bytes it has a 512-byte header; our online ROM Patcher removes it for you. We can't share ROMs, so please don't ask.</li>
+  <li><strong>Download and unzip the patch.</strong> Inside are <code>Umi no Nushi Tsuri (English) v1.0.ips</code>, a short README and a shortcut to our online ROM Patcher.</li>
+  <li><strong>Apply the IPS.</strong> The easiest way is our <a href="/tools/rom-patcher/">online ROM Patcher</a>, nothing to install: drag in your original Japanese .sfc file, then the .ips, and click <em>Apply patch</em>. On desktop you can also use Floating IPS (Flips).</li>
+  <li><strong>Check the result.</strong> The patched ROM is <strong>3 MB</strong> (it was expanded to fit the English text):<br><code>CRC32 18EAF46A</code><br><code>SHA-1 c97198a76476f3e598a0122a73fea559a0f42ca5</code></li>
+  <li><strong>Play.</strong> Tested in <strong>Snes9x</strong>. Other accurate emulators such as Mesen, bsnes and ares should run it as well, but we haven't tested them, or real hardware, yet. Tell us how it goes.</li>
+</ol>
+<div class="note"><p><strong>Coming from the Japanese version?</strong> Always patch a fresh copy of the clean Japanese ROM. A Japanese save file (.srm) loads, but names and blackboard messages written in kana will show wrong letters, so a new game is the better choice.</p></div>
+
+<h2>Known issues</h2>
+<ul>
+  <li>Long fish names are shortened on the small area maps in the Fishing Notes. The fish's own page shows the full name.</li>
+  <li>There is a short pause, under a second, when the music changes. It is shorter than in the original.</li>
+  <li>We viewed all five endings in an emulator, but nobody has finished a complete natural playthrough of this version yet. If something looks odd, please report it.</li>
+</ul>
+<p>Found a typo or a line that reads oddly? Leave a comment below with where it happened (a screenshot helps) and it'll be fixed.</p>
+
+<h2>Guides for this game</h2>
+<p>We also wrote a full English guide that uses the same names as the patch:</p>
+<ul>
+  <li><a href="/guides/umi-no-nushi-tsuri/complete-walkthrough/">Complete walkthrough</a>: every area with maps of all fishing spots, chests and tournaments</li>
+  <li><a href="/guides/umi-no-nushi-tsuri/fish-list/">Fish list</a>: all 109 species with bait, size and time of day</li>
+  <li><a href="/guides/umi-no-nushi-tsuri/animals/">Animal guide</a>: weak points of all 35 opponents</li>
+  <li><a href="/guides/umi-no-nushi-tsuri/secrets/">Secrets &amp; hidden mechanics</a></li>
+</ul>
+
+<h2>FAQ</h2>
+<details><summary>Is the translation complete?</summary><div><p>Yes. All 1,244 text entries are in English: story, menus, fish, items, newspapers, letters and shop signs. The Japanese title logo is kept on purpose.</p></div></details>
+<details><summary>Which version of the ROM do I need?</summary><div><p>Rev 1. The first Japanese release has a different CRC32, and the patch won't work on it. Compare your file with the CRC32 above.</p></div></details>
+<details><summary>Why is the patched ROM bigger than the original?</summary><div><p>The English text, the new font and unpacked graphics for faster loading need room, so the ROM grows from 2 MB to 3 MB.</p></div></details>
+<details><summary>Is this Legend of the River King?</summary><div><p>It is from the same series. <em>Legend of the River King</em> is the Western name of the river games. This one takes place at sea and was only released in Japan.</p></div></details>
+<details><summary>Can I upload the patch to another site?</summary><div><p>Not without permission. Please share the link to this page instead, so everyone gets the latest version. If you'd like to host or mirror it, email <a href="mailto:gametranslate.us@gmail.com">gametranslate.us@gmail.com</a>. Pre-patched ROMs must never be shared: the game itself still belongs to its original owners.</p></div></details>
+
+<h2>Sharing &amp; redistribution</h2>
+<div class="rules">
+  <h3>⚠️ Please don't re-upload this patch</h3>
+  <p>This patch took a lot of translation and ROM hacking. To keep one up-to-date, safe copy for everyone:</p>
+  <ul>
+    <li><strong>Do not upload the patch file</strong> (or a pre-patched ROM) to any other website, file host, forum, Discord server or ROM site <strong>without written permission</strong> from Game Translate.</li>
+    <li><strong>Do link to this page</strong> instead. Sharing the link is always welcome, and it means people get the latest version and the install guide.</li>
+    <li>Don't sell the patch, put it behind a paywall, or bundle it with ROMs, repro carts or any paid product.</li>
+    <li>Videos, streams and let's plays are welcome. A link back to this page in the description is appreciated.</li>
+  </ul>
+  <p>Want to host or mirror it, or include it in a collection? Just ask at <a href="mailto:gametranslate.us@gmail.com">gametranslate.us@gmail.com</a>. We usually say yes.</p>
+</div>
+
+<h2>Credits</h2>
+<p><strong>Translation, ROM hacking &amp; tools:</strong> belfallen (Game Translate)<br><strong>Original game:</strong> © 1996 Pack-In-Video<br><strong>Font:</strong> Fire Emblem style font by the Lil' Manster team</p>
+<p class="px" style="font-size:9px;color:#4f5b70">v1.0 · December 23, 2026 · first public release</p>
+
+<div class="cta">
+  [if_free]<p><strong>Enjoying Umi no Nushi Tsuri in English?</strong> This patch is free and always will be. If it let you finally play it, a coffee helps fund the next translation.</p>[/if_free]
+  [if_donator]<p><strong>Thanks for keeping this going.</strong> Your download comes straight from the server — no ad page, no waiting, on every patch here.</p>[/if_donator]
+  <a class="dl[if_donator] clean[/if_donator]" href="[patch_url]" [patch_attrs]=""><span>⬇ [patch_label] v1.0</span><small>[patch_sub]</small></a>
+[if_free]<p style="margin:14px 0 0;font-size:.9rem">Stuck on the ad page? <a href="/how-to-download/">Read the download guide</a>.</p>[/if_free]
+</div>
+</div>

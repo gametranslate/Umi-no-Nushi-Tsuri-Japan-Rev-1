@@ -1,0 +1,2 @@
+T072 | - | Your saved game has been lost.
+T073 | - | Please press a button. The game will be[n]initialized and started.

@@ -1,0 +1,624 @@
+id	scene	speaker	kind	ctx	dup_of	jp	en	note
+T000	menu		menu			誰が釣りに[n]出かけますか?		
+T001	menu		menu			誰の記録を[n]消しますか?		
+T002	menu		menu			[CD]の 記録を[n]消しますか?		
+T003	menu		menu			弟姉父母年齢才最初から始める		
+T004	menu		menu			一郎		
+T005	menu		menu			真理		
+T006	menu		menu			勝洋		
+T007	menu		menu			好江		
+T008	menu		menu			  はじめる  記録を消す		
+T009	menu		menu			はいいいえ		
+T013	menu		menu			釣果最長釣率利用生活		
+T014	menu		menu			釣りノートもくじ防波堤砂浜磯沿岸沖島外洋離島		
+T015	place		location			防波堤		
+T016	place		location			 砂浜		
+T017	place		location			  磯		
+T018	place		location			 沿岸		
+T019	place		location			 沖島		
+T020	place		location			 外洋		
+T021	place		location			 離島		
+T022	menu		menu			順位名前記録		
+T023	records		menu			  クロダイ大会		
+T024	records		menu			  シロギス大会		
+T025	records		menu			  メジナの記録		
+T026	records		menu			 イカ釣りの記録		
+T027	records		menu			   スズキ大会		
+T028	records		menu			   カジキ大会		
+T029	records		menu			   クエの記録		
+T030	names		name			弘樹		
+T031	names		name			三平		
+T032	names		name			義平		
+T033	names		name			富蔵		
+T034	names		name			寿次		
+T035	names		name			七郎		
+T036	names		name			音吉		
+T037	names		name			忠吉		
+T038	names		name			小次郎		
+T039	names		name			大五郎		
+T040	names		name			弥吉		
+T041	names		name			東作		
+T042	names		name			安太郎		
+T043	names		name			団次		
+T044	names		name			拓助		
+T045	names		name			銀之助		
+T046	names		name			民次郎		
+T047	names		name			聰次郎		
+T048	names		name			信吉郎		
+T049	names		name			波介		
+T050	names		name			貞次郎		
+T051	names		name			春吉		
+T052	names		name			小梅		
+T053	names		name			富士太郎		
+T054	names		name			時貞		
+T055	names		name			喜太郎		
+T056	names		name			忠治		
+T057	names		name			金太郎		
+T058	names		name			春雄		
+T059	names		name			菊次		
+T060	names		name			英樹		
+T061	names		name			長生		
+T062	letters		letter			海野町  波野港		
+T063	letters		letter			前略 この度は、海のぬし釣り[n]を最後まで 遊んでいただき[n]ありがとうございます。[n]海を愛する人は 私の友達。[n]大好きです。    かしこ		
+T064	letters		letter			大海原  龍宮城		
+T065	letters		letter			乙姫		
+T066	letters		letter			           感謝状[n]いつも 私たちをかわいがって[n]くれて ありがとう。[n]これからも なかよくして[n]くださいね。    動物組合		
+T067	letters		letter			海野町  愛の浜		
+T068	letters		letter			ウミガメ		
+T069	letters		letter			       優良釣師認定証[n]釣師としての マナーを守り[n]我々を見事だまし 釣り上げる[n]貴方の技術を評価し 優良釣師[n]と認定します。   魚類組合		
+T070	letters		letter			大海原  沖の底		
+T071	letters		letter			イシダイ		
+T072	system		dialogue			記録していたゲームが[n]消えてしまいました。		
+T073	system		dialogue			ボタンを押して下さい。[n]ゲームを初期化して[n]はじめます。		
+T074	menu		menu			家族の伝言板		
+T078	menu		menu			決定		
+T079	menu		menu			改行		
+T080	newspaper		news			[D8]大会[n]5尾合計[DA]㎝		
+T081	newspaper		news			大会本部で検査の結果、[CD][n]選手が2位に[DA]㎝の差をつけ[n]見事、トップにおどり出た。		
+T082	newspaper		news			シロギス[n]数釣り[DA]尾		
+T083	newspaper		news			町長杯争奪シロギス数釣り大会が[n]開催され、[CD]さんが[DA]尾[n]釣り上げて町長杯を手中にした。		
+T084	newspaper		news			カジキ大会[n]最高記録[DA]㎝		
+T085	newspaper		news			[CD]さんが、壮絶なバトルの[n]結果[DA]㎝のカジキを釣り上げた。[n][D3]のサオを使用。		
+T086	newspaper		news			[D8][n]新記録[DA]㎝		
+T087	newspaper		news			[CD]氏が[DA]㎝のメジナを[n]上げた。ポイントは[DB]。[n]大物に大喜びで ハイポーズ。		
+T088	newspaper		news			[CD]氏が[DA]㎝のモロコを[n]上げた。ポイントは[DB]。[n]ガツンとヒット。大物にびっくり。		
+T089	newspaper		news			イカ釣り[n]記録更新[DA]尾		
+T090	newspaper		news			イカ釣り好調。入れ掛かりで乗り[n]まくり、[CD]さんは最高記録[n]の[DA]尾を釣り上げた。		
+T098	newspaper		news			[DB][n][D8]好調		
+T099	newspaper		news			[DB][n][D8]堪能		
+T100	newspaper		news			[DB][n][D8]順調		
+T101	newspaper		news			[DB][n][D8]		
+T102	newspaper		news			ユラユラ落ちる仕掛けが食い気を[n]誘う。底についたら、軽く竿を[n]フワァとあおって、また沈める。		
+T104	newspaper		news			ミャク釣りでは、オモリを底に[n]つけ、トントントンと仕掛けを[n]動かしては止め、アナゴを誘う。		
+T106	newspaper		news			岩礁の穴や、ブロックの間に潜み[n]目の前のエサに食いつく。穴に[n]潜る前に、すばやくぬき上げる。		
+T108	newspaper		news			ベタ底を釣るので、水深を測り[n]ウキ下を調節する。コマセを入れ、[n]仕掛けをその中に投入する。		
+T110	newspaper		news			表層近くを、回遊する魚なので、[n]コマセをまいて、サヨリを近く[n]まで寄せて釣る。エサはオキアミ。		
+T112	newspaper		news			防波堤でポピュラーな釣り。[n]アジ、サバ。それでいて味がいい。[n]数釣りも楽しめる人気魚。		
+T114	newspaper		news			波の静かな、ナギの日にメバル[n]は活動する。夕まずめから夜に[n]よく釣れる。別名「春告魚」		
+T116	newspaper		news			鋭い歯を持つ、獰猛な魚。エサに[n]生きたアジ、サバを使う。ハリスは[n]切られない為にワイヤーを使う。		
+T118	newspaper		news			潮と潮がぶつかるところ、潮通し[n]がよいところがポイント。冬場の[n]人気魚、酒の肴にピッタリ。		
+T120	newspaper		news			砂浜で豪快に投げる釣り。砂地に[n]できる、ヨブに沿ってシロギスは[n]泳ぎまわる。ヨブがポイント。		
+T122	newspaper		news			海のルアーフィッシング。[n]ロッドワークは必要ない。同じ[n]スピードでリトリーブしよう。		
+T124	newspaper		news			夜行性の魚だが、海が濁ったり[n]すると、日中でもよく釣れる。[n]ヨブやカケアガリがポイント。		
+T126	newspaper		news			ビギナーにおすすめのハゼ釣り。[n]ウロコを取って、頭を落とし[n]背開きにして、テンプラにする。		
+T128	newspaper		news			投げ込んだら、ときどき引いて[n]掛かっているか見る。重みを感じ[n]たら大きくあわせ、素早く巻く。		
+T130	newspaper		news			シロギスと同じようなところで[n]釣れる。仕掛けが底をはうと[n]メゴチばかり釣れる。		
+T132	newspaper		news			イカの切り身を、カニ網に縛り[n]つけ投げる。カニの足が網に[n]からみつき外れなくなる。		
+T134	newspaper		news			磯で家族で楽しむ釣り。海藻の多[n]い、海底が変化しているところ[n]がポイント。コマセで寄せる。		
+T136	newspaper		news			メジナ好食い。他外道多数大釣り。[n]女性にも釣れちゃう食いっぷり。[n]抜群の引き味が、楽しめる。		
+T138	newspaper		news			色のきれいなヒョウキン者。特に[n]冬場は美味の人気魚。起伏が激し[n]く海藻が多いところがポイント。		
+T140	newspaper		news			磯の王者、イシダイ。大物を求め[n]釣り人が荒磯にいどむ。潮表が[n]絶好のポイント。磯のヘチ際。		
+T142	newspaper		news			岩礁帯の底近くにすみ、サザエ、[n]フジツボ、トコブシ、カニなどを、[n]クチバシの様な歯で噛み砕く。		
+T144	newspaper		news			カワハギは底近くの、岩礁帯や[n]海藻の多いところがポイント。[n]エサ取り名人、アワセが難しい。		
+T146	newspaper		news			小さな口でエサを噛み切る、エサ[n]取り名人。背ビレや尻ビレに毒が[n]あるから注意。引きは抜群。		
+T148	newspaper		news			群れに当たれば数釣りが、楽しめ[n]る。晴れの日は食いが悪い。曇りか[n]小雨、夜釣りに向いている。		
+T150	newspaper		news			魚料理でおなじみのアマダイ釣り[n]起伏の多い釣り場なので、タナを[n]ときどき とりなおすこと。		
+T152	newspaper		news			ファン待望!冬の使者。ヤリイカ[n]底近くで、段をつけるように[n]しゃくり上げ20ｍまで探る。		
+T154	newspaper		news			底すれすれをエサが流れるように[n]する。コチがクックッときたら[n]食い込ませ、大きくあわせる。		
+T156	newspaper		news			グルメの憧れ「ヒラメの縁側」[n]早あわせは禁物。アタリがきても[n]じっと我慢。相手が引き込むまで。		
+T158	newspaper		news			チダイの大物を釣らせますよ![n]タナで寄せエサを軽くひと振り。[n]誘いはサオをゆっくりあおる。		
+T160	newspaper		news			マダイ本番突入。仕掛けが底に[n]ついたら、糸ふけを取る。誘いは[n]サオを立て、仕掛けを動かす。		
+T162	newspaper		news			深場の釣り。キンメダイ。[n]深紅の魚体が深海から次々と[n]上がってくる。鍋、刺し身よし。		
+T164	newspaper		news			引き味豪快。海のスプリンター。[n]オキアミで狙うもよし、生きエサ[n]ルアー釣りでもよし。刺し身極上。		
+T166	newspaper		news			アコウダイ、良型オンパレード。[n]深場の岩礁帯のカケアガリが[n]ポイント。起伏にあわせて底立ち。		
+T168	newspaper		news			大型なら、深場を狙え。[n]海底の起伏にあわせて、底立ちを[n]する。岩礁帯の底層がポイント。		
+T170	newspaper		news			ルアー釣り、ゲーム・フィッシュ[n]人気急上昇。ルアーはナブラの[n]端を狙い、ハイスピードで巻く。		
+T172	newspaper		news			スポーツフィッシング人気急上昇[n]日本沿岸でも200キロ以上の[n]大物が上がっている。		
+T174	newspaper		news			コマセで群れを集めて、付けエサ[n]をその中に投入する。魚を散らさ[n]なければ、数釣りも楽しめる。		
+T176	newspaper		news			ヒラマサ元気!海のスプリンター[n]サオ先がググと突き刺さる。この[n]アタリがたまらない。味も一級品		
+T178	newspaper		news			高級魚、シマアジ。コマセの中に[n]仕掛けを入れ、海底をはわせる[n]ようにする。何といっても刺し身。		
+T180	newspaper		news			ブリ好調持続。寒ブリの食味は[n]最高。刺し身、ブリの照り焼き。[n]アタリは一気にグウッと引き込む		
+T182	place		location		T015	防波堤		
+T183	place		location			砂浜		
+T184	place		location			磯		
+T185	place		location			沿岸		
+T186	place		location			沖島		
+T187	place		location			外洋		
+T188	place		location			離島		
+T189	dialog		dialogue			[CD]は[n]釣りを始めた。		
+T190	dialog		dialogue			[CD]は[n]釣りを止めた。		
+T191	dialog		dialogue			ここでは 釣れない。		
+T192	dialog		dialogue			コマセを まかないと[n]釣れない。		
+T193	dialog		dialogue			泳いでいるときは[n]釣りができない。		
+T194	dialog		dialogue			ここでは釣りができない。		
+T195	dialog		dialogue			サオを選んでいない。		
+T196	dialog		dialogue			ウキを選んでいない。		
+T197	dialog		dialogue			ハリを選んでいない。		
+T198	dialog		dialogue			オモリを選んでいない。		
+T199	dialog		dialogue			ルアーがついていない。		
+T200	dialog		dialogue			ギジバリがついていない。		
+T201	dialog		dialogue			シカケがついていない。		
+T202	dialog		dialogue			エサがついていない。		
+T203	dialog		dialogue			磯アミがいっぱいで[n]釣りができない。		
+T204	dialog		dialogue			クーラーがいっぱいで[n]釣りができない。		
+T205	dialog		dialogue			陸では 船釣りができない。		
+T206	dialog		dialogue			クルーザーでないと[n]トローリングができない。		
+T207	dialog		dialogue			[D5]を食べた。		
+T208	dialog		dialogue			体力が [DA]回復した。		
+T209	dialog		dialogue			最大体力まで[n]あと [DA]です。		
+T210	dialog		dialogue			体力が、全部回復した。		
+T211	dialog		dialogue			これ以上食べきれない。		
+T212	dialog		dialogue			[D8]を[n]焼いてたべた。		
+T213	dialog		dialogue			食べ物を持っていない。		
+T214	dialog		dialogue			[D8]の毒で[n]力つきてしまった。		
+T215	dialog		dialogue			泳いでいるときは[n]食事ができない。		
+T216	dialog		dialogue			[D5]を飲んだ。		
+T217	dialog		dialogue			空の水筒です。		
+T218	dialog		dialogue			ゴクゴクゴク・・・[n]おいしー		
+T219	dialog		dialogue			パクパクパク・・・[n]おいしー		
+T220	dialog		dialogue			[D6]は[n]ここでは使えない。		
+T221	dialog		dialogue			今は使えない。		
+T222	dialog		dialogue			カヌーを水に浮かべた。		
+T223	dialog		dialogue			[CE]を[n][DA]匹見つけた。		
+T224	dialog		dialogue			[CE]を[n][DA]コ見つけた。		
+T225	dialog		dialogue			何も見つからない。		
+T226	dialog		dialogue			カヌーは今使っている。		
+T227	dialog		dialogue			磁石の針が [D7]を指した。		
+T228	dialog		dialogue			針が動かなくなった。		
+T229	dialog		dialogue			[D5]を見つけた。		
+T230	dialog		dialogue			道具を持っていない。		
+T231	dialog		dialogue			泳いでいるときは[n]道具を使えない。		
+T232	dialog		dialogue			ここでは、カヌーを水に[n]浮かべられない。		
+T233	dialog		dialogue			泳いでいるときは[n]カヌーに乗れない。		
+T234	dialog		dialogue			[CE]を見つけたが[n]これ以上 持てません。		
+T235	dialog		dialogue			東		
+T236	dialog		dialogue			西		
+T237	dialog		dialogue			南		
+T238	dialog		dialogue			北		
+T239	dialog		dialogue			音楽を ステレオに[n]しました。		
+T240	dialog		dialogue			音楽を モノラルに[n]しました。		
+T241	dialog		dialogue			救命胴衣です。[n]海に落ちても 大丈夫。		
+T242	dialog		dialogue			磯タビです。磯場で[n]すべらず 転ばない。		
+T243	dialog		dialogue			皮手袋です。魚のトゲや[n]岩でけがをしないように。		
+T244	dialog		dialogue			ヘッドライトです。[n]夜釣りに 必要です。		
+T245	dialog		dialogue			ギャフです。大きな魚を[n]引き上げます。		
+T246	dialog		dialogue			クジラのヒゲです。[n]バネのような弾力です。		
+T247	dialog		dialogue			宝箱の カギです。		
+T248	dialog		dialogue			[D6]を[n]手に入れた。		
+T249	dialog		dialogue			[D6]です。		
+T250	dialog		dialogue			潮に流されて 遭難して[n]しまいますよ。		
+T251	dialog		dialogue			泳いでいるときは[n]磯アミの中を見られない。		
+T252	dialog		dialogue			泳いでいるときは[n]クーラーを見られない。		
+T253	dialog		dialogue			お泊まりには お金を[n][DA]円 いただきますが		
+T254	dialog		dialogue			どうぞ ごゆっくり。		
+T255	dialog		dialogue			それは 残念ですね。		
+T256	dialog		dialogue			この度は ありがとう[n]ございました。		
+T257	dialog		dialogue			お金がないのか![n]しょうがないねえ!		
+T258	dialog		dialogue			よろしいですか?		
+T259	dialog		dialogue			お客さん、朝ですよ。[n]起きてください。		
+T260	dialog		dialogue			いらっしゃいませ![n]何を、お探しですか?		
+T261	dialog		dialogue			どれに しましょうか?		
+T262	dialog		dialogue			これ以上 持つことは[n]できません。		
+T263	dialog		dialogue			クーラーは 今持っている[n]じゃないですか!		
+T264	dialog		dialogue			今持っているクーラー[n]よりも 小さいですよ。		
+T265	dialog		dialogue			[D6]はすでに[n]持っていますよ。		
+T266	dialog		dialogue			ハリは それ以上[n]持てません。		
+T267	dialog		dialogue			コマセは それ以上[n]持てません。		
+T268	dialog		dialogue			ほかに ございませんか?		
+T269	dialog		dialogue			お金が 足らないけれど。		
+T270	dialog		dialogue			1本だけだぞ![n]大事に使えよ。		
+T271	dialog		dialogue			[DA]円 いただきますが[n]よろしいですか?		
+T272	dialog		dialogue			これと同じ ルアーを[n]すでに 持っていますよ。		
+T273	dialog		dialogue			これと同じ ギジバリを[n]すでに 持っていますよ。		
+T274	dialog		dialogue			[D1]は9本以上[n]持てません。		
+T275	dialog		dialogue			[D2]は[n]すでに 持っていますよ。		
+T276	dialog		dialogue			[D3][n]は 持っていますよ。		
+T277	dialog		dialogue			いらっしゃいませ![n]わたしの 竿は最高だよ。		
+T278	dialog		dialogue			[CE]は9個以上[n]持てません。		
+T279	dialog		dialogue			[D1]は[n]すでに 持っていますよ。		
+T280	dialog		dialogue			お金がないのか。[n]しょうがないねえ!		
+T281	dialog		dialogue			何をあげますか?		
+T282	dialog		dialogue			ありがとう。		
+T283	dialog		dialogue			大切に使ってよ。		
+T284	dialog		dialogue			大切に使ってね。		
+T285	dialog		dialogue			大切に使うのよ。		
+T286	dialog		dialogue			大切に使うんだぞ。		
+T287	dialog		dialogue			これはあげられない。		
+T288	dialog		dialogue			これ以上 持つことは[n]できないようです。		
+T289	dialog		dialogue			同じ物を すでに[n]持っているようです。		
+T290	dialog		dialogue			[D3][n]を あげますか?		
+T291	dialog		dialogue			[CF][n]を あげますか?		
+T292	dialog		dialogue			[D2]を[n]あげますか?		
+T293	dialog		dialogue			あげられる サオを[n]持っていません。		
+T294	dialog		dialogue			ルアーを持っていません。		
+T295	dialog		dialogue			ウキ・アミ・カゴを[n]持っていません。		
+T296	dialog		dialogue			釣れているじゃないか![n]磯アミの中の 魚全部で		
+T297	dialog		dialogue			[DA]円 になるけど[n]売ってくれるかい?		
+T298	dialog		dialogue			ありがとうございました。		
+T299	dialog		dialogue			それは 残念だなあ!		
+T300	dialog		dialogue			魚が 釣れていない[n]ようですけれど!		
+T301	dialog		dialogue			お祝いに アンコウ鍋を[n]みんなで 食べましょう。		
+T302	dialog		dialogue			クロマグロのカブト焼きを[n]早く家族に 食べさせて[n]あげてください。		
+T303	dialog		dialogue			釣れているじゃないか![n]クーラーの 魚全部で		
+T304	dialog		dialogue			だめだめ 救命胴衣が[n]なくちゃ。[n]船から落ちたら大変だぞ。		
+T305	dialog		dialogue			船賃は[DA]円です。[n]船に乗るかい。		
+T306	dialog		dialogue			それは 残念だな。		
+T307	dialog		dialogue			出港しますよ。[n]船から落ちないようにね。		
+T308	dialog		dialogue			お金がないのか。[n]しょうがないねえ![n]乗った乗った 出港するぞ。		
+T309	dialog		dialogue			お金が無くて 釣り船を[n]売ってしまったんだ。		
+T310	dialog		dialogue			この船は 沿岸までしか[n]出られないんだ。[n]イカ釣りでも どうだい。		
+T311	dialog		dialogue			りっぱな 釣り船だろ。[n]やっと 買えたんだ。		
+T312	dialog		dialogue			クルーザーを[n]売ってしまったんだ。		
+T313	dialog		dialogue			この釣り船で 外洋に[n]釣りに出かけられるよ。[n]キンメダイが 面白いぞ。		
+T314	dialog		dialogue			あこがれの クルーザーを[n]ついに 手に入れたぞ。		
+T315	dialog		dialogue			トローリングで カジキに[n]挑戦できるよ。		
+T316	dialog		dialogue			[D9]が[n]現われた!		
+T317	dialog		dialogue			食べ物は 残っていない。		
+T318	dialog		dialogue			どうする?		
+T319	dialog		dialogue			  力一杯 踏みつけた!		
+T320	dialog		dialogue			  力一杯 石を投げた!		
+T321	dialog		dialogue			  力一杯 ぶんなぐった!		
+T322	dialog		dialogue			  力一杯 銛でついた!		
+T323	dialog		dialogue			  力一杯 立ち向かった!		
+T324	dialog		dialogue			  必死に 逃げた!		
+T325	dialog		dialogue			[D9]の反撃!		
+T326	dialog		dialogue			[D9]の攻撃!		
+T327	dialog		dialogue			[D9]が 打ち寄せた!		
+T328	dialog		dialogue			[D9]を 倒した。		
+T329	dialog		dialogue			[D9]が おさまった。		
+T330	dialog		dialogue			[D9]に[n]捕まった。		
+T331	dialog		dialogue			[D9]は[n]追って来なかった。		
+T332	dialog		dialogue			[D9]に[n]やられてしまった。		
+T333	dialog		dialogue			[D9]に[n]のまれてしまった。		
+T334	dialog		dialogue			[DA]ポイントの[n]ダメージを受けた。		
+T335	dialog		dialogue			[DA]ポイントの[n]ダメージを与えた。		
+T336	dialog		dialogue			最大体力が 一つふえて[n][DA]になった。		
+T337	dialog		dialogue			[DA]ポイント 力をつけた。		
+T338	dialog		dialogue			かわされて しまった。		
+T339	dialog		dialogue			寄せエサを 持っていた。		
+T340	dialog		dialogue			はりを1本 持っていた。		
+T341	dialog		dialogue			[D8]を[n]1匹 盗まれた。		
+T342	dialog		dialogue			[CD]は[n]力を 使い果たした。		
+T343	dialog		dialogue			[D5]を あげた。		
+T344	dialog		dialogue			[D8]を[n]あげた。		
+T345	dialog		dialogue			[D9]は 歓んで[n]口にくわえて[n]行ってしまった。[n][DA]ポイント[n]なかよしに なった。		
+T346	dialog		dialogue			[D9]は[n]よろこんで 食べた。[n][DA]ポイント[n]なかよしに なった。		
+T347	dialog		dialogue			何か食べないと[n]力つきて しまいます。		
+T348	dialog		dialogue			泳ぎ 疲れて[n]力つきて しまった。		
+T349	dialog		dialogue			漕ぎ 疲れて[n]力つきて しまった。		
+T350	dialog		dialogue			[D9]は 歓んで[n]口にくわえて[n]行ってしまった。[n]大のなかよしに なった。		
+T351	dialog		dialogue			[D9]は[n]よろこんで 食べた。[n]大のなかよしに なった。		
+T352	dialog		dialogue			[D9]は[n]かわいい目で 見ていた。		
+T353	dialog		dialogue			[D9]は[n][D8]を食べると[n]突然 ばったり[n]倒れてしまった。		
+T354	dialog		dialogue			[D9]は[n]餌づけできない。		
+T355	dialog		dialogue			魚は 残っていない。		
+T356	dialog		dialogue			[D9]の[n]攻撃を かわした。		
+T357	dialog		dialogue			[D8]5尾の[n]体長の合計を競う[n]大会です。[n]参加料[DA]円です。[n]優勝賞金は 2000円[n]計量した魚は放流します。[n]がんばって5尾まとめて[n]釣って来てください。		
+T358	dialog		dialogue			釣れていますね。[n]大会参加料[DA]円で[n]計量しますか?		
+T359	dialog		dialogue			[DA]尾で[D4]㎝です。		
+T360	dialog		dialogue			現在[DA]位です。[n]おめでとうございます。		
+T361	dialog		dialogue			前回の記録のほうが[n]よいので登録しません。[n]また がんばって下さい。		
+T362	dialog		dialogue			お金がないのか![n]しょうがねえなあ!		
+T363	dialog		dialogue		T255	それは 残念ですね。		
+T364	dialog		dialogue			おめでとうございます。[n]賞金として 2000円[n]が贈られます。		
+T365	dialog		dialogue			現在、ランキングの[n]トップに立ちました!		
+T366	dialog		dialogue		T365	現在、ランキングの[n]トップに立ちました!		
+T367	dialog		dialogue		T365	現在、ランキングの[n]トップに立ちました!		
+T368	dialog		dialogue		T365	現在、ランキングの[n]トップに立ちました!		
+T369	dialog		dialogue		T365	現在、ランキングの[n]トップに立ちました!		
+T370	dialog		dialogue		T365	現在、ランキングの[n]トップに立ちました!		
+T371	dialog		dialogue		T365	現在、ランキングの[n]トップに立ちました!		
+T372	dialog		dialogue		T365	現在、ランキングの[n]トップに立ちました!		
+T373	dialog		dialogue		T029	   クエの記録		
+T374	dialog		dialogue			[D8]の釣り上げ数を[n]競う大会です。[n]参加料[DA]円です。[n]優勝賞金は 2000円[n]数えた魚は 頂きます。[n]がんばって 釣って来て[n]ください。		
+T375	dialog		dialogue			釣れていますね。[n]大会参加料[DA]円で[n]シロギスを数えますか?		
+T376	dialog		dialogue			全部で[D4]尾です。		
+T377	dialog		dialogue			カジキの大きさを[n]競う大会です。[n]参加料[DA]円です。[n]優勝賞金は 3000円[n]計測した魚は 頂きます。[n]がんばって 釣って来て[n]ください。		
+T378	dialog		dialogue			釣れていますね。[n]大会参加料[DA]円で[n]カジキを計測します?		
+T379	dialog		dialogue			全長[D4]㎝です。		
+T380	dialog		dialogue			いままでのを合計すると[n]全部で[D4]尾になります。		
+T381	dialog		dialogue			おめでとうございます。[n]賞金として 3000円[n]が贈られます。		
+T382	dialog		dialogue			何も 入っていない。		
+T383	dialog		dialogue			宝箱を 開けた。[n][D2]が[n]入っていた。		
+T384	dialog		dialogue			宝箱を 開けた。[n][D5]が 入っていた。		
+T385	dialog		dialogue			宝箱を 開けた。[n][D3]が[n]入っていた。		
+T386	dialog		dialogue			確かに 記憶しました。		
+T387	dialog		dialogue			お地蔵さまに[n]何をお供えしますか?		
+T388	dialog		dialogue			[D5]を[n]お供えしました。		
+T389	dialog		dialogue			宝箱に カギが[n]かかっている。		
+T390	dialog		dialogue			[CE][n]にした。		
+T391	dialog		dialogue			[CE][n]は、ついている。		
+T392	dialog		dialogue			針が無いので、エサを[n]つけられない。		
+T393	dialog		dialogue			[CF][n]にした。		
+T394	dialog		dialogue			エサが無い。		
+T395	dialog		dialogue			ルアーを持っていない。		
+T396	dialog		dialogue			この針にはエサが大きくて[n]つけられない。		
+T397	dialog		dialogue			この針にはエサが小さくて[n]つけられない。		
+T398	dialog		dialogue			釣った[D8]を[n]生きエサにした。		
+T399	dialog		dialogue			ギジバリを持っていない。		
+T400	dialog		dialogue			[D1]を[n]つけた。		
+T401	dialog		dialogue			[D2]を[n]つけた。		
+T402	dialog		dialogue			[D3][n]に 持ちかえた。		
+T403	dialog		dialogue			ハリを選んでください。		
+T404	dialog		dialogue			ウキを選んでください。		
+T405	dialog		dialogue			サオを選んでください。		
+T406	dialog		dialogue			オモリを選んでください。		
+T407	dialog		dialogue			ルアーを選んでください。		
+T408	dialog		dialogue			ギジバリを選んでください。		
+T409	dialog		dialogue			ハリは、残っていない。		
+T410	dialog		dialogue			ウキを持っていない。		
+T411	dialog		dialogue			サオを持っていない。		
+T412	dialog		dialogue			オモリを持っていない。		
+T413	dialog		dialogue			カゴを持っていない。		
+T414	dialog		dialogue			ビシを持っていない。		
+T415	dialog		dialogue			ウキづりを[n]することにした。		
+T416	dialog		dialogue			泳がせづりを[n]することにした。		
+T417	dialog		dialogue			ルアーづりを[n]することにした。		
+T418	dialog		dialogue			夜づりを[n]することにした。		
+T419	dialog		dialogue			投げ込みづりを[n]することにした。		
+T420	dialog		dialogue			コマセを まいた。		
+T421	dialog		dialogue			さっき まいたのでまだ[n]まく必要がありません。		
+T422	dialog		dialogue			水際で、コマセを[n]まきましょう。		
+T423	dialog		dialogue			泳いでいるときは[n]選べない。		
+T424	dialog		dialogue			この釣り方では、[n]つかえません。		
+T425	dialog		dialogue			ミャクづりを[n]することにした。		
+T426	dialog		dialogue			フカセづりを[n]することにした。		
+T427	dialog		dialogue			ヘチづりを[n]することにした。		
+T428	dialog		dialogue			サビキづりを[n]することにした。		
+T429	dialog		dialogue			カゴづりを[n]することにした。		
+T430	dialog		dialogue			投げづりを[n]することにした。		
+T431	dialog		dialogue			ビシづりを[n]することにした。		
+T432	dialog		dialogue			イカづりを[n]することにした。		
+T433	dialog		dialogue			タコづりを[n]することにした。		
+T434	dialog		dialogue			カニづりを[n]することにした。		
+T435	dialog		dialogue			トローリングを[n]することにした。		
+T436	dialog		dialogue			[D2]は[n]つけれない。		
+T437	dialog		dialogue			[D2]は[n]すでについている。		
+T438	dialog		dialogue			[D1]は[n]すでについている。		
+T439	dialog		dialogue			[D1]は[n]つけれない。		
+T440	dialog		dialogue			[D8]を[n]釣り上げた。[n]大きさは [DA]㎝。		
+T441	dialog		dialogue			ハリが盗られてしまった。[n][D8]に[n]逃げられた。[n][DA]ポイントの[n]ダメージを受けた。		
+T442	dialog		dialogue			[CD]は、力を[n]使い果たした。		
+T443	dialog		dialogue			[D8]に[n]逃げられた。[n]エサが盗られてしまった。		
+T444	dialog		dialogue			[D8]の[n]若魚を 釣り上げた。[n]大きさは [DA]㎝。		
+T445	dialog		dialogue			[D8]は[n]元気良く 泳いで行った。		
+T446	dialog		dialogue			[D8]を[n]釣り上げた。[n]大きさは [DA]㎝。[n][D8]の[n]最高記録だ。		
+T447	dialog		dialogue			磯アミがいっぱいに[n]なってしまった。		
+T448	dialog		dialogue			クーラーがいっぱいに[n]なってしまった。		
+T449	dialog		dialogue			ルアーが盗られた。[n][D8]に[n]逃げられた。[n][DA]ポイントの[n]ダメージを受けた。		
+T450	dialog		dialogue			ギジバリが盗られた。[n][D8]に[n]逃げられた。[n][DA]ポイントの[n]ダメージを受けた。		
+T451	dialog		dialogue			シカケが盗られた。[n][D8]に[n]逃げられた。[n][DA]ポイントの[n]ダメージを受けた。		
+T452	dialog		dialogue			[D8]に[n]逃げられた。		
+T453	dialog		dialogue			[D8]を釣り上げた。[n]経験値 [DA] 獲得。		
+T454	dialog		dialogue			[D8]を釣り上げた。[n]経験値 [DA] 獲得。[n]最大体力が 一つふえて[n][D4]になった。		
+T455	dialog		dialogue			生きエサが[n]死んでしまった。		
+T456	dialog		dialogue			生きエサに 逃げられた。[n][DA]ポイントの[n]ダメージを受けた。		
+T457	dialog		dialogue			シカケが こわれて[n]しまった。		
+T458	dialog		dialogue			ルアーが こわれて[n]しまった。		
+T459	dialog		dialogue			ギジバリが こわれて[n]しまった。		
+T460	dialog		dialogue			ハリが だめになって[n]しまった。		
+T461	dialog		dialogue			手に けがをした。[n][DA]ポイントの[n]ダメージを受けた。		
+T462	dialog		dialogue			[CE]		
+T463	dialog		dialogue			[CF]		
+T464	dialog		dialogue			[D1]		
+T465	dialog		dialogue			[D2]		
+T466	dialog		dialogue			[D3]		
+T467	dialog		dialogue			[D5]		
+T468	dialog		dialogue			[D8]		
+T469	dialog		dialogue			朝、太陽が 水平線の[n]向こうから 顔を出し[n]海面に 黄金色の[n]光の絨毯を しきつめる。[n]潮が 夜のうちに 砂浜の[n]足跡を 洗い流している。[n]波が 体当たりをして[n]砕け散り すべてを[n]飲み込もうとする。[n]一方 海の中では多くの[n]種類の魚が 元気よく[n]泳ぎまわっている。		
+T470	dialog		dialogue			ある日のこと[n][CD]の家に 友達の[n]弘樹くんがやって来て・・		
+T471	dialog		dialogue			おーい [CD]!		
+T472	dialog		dialogue			よう 弘樹![n]釣りのさそいに来たのか?		
+T473	dialog		dialogue			俺らぁこれから 海のぬし[n]を釣りに 出かけるんだ。		
+T474	dialog		dialogue			海のぬし?		
+T475	dialog		dialogue			海のぬしは[n]体長4メートル もある[n]クロカジキ という魚で[n]誰も 釣り上げる事が[n]できないんだ。[n]俺らぁ 絶対釣り上げる[n]つもりなんだ。[n]じゃあな。		
+T476	dialog		dialogue			・・・・・・・・		
+T477	dialog		dialogue			・・・・・ム、ム、ム。		
+T478	dialog		dialogue			ようし 海のぬしは俺らが[n]釣り上げるぞ!		
+T479	dialog		dialogue			話を聞いた [CD]も[n]海のぬしを 釣りに[n]出かけることにしました。		
+T480	dialog		dialogue			あんたは 負けず嫌い[n]だから 弘樹ちゃんに[n]負けるのが くやしいんで[n]しょう。		
+T481	dialog		dialogue			まったく 男の子は[n]すぐこれだから・・・[n]4メートルの クロカジキ[n]をどうやって[n]釣り上げる つもり?		
+T482	dialog		dialogue			クロカジキを 釣るなら[n]外洋で トローリングだ。[n]弘樹なんかに 負けんじゃ[n]ないぞ。		
+T483	dialog		dialogue			ある日のこと [CD]は[n]「優しい海のぬし」という[n]本を 読んでいました。		
+T484	dialog		dialogue			・・・サメに 襲われて[n]尾ビレを 噛み切られた[n]友達のために[n]マンボウは 尾ビレを[n]分けて あげました。		
+T485	dialog		dialogue			それ以来 マンボウは[n]優しい海のぬし と呼ばれ[n]マンボウに 出会うと[n]願い事が かなうという[n]伝説に なりました。		
+T486	dialog		dialogue			話を読んだ [CD]は[n]海のぬしの マンボウに[n]逢うために 出かける[n]ことにしました。		
+T487	dialog		dialogue			マンボウは 珍しい魚[n]なんだぞ。[n]逢えるわけ ないじゃん。		
+T488	dialog		dialogue			私の願い事は [CD]が[n]無事に帰って来ることよ[n]気を付けて 行って[n]くるのよ。		
+T489	dialog		dialogue			父さんの願い事は[n]こづかいが 1000円に[n]上がる ことだ。[n]おまえからも 母ちゃんに[n]言ってくれよ。		
+T490	dialog		dialogue			ある日のこと[n]ものしり婆さんが[n]突然たずねて きて・・・		
+T491	dialog		dialogue			わたしが 100才でも[n]元気で ものしりなのは[n]頭の良くなる料理を[n]食べているからなんじゃ。[n][CD]さん その料理を[n]作ってもらえんじゃろか?		
+T492	dialog		dialogue			料理なら私に まかせて[n]ちょうだい。[n]頭の良くなる料理って[n]どんな料理なの?		
+T493	dialog		dialogue			海のぬし と呼ばれる[n]でっかいクロマグロの[n]頭を焼いた 兜焼き[n]という料理なんじゃ。		
+T494	dialog		dialogue		T476	・・・・・・・・		
+T495	dialog		dialogue			・・・・・作るわ。		
+T496	dialog		dialogue			話を聞いた [CD]は[n]海のぬし と呼ばれる[n]でっかい クロマグロの[n]カブト焼きを[n]作ることにしました。		
+T497	dialog		dialogue			マグロの 目玉を[n]食ってみてえだ。[n]頭が良くなるって[n]婆ちゃんが 言ってただ。		
+T498	dialog		dialogue			かあさんが 出かけたら[n]炊事掃除洗濯を 誰が[n]やるのよ。[n]私 やんないわよ。		
+T499	dialog		dialogue			でっかい クロマグロを[n]釣ってこいよ。[n]上トロの 刺し身で[n]一杯 飲みたいな。		
+T500	dialog		dialogue			ある日のこと[n]ダイレクトメールが届いた。		
+T501	dialog		dialogue			こんちは、手紙です。		
+T502	dialog		dialogue			ごくろうさまです。		
+T503	dialog		dialogue			外洋  南の離島		
+T504	dialog		dialogue			モロコ		
+T505	dialog		dialogue			「海のぬしを求めて」[n]拝啓 釣り人は、だれしも大物[n]を夢見ます。私「海のぬし」が[n]夢をかなえます。貴方の挑戦を[n]お待ちしています。    敬具		
+T506	dialog		dialogue			・・・・・・・・[n]・・・・・・・・釣るぞ		
+T507	dialog		dialogue			手紙を読んだ [CD]は[n]海のぬしを 釣りに[n]出かけることにしました。		
+T508	dialog		dialogue			背丈ほどの モロコが[n]いるって うわさだよ。[n]父ちゃんなら[n]簡単に釣り上げられるよ。		
+T509	dialog		dialogue			私 しっている。[n]モロコのことを クエとも[n]いうんでしょ。		
+T510	dialog		dialogue			そんな手紙に すぐ[n]だまされるんだから。[n]だいたい 最近釣りなんて[n]やってないじゃない。		
+T511	dialog		dialogue			ただいま。		
+T512	dialog		dialogue			おかえりなさい		
+T513	dialog		dialogue			[CD]は、[n]海のぬしの クロカジキを[n]釣り上げた話をしました。		
+T514	dialog		dialogue			クロカジキは すごい[n]ファイターで 力が強く[n]でかい魚で[n]・・・・・		
+T515	dialog		dialogue			話を聞いて、よろこびの[n]声がわき上がりました。		
+T516	dialog		dialogue			   バンザーイ。		
+T517	dialog		dialogue			よくやった。[n]さすが 俺の息子だ。		
+T518	dialog		dialogue			遊んでばかりいないで[n]勉強しなさい。[n]釣りノートも まだ[n]完成していないんでしょ。		
+T519	dialog		dialogue			本当に釣り上げたの。[n]釣りノートが 完成したら[n]信じてあげる。		
+T520	dialog		dialogue		T511	ただいま。		
+T521	dialog		dialogue		T512	おかえりなさい		
+T522	dialog		dialogue			[CD]は、[n]伝説の 海のぬしに[n]出会った 話をしました。		
+T523	dialog		dialogue			海のぬしの マンボウは[n]ひらべったくて 大きくて[n]尾ビレのない 優しい魚ね。[n]わたし たくさん願い事[n]したのよ。		
+T524	dialog		dialogue		T515	話を聞いて、よろこびの[n]声がわき上がりました。		
+T525	dialog		dialogue		T516	   バンザーイ。		
+T526	dialog		dialogue			こづかいが 1000円に[n]ならないぞ。[n]遊んでばかりいないで[n]釣りノートを 完成[n]させなさい。		
+T527	dialog		dialogue			父さんがまじめに働くよう[n]お願いすればよかったわ。[n][CD]は、何を[n]お願いしたの?		
+T528	dialog		dialogue			姉ちゃんの お願いって[n]弘樹の事だろ。[n]おいら 知ってんだぜ。		
+T529	dialog		dialogue		T511	ただいま。		
+T530	dialog		dialogue		T512	おかえりなさい		
+T531	dialog		dialogue			さっそく[CD]は、[n]海のぬしの クロマグロを[n]料理して みんなで[n]食べました。		
+T532	dialog		dialogue			パクパク[n]むしゃむしゃ[n]バリバリ[n]・・・・・		
+T533	dialog		dialogue			美味しくて、よろこびの[n]歓声がわき上がりました。		
+T534	dialog		dialogue		T516	   バンザーイ。		
+T535	dialog		dialogue			よくやった。[n]やっぱり、おまえの料理は[n]うまい。		
+T536	dialog		dialogue			かあさんの料理には[n]かなわないわ。[n]お手伝いするから[n]作り方おしえて。		
+T537	dialog		dialogue			お母さん、おいしかったよ[n]ぼくの誕生日に[n]また作ってね。[n]早く、釣りノートが[n]完成するといいね。		
+T538	dialog		dialogue		T511	ただいま。		
+T539	dialog		dialogue		T512	おかえりなさい		
+T540	dialog		dialogue			[CD]は、[n]海のぬしを釣り上げた[n]話をしました。		
+T541	dialog		dialogue			海のぬしの モロコ[n]という魚は でかくて[n]重たくて、獰猛で[n]・・・・・		
+T542	dialog		dialogue			話を聞いて、よろこびの[n]歓声がわき上がりました。		
+T543	dialog		dialogue		T516	   バンザーイ。		
+T544	dialog		dialogue			見直したわ。素敵。[n]あなたなら[n]きっと 釣りノートを[n]完成できるわ。[n]がんばってね。		
+T545	dialog		dialogue			お父ちゃん![n]仕事も しなさいよね。[n]お母ちゃんは[n]父ちゃんに 甘すぎるわ。		
+T546	dialog		dialogue			父ちゃんは、[n]すごいや。		
+T547	dialog		dialogue			   めでたし めでたし		
+T548	dialog		dialogue			アンコウは すごく[n]深いところに 住んで[n]居るんだよ。		
+T549	dialog		dialogue			アンコウは とっても[n]みにくいのよ。でも[n]とってもおいしいのよ。		
+T550	dialog		dialogue			アンコウは 肉食だから[n]生きエサで 釣るんだぞ。		
+T551	dialog		dialogue			アンコウを 食べれば[n]病気もせずに スクスク[n]育つのよ。		
+T552	dialog		dialogue			弘樹の家で 赤ちゃんが[n]産まれるんだって。[n]おいらが お祝いに[n]アンコウを 釣って来るぞ。		
+T553	dialog		dialogue			弘樹君の家の 出産祝いに[n]わたしが アンコウを[n]釣って来るわ。		
+T554	dialog		dialogue			弘樹家の 出産祝いに[n]わしが アンコウを[n]釣って来るぞ。		
+T555	dialog		dialogue			弘樹さん家の 出産祝いに[n]わたしが アンコウを[n]釣って来るわ。		
+T556	dialog		dialogue			どうしょう どうしょう[n]おいらは 妹がほしいな。		
+T557	dialog		dialogue			大丈夫 大丈夫[n]無事 産まれるよね。		
+T558	dialog		dialogue			フウ フウ・・・[n]・・・・・・[n]フウ[n]産まれそうよ。		
+T559	dialog		dialogue			ハイハイ 大丈夫ですよ。[n]無事に 産まれますから。[n]心配いらないですよ。		
+T560	dialog		dialogue			ハイ 頭が出てきたわ。[n]もう少しよ がんばって。		
+T561	dialog		dialogue			ウウーン・・・・・[n]・・・・・・・・[n]ポコ		
+T562	dialog		dialogue			・・・・・[n]オギャ・・・・・・・[n]オギャー オギャー		
+T563	dialog		dialogue			よくがんばったわね。[n]かわいい 女の子ですよ。[n]おめでとう ございます。		
+T564	dialog		dialogue			  バンザーイ[n]  バンザーイ[n]  バンザーイ[n]よろこびの歓声が[n]わき上がりました。		
+T565	dialog		dialogue			おいらが お祝いに[n]料理を 作るぞ。		
+T566	dialog		dialogue			わたしが お祝いに[n]母さんに負けないくらい[n]おいしい料理を作るわ!		
+T567	dialog		dialogue			お祝いに アンコウ鍋だ。[n]実は料理も得意なんだ[n]うまいの作るぞ		
+T568	dialog		dialogue			お祝いに アンコウ鍋よ。[n]私の十八番[n]おいしいの作るわ。		
+T569	dialog		dialogue			釣って来た アンコウを[n]鍋にして みんなで[n]食べました。[n] [n]    おしまい		
+T570	dialog		dialogue			おいらも 負けずに[n]がんばるぞ。		
+T571	dialog		dialogue			アンコウさんって[n]本当においしいわね。		
+T572	dialog		dialogue			父さんも 海のぬしを[n]釣りにいくぞ。		
+T573	dialog		dialogue			釣りばっかり していて[n]こまった ものね。		
+T574	dialog		dialogue			妹が 産まれたってことは[n]おいらは 兄ちゃんだ。		
+T575	dialog		dialogue			産まれた 産まれた。[n]おっかあに 似ていて[n]よかった よかった。		
+T576	dialog		dialogue			ねえ 見て見て[n]かわいい 女の子でしょ。		
+T577	dialog		dialogue			ハイハイ 大丈夫ですよ。[n]無事に 産まれましたよ。		
+T578	dialog		dialogue			オギャ オギャ。[n]オギャーーー。		
+T579	dialog		dialogue			拝啓 おいらの 母ちゃんが[n]もうすぐ 赤ちゃんを産みま[n]す。母ちゃんに かわいい妹を[n]産むように いっしょに頼んで[n]ください。おねがいします。敬具		
+T580	dialog		dialogue		T062	海野町  波野港		
+T581	dialog		dialogue		T030	弘樹		
+T582	dialog		dialogue			やったーっ! ついに[n]海のぬしの クロカジキを[n]釣り上げた。[n]大きさは [DA]㎝。[n]さっそく 家に帰って[n]クロカジキを 釣り上げた[n]話を してあげましょう。		
+T583	dialog		dialogue			やったーっ! ついに[n]海のぬしの マンボウに[n]出会えた。[n]さあ! 願い事を[n]唱えましょう。[n]・・・・・・・・[n]・・・・・・[n]願いが かなうと[n]いいですね。[n]さっそく 家に帰って[n]マンボウに 出会えた[n]話を してあげましょう。		
+T584	dialog		dialogue			やったーっ! ついに[n]海のぬしの[n]でっかい クロマグロを[n]釣り上げた。[n]大きさは [DA]㎝。[n]さあ! すぐに家へ帰って[n]家族に クロマグロの[n]カブト焼きを[n]食べさせてあげて下さい。		
+T585	dialog		dialogue			やったーっ! ついに[n]海のぬしの でっかい[n]モロコを 釣り上げた。[n]大きさは [DA]㎝。[n]さあ! これで家族に[n]自慢できるぞ。		
+T586	dialog		dialogue			やったーっ! ついに[n][D8]を釣り上げた。[n]大きさは [DA]㎝。[n]出産の お祝いに[n]まにあうかな?[n]さあ! いそいで村に[n]帰りましょう。		
+T587	dialog		dialogue			ちっちゃい魚を 釣ったら[n]逃がしてあげてね。		
+T588	dialog		dialogue			散らかさないでーっ![n]エッサ、ホイサ		
+T589	dialog		dialogue			魚がたくさん取れるように[n]網の穴を 繕ってるの。		
+T590	dialog		dialogue			カヌー作りの じいとは[n]わしのことじゃ![n]じつは クロダイの魚拓を[n]作りたいが 釣って来て[n]もらえんじゃろうか?		
+T591	dialog		dialogue			おうっ! やりおったな。[n]わしにも釣れんかった魚を[n]とうとう 釣り上げたか![n]わしが たんねんに作った[n]カヌーじゃが持っていけ。		
+T592	dialog		dialogue			カヌーに 乗っているか![n]速い潮に 流されるなよ。		
+T593	dialog		dialogue			ニャン 魚をちょうだい。		
+T594	dialog		dialogue			ニャン 僕の魚たちを[n]見てちょうだい。		
+T595	dialog		dialogue			ありがとう。ニャンニャン		
+T596	dialog		dialogue			残念だニャー。		
+T597	dialog		dialogue			ウキが ピクピク動いても[n]エサが合ってないと 魚は[n]絶対 に食べないからね。[n]クロダイって スイカを[n]食べるのよ。変な魚。		
+T598	dialog		dialogue			虫メガネを使って、[n]砂浜や岩場を見れば[n]エサなんか いくらでも[n]めっかるぞ。		
+T599	dialog		dialogue			磁石があれば、秘密の方角[n]が分かるのよ。[n]画面の 北が上、南が下[n]えっと 東が右 西が左よ。[n]方角のとおりに 進むと[n]きっと いい事があるわよ。		
+T600	dialog		dialogue			カレイが 釣れるんだ。[n]みんなに ないしょだよ。		
+T601	dialog		dialogue			サビキ釣りが 大好き。[n]たくさん 泳いでいるよ。		
+T602	dialog		dialogue			ほらほらっ カサゴが![n]こんな おばあちゃんでも[n]釣れるのよ。		
+T603	dialog		dialogue			わたし 大会のお手伝い[n]しているの。えらいでしょ。		
+T604	dialog		dialogue			お地蔵さんに[n]お供えを するんじゃよ。[n]きっといい事があるから。		
+T605	dialog		dialogue			ほう[n]海のぬしを釣りたいのか。[n]ザトウクジラのヒゲを[n]取ってきたら わしの[n]宝物をあげよう。		
+T606	dialog		dialogue			それは![n]ザトウクジラのヒゲじゃな[n]宝物の地図 をあげよう。		
+T607	dialog		dialogue			わしは昔 悪い海賊[n]だったんだ。[n]村人には ないしょだぞ。		
+T608	dialog		dialogue			ついに モロコザオを[n]手に入れたのか。[n]大切に 使うのだぞ。		
+T609	dialog		dialogue			      海賊の秘密の地図[n]地図の場所に秘密の入口がある[n]この入口で呪文を唱えるべし。[n]      アブラ カタブラ[n]        ヒラケ ゴマ		
+T610	dialog		dialogue			今日のお味噌汁に[n]ハマグリを入れるのよ。		
+T611	dialog		dialogue			気持ちがいーよーっ。		
+T612	dialog		dialogue			砂のお城を 作ったの。[n]すごいでしょ。		
+T613	dialog		dialogue			バブ バブ。[n]お兄ちゃんもお姉ちゃんも[n]僕の子守りをしてくれない[n]つまんないなー バブバブ。		
+T614	dialog		dialogue			ワンワン この先の砂浜で[n]動けない ウミガメさんを[n]見つけたよ。[n]助けてあげて ワンワン。		
+T615	dialog		dialogue			ワンワン わたしも[n]砂のお城を作るワン。		
+T616	dialog		dialogue			私の 投げ釣りのフォーム[n]きまっているだろ。[n]これぞ[n]投げ釣りの醍醐味よ。		
+T617	dialog		dialogue			おいらでも シロギスを[n]釣れるんだぜ。[n]ほらほらっ シロギスが[n]入れぐいだぞっ!		
+T618	dialog		dialogue			わたしは 学校に行くより[n]釣りが好きで 今日もまた[n]釣りに来てしまった。[n]わたしは 釣りが好きだー		
+T619	dialog		dialogue			ウミガメは 産まれた[n]砂浜に戻ってきて[n]産卵するんじゃよ。		
+T620	dialog		dialogue			どっしり かまえて[n]アタリを待つ。[n]これが釣りの王道よお!		
+T621	dialog		dialogue			スズキを 釣り上げるには[n]ルアーフィッシングが[n]面白いよ。		
+T622	dialog		dialogue			今日の晩飯は ハゼの[n]テンプラにするのよ。		
+T623	dialog		dialogue			漁業組合 大会事務員です。		
+T624	dialog		dialogue			ウ・・・・ ポト[n]いつも 私はここで産卵を[n]することに しているの。[n]ウ・・・・ ポト[n]これで全部。あいたた・・[n]疲れちゃって 動けない。[n]波打ち際まで 押して[n]もらえませんか?		
+T625	dialog		dialogue			あいたた・・[n]産卵で疲れちゃって[n]動けないの。[n]波打ち際まで 押して[n]もらえませんか?		
+T626	dialog		dialogue			ファー 海は気持ちいいわ[n]海に入れば もう大丈夫。[n]押してくれて ありがとう。		
+T627	dialog		dialogue			今年も 海が荒れず[n]豊漁で 家族円満[n]交通安全 安産安産[n]ブツブツブツ・・・		
+T628	dialog		dialogue			ワーイ ワーイ[n]きれいな お花。		
+T629	dialog		dialogue			ふいーっ 疲れたべー。[n]草むしりは[n]腰が疲れるのよ。		
+T630	dialog		dialogue			大きな岩が ゴロゴロして[n]歩きにくいわ。[n]すべって 転ばないでね。		
+T631	dialog		dialogue			まさか クロダイの私が[n]釣られるとは。くやしー。		
+T632	dialog		dialogue			あんたの竿じゃあ 魚に[n]逃げられちゃうねぇ。[n]このさきの 釣具屋さんで[n]いい竿を 売ってるよ。		
+T633	dialog		dialogue			足をすべらして[n]潮に 流されるなよ。		
+T634	dialog		dialogue			フグには 毒があるんだぞ。[n]食べたらいけないんだぞー		
+T635	dialog		dialogue			チクショー!50㎝もある[n]クロダイに逃げられたっ。		
+T636	dialog		dialogue			ぬし釣りの 旅をしている[n]だか? かっこいいなー。[n]がんばれよ!		
+T637	dialog		dialogue			エサだけ とられると[n]くやしいわね。		
+T638	dialog		dialogue			おいらに 海釣りを教えて[n]くれないか。[n]おいらは 川釣りなら[n]得意なんだぞ。		
+T639	dialog		dialogue			磯タビを はかないと[n]磯は あぶないから[n]立ち入り 禁止だよ。[n]帰った 帰った。ブーブー		
+T640	dialog		dialogue			おいらも 磯タビが[n]ほしいなー。ブーブー		
+T641	dialog		dialogue			とうろうを きれいに[n]お掃除 しましょ。		
+T642	dialog		dialogue			この灯を目印に夜でも船が[n]安全に 航行できるのよ。		
+T643	dialog		dialogue			アワビ、サザエ、イセエビ[n]海の中に おいしい物が[n]いっぱいあるけど[n]勝手に取ると だめなのよ。		
+T644	dialog		dialogue			岩海苔取りは大変だけんど[n]いい汗かくべなあ。[n]おめえも やるべか?		
+T645	dialog		dialogue			ヨイショ ドッコラショ[n]海賊の埋蔵金が[n]埋まってるらしい。[n]絶対ないしょだよ。		
+T646	dialog		dialogue			毎日アザラシに エサを[n]あげてるんだ。		
+T647	dialog		dialogue			今日は 大物が釣れる[n]予感がするんだ![n]ヒラマサの引きは凄いぞ。		
+T648	dialog		dialogue			海はよー 海はよー[n]海はでっかいなー。		
+T649	dialog		dialogue			イサキなら[n]そこらに いるぞ。		
+T650	dialog		dialogue			クチグロ釣り名人とは[n]俺様のことよ。		
+T651	dialog		dialogue			おぬしも ぬし釣りの[n]旅をしているだか?[n]ウム がんばれよ!		
+T652	dialog		dialogue			アザラシといっしょに[n]泳いだり。釣りをしたり。[n]この島で遊ぶの大好き。		
+T653	dialog		dialogue			ブダイって色がきれいね。[n]わたし きれいな魚[n]大好き。		
+T654	dialog		dialogue			大会やってますよーー。		
+T655	dialog		dialogue			変な 岩があるなー。[n]ちょっと 押してみよう。[n]ヨイショ ヨイショ[n]びくとも しないや。		
+T656	dialog		dialogue			海賊の秘密の地図にあった[n]秘密の入口だ。[n]呪文を唱えてみよう。[n]    アブラ カタブラ[n]      ヒラケ ゴマ[n]・・・・・・・[n]何にもおきないや。		
+T657	dialog		dialogue			ガラ ガラ ガラ[n]秘密の入口が開いた。[n]本当だったんだ。		
+T658	dialog		dialogue			磯タビがないと 危険です。[n]島に上陸できません。		
+T659	dialog		dialogue			この船では 外洋は[n]危険です。戻りましょう。		
+T660	dialog		dialogue			船が 強い潮に流されて[n]遭難しました。		
+T661	dialog		dialogue			船では 危険なので[n]西の離島に近づけません。		
+T662	dialog		dialogue			カジキ大会 やっています。[n]おおきなの 釣ったら[n]計量に来てください。		
+T663	dialog		dialogue			だめだわ 私の力では[n]この離島では 大きな魚[n]ばかりで 大変よ。		
+T664	dialog		dialogue			見てごらん ウミガメが[n]泳いでいるよ。		
+T665	dialog		dialogue			わたし ウニ大好き。[n]おいしいから。[n]でも 踏んづけると痛い[n]から 注意してね。		
+T666	dialog		dialogue			おねがいです。お地蔵さん[n]水が無いと 暮らせません。[n]西の離島の タコを[n]追い出してください。[n]おねがいします。		
+T667	dialog		dialogue			タコを退治してくれて[n]ありがとう。お地蔵さんも[n]ありがとう。		
+T668	dialog		dialogue			引きが凄いんだ。[n]とてつもない大物が[n]生きエサにかかったんだ。[n]ヨイショ ウンショ[n]サメとかエイだとやだなー		
+T669	dialog		dialogue			くやしー[n]・・・・・・・[n]今度こそ 巨大クエを[n]釣り上げるぞ。		
+T670	dialog		dialogue			ここには[n]大物が潜んで いるような[n]気がするのだが・・・・		
+T671	dialog		dialogue			昔はこの離島はあまり人が[n]来れなくて 魚の天国[n]だったんだ。[n]でも最近は 船がいいから[n]人が来すぎるんだよな。		
+T672	dialog		dialogue			わしは じっくり深場を[n]探るんだ。大物を釣るぞ。		
+T673	dialog		dialogue			イシダイが大きくなると[n]クチグロになるんだぞ。[n]しってた?		
+T674	dialog		dialogue			イシガキダイが[n]大きくなると[n]クチジロになるんだぞ。[n]しってた?		
+T675	dialog		dialogue			モロコを釣ったことが[n]あるかい? 釣って来たら[n]名人と 言ってやるぜっ!		

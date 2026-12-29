@@ -1,0 +1,208 @@
+T000|Who will go fishing?
+T001|Whose record will you erase?
+T002|Erase [CD]'s record?
+T003|Brother Sister Father Mother Age New Game
+T004|Ichiro
+T005|Mari
+T006|Katsuhiro
+T007|Yoshie
+T008|Start Erase a record
+T009|Yes No
+T013|Caught|Record|Rate|Dishes:|Habits:
+T014|Fishing Notes|Contents|Breakwater Beach Rocky Shore Inshore Near Isle Open Sea Far Isle
+T015|Breakwater
+T016|Beach
+T017|Rocky Shore
+T018|Inshore
+T019|Near Isle
+T020|Open Sea
+T021|Far Isle
+T022|Rank Name Record
+T023|Black Sea Bream Tournament
+T024|Whiting Tournament
+T025|Blackfish Records
+T026|Squid Records
+T027|Sea Bass Tournament
+T028|Marlin Tournament
+T029|Grouper Records
+T030|Hiroki
+T031|Sanpei
+T032|Gihei
+T033|Tomizo
+T034|Toshiji
+T035|Shichiro
+T036|Otokichi
+T037|Chukichi
+T038|Kojiro
+T039|Daigoro
+T040|Yakichi
+T041|Tosaku
+T042|Yasutaro
+T043|Danji
+T044|Takusuke
+T045|Ginnosuke
+T046|Tamijiro
+T047|Sojiro
+T048|Shinkichi
+T049|Namisuke
+T050|Teijiro
+T051|Harukichi
+T052|Koume
+T053|Fujitaro
+T054|Tokisada
+T055|Kitaro
+T056|Chuji
+T057|Kintaro
+T058|Haruo
+T059|Kikuji
+T060|Hideki
+T061|Nagao
+T062|Namino Port, Unno Town
+T063|Dear friend,/thank you for playing Umi no Nushi Tsuri all the way to the end. Anyone who loves the sea is a friend of mine. I love you all./Yours truly
+T064|Dragon Palace, Great Ocean
+T065|Princess Otohime
+T066|LETTER OF THANKS/Thank you for always being so kind to us. Please stay our friend from now on, too./The Animals' Union
+T067|Ai Beach, Unno Town
+T068|Sea Turtle
+T069|MASTER ANGLER CERTIFICATE/You kept good fishing manners, and still tricked us and reeled us in. In recognition of your skill, we hereby certify you as a Master Angler./The Fishes' Union
+T070|Ocean Floor, Great Ocean
+T071|Striped Knifejaw
+T072|Your saved game has been lost.
+T073|Please press a button. The game will be initialized and started.
+T074|Family Message Board
+T078|OK
+T079|Enter
+T182|Breakwater
+T183|Beach
+T184|Rocky Shore
+T185|Inshore
+T186|Near Isle
+T187|Open Sea
+T188|Far Isle
+T189|[CD] started fishing.
+T190|[CD] stopped fishing.
+T191|Nothing will bite here.
+T192|You can't catch fish without chum.
+T193|You can't fish while swimming.
+T194|You can't fish here.
+T195|You haven't chosen a rod.
+T196|You haven't chosen a float.
+T197|You haven't chosen a hook.
+T198|You haven't chosen a sinker.
+T199|There is no lure on the line.
+T200|There is no fly on the line.
+T201|There is no rig on the line.
+T202|There is no bait on the hook.
+T203|Your keep net is full. You can't fish.
+T204|Your cooler is full. You can't fish.
+T205|You can't go boat fishing on dry land.
+T206|You can only troll from a cruiser.
+T207|You ate the [D5].
+T208|You recovered [DA] stamina.
+T209|You are [DA] short of full stamina.
+T210|Your stamina is fully restored.
+T211|You can't eat another bite.
+T212|You grilled the [D8] and ate it.
+T213|You have no food.
+T214|[D8] poison! You collapsed.
+T215|You can't eat while swimming.
+T216|You drank the [D5].
+T217|The canteen is empty.
+T218|Gulp, gulp, gulp... Ahh, that's good!
+T219|Munch, munch, munch... Mmm, that's good!
+T220|You can't use the [D6] here.
+T221|You can't use that now.
+T222|You put the canoe in the water.
+T223|You found [CE] (x[DA])!
+T224|You found [CE] (x[DA])!
+T225|You found nothing.
+T226|You are using the canoe now.
+T227|The compass needle pointed [D7].
+T228|The needle stopped moving.
+T229|You found [D5]!
+T230|You have no tools.
+T231|You can't use tools while swimming.
+T232|You can't put the canoe in the water here.
+T233|You can't board the canoe while swimming.
+T234|You found [CE], but have no room.
+T235|east
+T236|west
+T237|south
+T238|north
+T239|The music is now in stereo.
+T240|The music is now in mono.
+T241|It's a life jacket. You'll be fine even if you fall in the sea.
+T242|These are rock boots. They keep you from slipping on the rocks.
+T243|These are leather gloves. They protect your hands from fish spines and rocks.
+T244|It's a headlight, for fishing at night.
+T245|It's a gaff. Use it to haul up big fish.
+T246|A whale's whisker. It flexes like a spring.
+T247|It's the key to a treasure chest.
+T248|You got the [D6].
+T249|It's the [D6].
+T250|The current could leave you lost at sea.
+T251|You can't check the net while swimming.
+T252|You can't look in the cooler while swimming.
+T253|A night's stay will cost you [DA] yen. Is that all right?
+T254|Please make yourself at home.
+T255|Oh, that's a shame.
+T256|Thank you very much for staying with us.
+T257|You've got no money? Oh, all right, then!
+T258|Is that all right?
+T259|It's morning! Time to wake up, dear guest.
+T260|Welcome! What are you looking for?
+T261|Which one would you like?
+T262|You can't carry any more.
+T263|But you already have that cooler with you!
+T264|That's smaller than the cooler you have.
+T265|You already have the [D6].
+T266|You can't carry any more of those hooks.
+T267|You can't carry any more chum.
+T268|Will there be anything else?
+T269|You don't have enough money.
+T270|Just the one, then! Take good care of it.
+T271|That will be [DA] yen. Is that all right?
+T272|You already have the same lure.
+T273|You already have the same fly.
+T274|[D1]: You can only carry nine.
+T275|You already have the [D2].
+T276|You already have the [D3].
+T277|Welcome! My rods are the finest around.
+T278|[CE]: You can only carry nine.
+T279|You already have the [D1].
+T280|You've got no money? Oh, all right, then!
+T281|What will you give away?
+T282|Thank you.
+T283|Take good care of it, okay?
+T284|Take good care of it, will you?
+T285|Take good care of it, dear.
+T286|Take good care of it, you hear?
+T287|You can't give this away.
+T288|It looks like they can't carry any more.
+T289|They already seem to have the same thing.
+T290|Give away the [D3]?
+T291|Give away the [CF]?
+T292|Give away the [D2]?
+T293|You have no rod you can give away.
+T294|You have no lures.
+T295|You have no floats, nets or baskets.
+T296|You've caught some, I see! For all the fish in your keep net...
+T297|I'll give you [DA] yen. Will you sell them?
+T298|Thank you very much.
+T299|Aw, that's too bad!
+T300|It doesn't look like you've caught any fish!
+T301|Let's have monkfish hot pot to celebrate!
+T302|Hurry and treat your family to some roast bluefin tuna head.
+T303|You've caught some, I see! For all the fish in your cooler...
+T304|No, no, not without a life jacket. It'd be a disaster if you fell overboard.
+T305|The fare is [DA] yen. Are you getting on?
+T306|That's too bad.
+T307|We're leaving port. Don't fall overboard!
+T308|You've got no money? Oh, all right, then! Get on, get on! We're leaving port.
+T309|I was broke, so I sold my fishing boat.
+T310|This boat can only go inshore. How about some squid fishing?
+T311|Isn't she a fine fishing boat? I finally managed to buy her.
+T312|I had to sell my cruiser.
+T313|With this fishing boat you can reach the open sea. The alfonsino are great fun!
+T314|I finally got the cruiser of my dreams!
+T315|Now you can troll and take on the marlin!
